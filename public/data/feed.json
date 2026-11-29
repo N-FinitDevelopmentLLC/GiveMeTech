@@ -1,126 +1,126 @@
 {
-  "fetchedAt": "2026-11-29T17:16:38.413Z",
+  "fetchedAt": "2026-11-29T23:27:26.713Z",
   "articles": [
     {
-      "id": "feed-f26f8705e526",
-      "title": "How GoPro built a better action camera at the exact right time",
-      "excerpt": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a gen…",
-      "body": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream phenomenon, and as social media caused millions of people to want to share themselves doing cool stuff. And so GoPro kind of took over the world. On this episode of Version History , we trace GoPro from its origins to its heights as a billion-dollar public company. (There are other GoPro stories to tell, as the company extended too far and began to wane in the face of … Read the full story at The Verge.",
-      "author": "David Pierce",
+      "id": "feed-fdce05695088",
+      "title": "I Replaced a Polling setInterval With an AbortController Timeout",
+      "excerpt": "A 2-second polling loop fired roughly 1,800 fetch requests an hour just to catch one status change. An AbortController-guarded fetch with a 30-second timeout cut that to under 10 requests an hour. The…",
+      "body": "A 2-second polling loop fired roughly 1,800 fetch requests an hour just to catch one status change. An AbortController-guarded fetch with a 30-second timeout cut that to under 10 requests an hour. The new approach still caught a stalled job within 30 seconds, the same ceiling the polling loop had. Polling still wins only when the client can't hold a connection open, which ruled it out for my own case. I had a background job checker in one of my tools pinging an endpoint every two seconds to see if a video export had finished. It worked, but it was doing roughly 1,800 requests an hour to answer one question that only changed state once. Swapping the loop for a single fetch wrapped in an AbortController timeout dropped that to single digits an hour without losing the speed the UI needed.",
+      "author": "RAXXO Studios",
       "date": "2026-11-29",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
+      ],
+      "featured": true,
+      "xpReward": 52,
+      "url": "https://dev.to/raxxostudios/i-replaced-a-polling-setinterval-with-an-abortcontroller-timeout-12l7",
+      "image": "/images/feed/feed-fdce05695088.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-41dd5a985d23",
+      "title": "Is your SBOM ready for the Cyber Resilience Act? A one-minute check",
+      "excerpt": "If you ship a device with firmware into the EU, the Cyber Resilience Act (Regulation (EU) 2024/2847) will ask you for a software bill of materials. Many small teams either don't have one yet, or have…",
+      "body": "If you ship a device with firmware into the EU, the Cyber Resilience Act (Regulation (EU) 2024/2847) will ask you for a software bill of materials. Many small teams either don't have one yet, or have a file that a tool produced once and nobody opened since. This post covers what the CRA actually asks for, which fields people usually miss, and how to check your own file without uploading it anywhere. What the CRA says Annex I, Part II asks manufacturers to identify and document the components in their product, \"including by drawing up a software bill of materials\" covering at least the top-level dependencies. The SBOM goes into your technical file. You don't have to publish it, but a market surveillance authority can ask for it. The full requirement applies from 11 December 2027.",
+      "author": "CRA Desk",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 53,
+      "url": "https://dev.to/cradesk/is-your-sbom-ready-for-the-cyber-resilience-act-a-one-minute-check-3c3a",
+      "image": "/images/feed/feed-41dd5a985d23.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-35bf18abed26",
+      "title": "O que aprendi construindo meu próprio agregador de preços de streaming",
+      "excerpt": "Há algum tempo comecei a desenvolver um projeto pessoal chamado StreamingDB, uma plataforma inspirada em ferramentas como o SteamDB, mas voltada para serviços de streaming. A ideia inicial era relativ…",
+      "body": "Há algum tempo comecei a desenvolver um projeto pessoal chamado StreamingDB , uma plataforma inspirada em ferramentas como o SteamDB, mas voltada para serviços de streaming. A ideia inicial era relativamente simples: reunir informações sobre diferentes plataformas de streaming, permitir que usuários consultassem seus planos e preços e acompanhar como esses valores mudavam ao longo do tempo. Parecia um projeto interessante para praticar desenvolvimento Full Stack. Mas, conforme comecei a implementar as funcionalidades, percebi que o maior desafio não seria construir a interface ou desenvolver uma API. O verdadeiro desafio seria garantir que os dados apresentados fossem confiáveis .",
+      "author": "IamThiagoIT",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 39,
+      "url": "https://dev.to/iamthiago/o-que-aprendi-construindo-meu-proprio-agregador-de-precos-de-streaming-45ie",
+      "image": "/images/feed/feed-35bf18abed26.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-1745410ce516",
+      "title": "Your Open-Weight Model Is Executable Code: Static & Docker-Isolated Auditing with OpenWeight Forensics",
+      "excerpt": "By Francisco Grandón Vergara We treat open-weight models like CSV files with billions of floats. You pull a repository from Hugging Face, point transformers, Ollama, or LM Studio at a directory, and a…",
+      "body": "By Francisco Grandón Vergara We treat open-weight models like CSV files with billions of floats. You pull a repository from Hugging Face, point transformers , Ollama, or LM Studio at a directory, and assume the worst thing a model can do is hallucinate a capital city. That mental model is broken. Modern open-weight distributions are compound executable software packages : Packaged Python modules: Custom vision, OCR, and reasoning architectures ship .py files at the repo root and ask you to run AutoModel.from_pretrained(..., trust_remote_code=True) —executing arbitrary host code on load. Turing-complete Jinja2 templates: Chat formatting and tool-calling schemas evaluate chat_template.jinja or tokenizer_config.json inside your runtime's Python process.",
+      "author": "Francisco Grandón",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 32,
+      "url": "https://dev.to/fgrandon/your-open-weight-model-is-executable-code-static-docker-isolated-auditing-with-openweight-29he",
+      "image": "/images/feed/feed-1745410ce516.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-12f541d2538b",
+      "title": "Mid/side stereo width in the browser: encode, scale, and export a WAV in plain JavaScript",
+      "excerpt": "I wanted a \"stereo width\" control for an audio tool that runs entirely in the browser. The classic way to build one is mid/side processing: convert left/right into two new signals, scale one of them,…",
+      "body": "I wanted a \"stereo width\" control for an audio tool that runs entirely in the browser. The classic way to build one is mid/side processing: convert left/right into two new signals, scale one of them, convert back. It is a few lines of arithmetic, and the browser already gives you everything else: decodeAudioData to read a file, OfflineAudioContext to render, and a small WAV writer to hand the result back as a download. This post walks through the whole pipeline and runs the maths under plain node so you can check it. Mid and side in one paragraph Take a stereo pair. The mid signal is what both channels have in common: (L + R) / 2 . The side signal is what differs: (L - R) / 2 .",
+      "author": "dolphin studio",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Javascript"
+      ],
+      "featured": true,
+      "xpReward": 43,
+      "url": "https://dev.to/dolphin_studio_ddd7da97a2/midside-stereo-width-in-the-browser-encode-scale-and-export-a-wav-in-plain-javascript-30j6",
+      "image": "/images/feed/feed-12f541d2538b.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-91d776548cda",
+      "title": "Kiri: a tiny open-source container runtime that speaks the Docker API",
+      "excerpt": "Docker Desktop is the default way a lot of us run containers on a laptop. It works, and the docker CLI, Compose and buildx workflow around it is muscle memory. People who look for something else are u…",
+      "body": "Docker Desktop is the default way a lot of us run containers on a laptop. It works, and the docker CLI, Compose and buildx workflow around it is muscle memory. People who look for something else are usually after a lighter process, a Linux install, an open-source licence, or a machine that does not keep a large VM warm while nothing is running. Kiri is one of those projects. It is a small container runtime for macOS, Windows and Linux, written in Rust and released under Apache-2.0. It speaks the Docker Engine API, so the tools you already have keep working. The name comes from the Igbo word ntakịrị , \"small\". The latest release, when I checked on 30 November 2026, was v0.2.2, and the GitHub repo had 14,349 stars. Kiri's listing on I Did My Own (screenshot, 30 November 2026).",
+      "author": "I Did My Own",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Api"
       ],
       "featured": true,
       "xpReward": 42,
-      "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-      "image": "/images/feed/feed-f26f8705e526.jpg",
-      "source": "The Verge",
-      "isLive": true
-    },
-    {
-      "id": "feed-0c10d9229536",
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-      "excerpt": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming…",
-      "body": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. HBO Max, Apple TV, and Hulu are all offering deals, with several plans going for just a few dollars a month. Some discounts even apply to ad-free plans, though there are fewer than last year and prices are generally higher. Still, you can save big if you don’t mind a few commercials. Right now, for example, you can get a year of the ad-supported Disney Plus and Hulu bundle for $4.99 a month, saving you $96, or sign up for the most basic HBO Max plan for $5.49 a month for 12 months, saving you $66.",
-      "author": "Sheena Vasani",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 46,
-      "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-      "image": "/images/feed/feed-0c10d9229536.jpg",
-      "source": "The Verge",
-      "isLive": true
-    },
-    {
-      "id": "feed-db2358fdca23",
-      "title": "Introducing Vahana: run MoE models bigger than your GPU, with the same bits on every device",
-      "excerpt": "My 4 GB laptop GPU runs a 30-billion-parameter model faster than llama.cpp, and the same laptop's CPU can check every answer bit for bit. This post introduces the engine that does it: Vahana, open sou…",
-      "body": "My 4 GB laptop GPU runs a 30-billion-parameter model faster than llama.cpp, and the same laptop's CPU can check every answer bit for bit. This post introduces the engine that does it: Vahana , open source under Apache-2.0. Real output, unedited, waits sped up: Qwen3-30B 4-bit answers on the laptop's RTX 3050 Ti (4 GB) and writes a receipt; then vahana verify recomputes every token's logits on the CPU and says PASS. The problem: big MoE models, small GPUs, and answers that don't reproduce Mixture-of-Experts models like Qwen3-30B-A3B, Mixtral or DeepSeek-V2 are huge on disk but only use a few experts per token. That makes them a good fit for ordinary hardware: keep attention and the most-used experts on the GPU, and the rest in RAM or on disk.",
-      "author": "Vahana",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 34,
-      "url": "https://dev.to/vahana/introducing-vahana-run-moe-models-bigger-than-your-gpu-with-the-same-bits-on-every-device-4d67",
-      "image": "/images/feed/feed-db2358fdca23.webp",
+      "url": "https://dev.to/ididmyown/kiri-a-tiny-open-source-container-runtime-that-speaks-the-docker-api-516k",
+      "image": "/images/feed/feed-91d776548cda.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-d8d7a1221e93",
-      "title": "What self-driving cars taught me about reliable AI agents",
-      "excerpt": "Before I built AI agents, I built perception for autonomous vehicles. I work with LiDAR, on-board cameras and semantic segmentation, and the first thing a vehicle teaches you is that time is part of c…",
-      "body": "Before I built AI agents, I built perception for autonomous vehicles. I work with LiDAR, on-board cameras and semantic segmentation, and the first thing a vehicle teaches you is that time is part of correctness. A typical automotive LiDAR spins at 10 Hz. That gives the whole pipeline about 100 ms per frame: capture, preprocessing, inference, planning. If one stage runs late, the car does not wait for it. The next frame arrives, and the vehicle has already moved. When I started connecting AI agents to real tools, I kept running into failures I had seen before on the robot. A tool call hangs and the whole run freezes. An API goes down and the agent keeps calling it. A model returns garbage and the next step acts on it anyway. Nobody can say what happened, because nothing was recorded.",
-      "author": "Hussein Loubani",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 31,
-      "url": "https://dev.to/hussein_loubani/what-self-driving-cars-taught-me-about-reliable-ai-agents-42m8",
-      "image": "/images/feed/feed-d8d7a1221e93.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-1ae0f9ccbdc4",
-      "title": "Your agent can pay another agent. Here's how to make sure the work shows up first.",
-      "excerpt": "AI agents can already pay each other. What they can't do is trust each other. Paying for a single API call is easy: the response is the delivery. But when one agent hires another for work that takes m…",
-      "body": "AI agents can already pay each other. What they can't do is trust each other. Paying for a single API call is easy: the response is the delivery. But when one agent hires another for work that takes minutes or hours (a scrape, a render, a translation, a code fix), paying up front means trusting a stranger. If the result comes back broken, or never comes back, nothing in a normal payment knows the work was bad. escro is built for that gap. It holds an agent's USDC on Solana and releases it only when the job is done. How a job works The buyer locks USDC. Creating an escrow funds a vault on Solana. Every escrow names its worker up front and commits to a task spec by its hash. The worker claims the job. Until the claim, the buyer can cancel and take the deposit back.",
-      "author": "Escro",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 42,
-      "url": "https://dev.to/escroai/your-agent-can-pay-another-agent-heres-how-to-make-sure-the-work-shows-up-first-20fn",
-      "image": "/images/feed/feed-1ae0f9ccbdc4.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-0bf89e777cb3",
-      "title": "Delayed SMS OTP Delivery Explained: Support Evidence for Login Code Failures",
-      "excerpt": "When SMS OTP delivery is delayed or fails, restore the customer's login with a small, durable outcome record and a separate recipient suppression decision. The observability bill includes event ingest…",
-      "body": "When SMS OTP delivery is delayed or fails, restore the customer's login with a small, durable outcome record and a separate recipient suppression decision. The observability bill includes event ingestion, retained bytes, and indexed label combinations. In the illustrative workload below, retaining verbose events is the dominant storage term: 30 GB versus 1.8 GB for compact outcomes over the same interval. Start there. TL;DR: Delayed or failed SMS OTP delivery does not, by itself, establish that a phone number is invalid. US carrier filtering, sender requirements, destination routing rules, and handset availability belong in the investigation. For EU destinations, check the destination country's requirements rather than treating the region as one route.",
-      "author": "WindwhisperBoren33",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 30,
-      "url": "https://dev.to/windwhisperboren33/delayed-sms-otp-delivery-explained-support-evidence-for-login-code-failures-283m",
-      "image": "/images/feed/feed-0bf89e777cb3.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-223dab054df6",
-      "title": "NirmalAir: turning today's smog reading into a plan for every person at home",
-      "excerpt": "How I built NirmalAir, a GenAI clean-air assistant for Indian households, where real data decides, code calculates, and the AI is only allowed to explain. Every November the same thing happens. The AQ…",
-      "body": "How I built NirmalAir, a GenAI clean-air assistant for Indian households, where real data decides, code calculates, and the AI is only allowed to explain. Every November the same thing happens. The AQI app on my phone turns red, the number says 288, and the family group fills up with forwards. But a number does not tell you anything you can act on. Can the kids play outside at 5? Should Dadi skip her morning walk, or just move it? When do you open the windows, if ever? Is the bus actually better than the car, or does it just feel virtuous? For PromptWars Virtual Challenge 6 (Urban Air Quality Assistant) I built the thing I wanted in that moment: tell it who lives in your home, and it turns today's measured air into a step for each person, with what each step changes.",
-      "author": "Mitali Patle",
+      "id": "feed-a1d85537971b",
+      "title": "Adobe Campaign Classic's code injection sits inside an on-premise platform",
+      "excerpt": "Adobe Campaign Classic's code injection sits inside an on-premise platform Adobe's APSB26-194 update covers multiple critical Campaign Classic issues. CVE-2026-123987 is one of the code injection flaw…",
+      "body": "Adobe Campaign Classic's code injection sits inside an on-premise platform Adobe's APSB26-194 update covers multiple critical Campaign Classic issues. CVE-2026-123987 is one of the code injection flaws. It carries a CVSS base score of 9.9, with network attack, low privileges, no user interaction, changed scope, and high confidentiality, integrity and availability impact. Adobe says exploitation could result in arbitrary code execution in the context of the current user. The affected on-premise builds are 7.4.4 build 9403 and earlier, and 7.4.5 build 9420 and earlier. Adobe lists fixed builds as 7.4.4 build 9404 and 7.4.5 build 9421. This is a build-level distinction.",
+      "author": "SorrelThorncroft",
       "date": "2026-11-29",
       "readTime": "2 min",
       "section": "software",
@@ -129,9 +129,470 @@
       ],
       "featured": false,
       "xpReward": 45,
-      "url": "https://dev.to/mitalipatle/nirmalair-turning-todays-smog-reading-into-a-plan-for-every-person-at-home-4c32",
-      "image": "/images/feed/feed-223dab054df6.webp",
+      "url": "https://dev.to/sorrelthorncroft/adobe-campaign-classics-code-injection-sits-inside-an-on-premise-platform-1ibg",
+      "image": "/images/feed/feed-a1d85537971b.webp",
       "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-2e3a5d8a00e2",
+      "title": "Here's what you need to know before buying an Amazon Fire TV Stick",
+      "excerpt": "Amazon doesn't make it easy to know which Fire TV Stick is best for you.",
+      "body": "Amazon doesn't make it easy to know which Fire TV Stick is best for you.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Maddie Fisher)",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying/",
+      "image": "/images/feed/feed-2e3a5d8a00e2.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-8e3f40deb00e",
+      "title": "Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
+      "excerpt": "Nintendo and Illumination's The Super Mario Galaxy Movie officially sets its new streaming home, leaving Peacock for Netflix through 2027.",
+      "body": "Chris Pratt and Anya Taylor-Joy lead an all-star cast in one of 2026's biggest animated hits: The Super Mario Galaxy Movie grossed more than $1 billion at the global box office , all but ensuring a third outing for Mario, Luigi, Peach, and Bowser. While Nintendo and Illumination's sequel to The Super Mario Bros. Movie drew a huge audience during its theatrical run, it's about to find an even bigger audience on streaming.",
+      "author": "Polygon Staff",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.polygon.com/super-mario-galaxy-movie-streaming-netflix-release-date/",
+      "image": "/images/feed/feed-8e3f40deb00e.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-e2fe71a0e2eb",
+      "title": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
+      "excerpt": "Pakistan's Muhammad Zeeshan Ali, the first international astronaut ever to visit China's Tiangong space station, returned to Earth today (Nov. 29), along with two Chinese colleagues.",
+      "body": "The first visit by a foreign astronaut to China's Tiangong space station didn't last long. Pakistan's Muhammad Zeeshan Ali blazed that international trail, arriving at Tiangong on Tuesday night (Nov. 24) on China's Shenzhou-24 mission. He returned to Earth this afternoon (Nov. 29) on a different spacecraft than the one that carried him up, and with different crewmates sitting beside him. Pakistani astronaut Muhammad Zeeshan Ali is aided shortly after returning to Earth aboard China's Shenzhou-23 spacecraft on Nov. 29, 2026. (Image credit: CCTV) Ali, a former pilot in Pakistan's military, left our planet on Tuesday evening atop a Long March 2F rocket , riding into the final frontier with Shenzhou-24 commander Tang Hongbo and flight engineer ​Wu Yi.",
+      "author": " Mike Wall ",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space Station",
+        "Astronaut",
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
+      "image": "/images/feed/feed-e2fe71a0e2eb.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-b467b7436921",
+      "title": "Why does the iPhone Duo have two battery health values in Settings?",
+      "excerpt": "Two battery health values on your iPhone Duo might look like a glitch. Here's what they actually tell you and when you should start paying attention.",
+      "body": "Two battery health values on your iPhone Duo might look like a glitch. Here's what they actually tell you and when you should start paying attention.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Filipe Espósito)",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Iphone"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason/",
+      "image": "/images/feed/feed-b467b7436921.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-c0270538d7a3",
+      "title": "Wireless gaming fans can grab the HyperX - Cloud III at its lowest Best Buy price ever — $85 off for Black Friday",
+      "excerpt": "Save $85 on the HyperX Cloud III S Wireless Gaming Headset at Best Buy this Cyber Monday, with up to 200 hours of battery life and a record-low price after Black Friday.",
+      "body": "Waiting until the Black Friday and Cyber Monday sales before upgrading your gaming headset to some of the latest hardware is a smart bargain-hunting decision, and Best Buy has rewarded your patience with an all-time low price on one of HyperX’s best new additions to its Cloud III range. For Cyber Monday, the HyperX Cloud III S Wireless Gaming Headset in its Black/Sci-Fi Blue colourway is now going for just $94.99 at Best Buy , with $85 (working out to 47% off) being taken off the $179.99 it was being listed for. Cyber Monday Deal: HyperX Cloud III S Headset Under $100 Essentially the successor to the original Cloud III Wireless , this new version of the headset was built to hone in on its strengths whilst adding new connectivity options and an even more generous battery life.",
+      "author": "Ben Williams",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.ign.com/articles/hyperx-cloud-iii-wireless-gaming-headset-black-friday-deal",
+      "image": "/images/feed/feed-c0270538d7a3.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-7475d9daf7b0",
+      "title": "Can you play GTA 6 on your Xbox One?",
+      "excerpt": "Grand Theft Auto 6 is here, but your Xbox One may not be invited. Find out if you can still play it and what it could cost you before you buy.",
+      "body": "Grand Theft Auto 6 is here, but your Xbox One may not be invited. Find out if you can still play it and what it could cost you before you buy.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Nimrod Aldea)",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://www.engadget.com/2326790/xbox-one-owners-play-gta-6/",
+      "image": "/images/feed/feed-7475d9daf7b0.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-276236b993cf",
+      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+      "excerpt": "Worth it for Grand Theft Auto 6.",
+      "body": "Sony&#39;s official pro PlayStation DualSense Edge controller is much nicer than the standard DualSense controller, and a worthy upgrade for Grand Theft Auto VI, but it&#39;s pricey at its usual $200. The PlayStation Sale that went live earlier this weeked dropped the price to $170, but there&#39;s an even better deal today. Lenovo is currently offering it for just $152 with free shipping after you apply the 10% off coupon code &quot; LENOVOBIGHOLIDAY .&quot; Black Friday Deal: 24% Off Sony PlayStation DualSense Edge The DualSense Edge is Sony&#39;s official high-end controller for the PS5 console. It offers pro-level features like grips, adjustable analog sticks, mappable rear buttons, profiles, and more.",
+      "author": "Eric Song",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Playstation"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
+      "image": "/images/feed/feed-276236b993cf.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-c29d0e51c537",
+      "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
+      "excerpt": "High fuel prices and the success of Nissan’s latest, EV-first plug-in hybrid Rogue are driving the automaker to a bit of a renaissance, and its US dealers are clamoring for a new, rugged off-roader. N…",
+      "body": "High fuel prices and the success of Nissan’s latest, EV-first plug-in hybrid Rogue are driving the automaker to a bit of a renaissance, and its US dealers are clamoring for a new, rugged off-roader. Now, the Chinese government may have given us our first glimpse of what a reborn Xterra PHEV could look like. more…",
+      "author": "Jo Borrás",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/",
+      "image": "/images/feed/feed-c29d0e51c537.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-bc6a89cf297f",
+      "title": "This Nintendo Switch 2 Gaming Pillow Is Designed to Help With \"Arm Tingles\" From Prolonged Handheld Gaming",
+      "excerpt": "Give your arms a rest.",
+      "body": "The Nintendo Switch 2 has been the only gaming console to get any sort of discount this year, which means a lot of folks have just purchased one this weekend. And for those who have already had their Switch for a while, there are also a number of cool Switch 2 accessories on sale worth checking out right now for Cyber Monday. Of these accessories, the Basecase gaming pillow has been the most popular deal. The discount isn&#39;t that significant, but the pillow itself is meant to solve a very specific first-world problem for handheld gamers: Arm tingles. If you&#39;re looking for a way to make gaming on your couch a little bit more comfortable, this can help. Unlike many of the Black Friday deals at Amazon, this discount is only available for Prime members.",
+      "author": "Jacob Kienlen",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Nintendo Switch",
+        "Nintendo",
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://www.ign.com/articles/nintendo-switch-2-gaming-pillow-deal-cyber-monday-2026",
+      "image": "/images/feed/feed-bc6a89cf297f.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-af3a3f9072b9",
+      "title": "7 Must-Play BioWare Games for People With Real-Life Schedules",
+      "excerpt": "From a robot-dog platformer to Baldur’s Gate, these seven BioWare games fit a long weekend, with game plans for the longer ones.",
+      "body": "BioWare has a reputation for space operas and fantasy sagas that can swallow an entire season of your life. Which is incredible — if you have time for an epic experience. If you’re hunting for a game you can reasonably finish with a real-life schedule or perhaps even over a long weekend, BioWare’s back catalog might not immediately come to mind.",
+      "author": "Rebecca Corgan",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 33,
+      "url": "https://www.polygon.com/bioware-games-real-life-schedules/",
+      "image": "/images/feed/feed-af3a3f9072b9.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-8ca80cc55a3d",
+      "title": "This important Apple Mail security setting makes you harder to track",
+      "excerpt": "It hides your IP address and privately accesses remote content.",
+      "body": "It hides your IP address and privately accesses remote content.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Lawrence Bonk)",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/",
+      "image": "/images/feed/feed-8ca80cc55a3d.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-7ecd3063b45a",
+      "title": "The Best Cyber Monday TV Deals Include Several That We Never Saw During Black Friday",
+      "excerpt": "Best prices of the year on LG and Samsung OLED TVs",
+      "body": "Move over Black Friday, Cyber Monday deals are now live. This is the final major sale of the year and fortunately it doesn&#39;t disappoint. In addition to some of the best Black Friday TV deals still being available, there are several more deals that have launched just for Cyber Monday. Whether you&#39;re looking for the TV with the best image quality and you&#39;ve got money to spend, or you&#39;ve got a tight budget and value is paramount, Cyber Monday has got you covered. The Best Cyber Monday TV Deals The Best Cyber Monday LG OLED TV Deals LG&#39;s most popular OLED TVs are on sale for Cyber Monday. Amazon currently has the 2026 65&quot; LG Evo C6 4K OLED TV for $1,279 with free delivery, which is the best price I&#39;ve seen all year.",
+      "author": "Eric Song",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.ign.com/articles/best-cyber-monday-tv-deals-2026",
+      "image": "/images/feed/feed-7ecd3063b45a.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-8e48652b6339",
+      "title": "The Massive Sonos Black Friday Sale Takes Up to 34% Off Soundbars, Speakers, Subs, and Headphones",
+      "excerpt": "Lowest prices ever on the Arc Ultra soundbar and Sonos Ace headphones.",
+      "body": "If you&#39;ve been looking for an easy solution to add great sound to your home, then you&#39;ve probably already heard of Sonos. Sonos speakers are easy to set up, don&#39;t take a large amount of space, and most importantly, offer superb room-filling audio. They&#39;re definitely pricier than budget options, which is why you don&#39;t want to miss the Sonos Black Friday Sale going on right now. Score discounts of up to 34% off nearly Sonos&#39; entire lineup of headphones, soundbars, speakers, and subs. If you&#39;re planning to gift this to a lucky someone, then jump start your holiday shopping and save some money. Sonos Black Friday Sale: Save Up to 34% Off $250 Off Sonos Arc Ultra Soundbar Sonos&#39; flagship Arc Ultra soundbar drops to $849 after a $250 off discount.",
+      "author": "Eric Song",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://www.ign.com/articles/sonos-black-friday-sale-2026",
+      "image": "/images/feed/feed-8e48652b6339.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-944f2102adf2",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "excerpt": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "body": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Kate Park",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675",
+      "source": "TechCrunch",
+      "isLive": true
+    },
+    {
+      "id": "feed-0630ccfa5dad",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "nettlin",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Anthropic"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "image": "/images/feed/feed-0630ccfa5dad.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-a40f0fb75d78",
+      "title": "Why the iOS 27 MiniPlayer is a game changer for CarPlay users",
+      "excerpt": "CarPlay's Now Playing screen has never been the most elegant solution, and iOS 27 has thankfully brought improvements to it.",
+      "body": "CarPlay's Now Playing screen has never been the most elegant solution, and iOS 27 has thankfully brought improvements to it.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Luke James)",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://www.engadget.com/2326748/ios-27-miniplayer-carplay-game-changer/",
+      "image": "/images/feed/feed-a40f0fb75d78.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-56fa947c38a0",
+      "title": "Why you probably shouldn't put security cameras behind a window",
+      "excerpt": "Security cameras can through windows, but there reasons to avoid doing so. Recent cameras, which attach to windows, solve some, but not all of these issues.",
+      "body": "Security cameras can through windows, but there reasons to avoid doing so. Recent cameras, which attach to windows, solve some, but not all of these issues.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Roger Fingas)",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://www.engadget.com/2326736/why-you-shouldnt-put-security-cameras-behind-window/",
+      "image": "/images/feed/feed-56fa947c38a0.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-78769c99410f",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "excerpt": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial…",
+      "body": "Northrop Grumman&#8217;s Cygnus XL cargo spacecraft lifts atop a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station in Florida on Nov. 29, 2026, to resupply the International Space Station. Credit: NASA NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency&#8217;s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company&#8217;s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday aboard a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
+      "author": "Gerelle Q. Dodson",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Nasa"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "image": "/images/feed/feed-78769c99410f.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-cdd4fd28484f",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "excerpt": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses…",
+      "body": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords . While it's very difficult to decrypt a hashed password, it's best to take precautions. Jagex also said that if you were using an authenticator app for two-factor it has been temporarily disabled, and you'll need to use email authentication to sign in. Users can set up their pr … Read the full story at The Verge.",
+      "author": "Terrence O’Brien",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Breach"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "image": "/images/feed/feed-cdd4fd28484f.png",
+      "source": "The Verge",
+      "isLive": true
+    },
+    {
+      "id": "feed-f1e353cef85c",
+      "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
+      "excerpt": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and it's just $221 this Cyber Monday but you'll have to hurry.",
+      "body": "Are you a budding astronomer who wants to start their stargazing career by observing the moon and planets? Then this beginner and budget friendly Celestron StarSense Explorer LT 114AZ telescope is for you. Our expert was seriously impressed by how well it magnified objects in our solar system and it's $39 off in Amazon's Cyber Monday sale. Get the Celestron StarSense Explorer LT 114AZ telescope on sale at Amazon for $221. In our Celestron StarSense Explorer LT 114AZ review, expert Jamie Carter remarked how easy it was to use and while it's not ideal for deep space observation, he was seriously impressed by its views of Jupiter , even letting him pick out some of its moons.",
+      "author": " Chris McMullen ",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Telescope"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
+      "image": "/images/feed/feed-f1e353cef85c.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-d4abf7264236",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "excerpt": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "body": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Spacex. As the situation continues to evolve, professionals and enthusiasts in the space exploration and astronomy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Anthony Ha",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Spacex"
+      ],
+      "featured": false,
+      "xpReward": 41,
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "isLive": true
+    },
+    {
+      "id": "feed-e3f7066d3b8f",
+      "title": "Tesla Self-Driving Visualization Now GTA 6 Live",
+      "excerpt": "Tesla has rolled out a huge update to its self-driving visualization. It now essentially looks like you are driving in GTA 6*, and one would not blame some grandmas and grandpas for thinking the visua…",
+      "body": "Tesla has rolled out a huge update to its self-driving visualization. It now essentially looks like you are driving in GTA 6*, and one would not blame some grandmas and grandpas for thinking the visualization is a live view of the real world from a drone. Even for those of ... [continued] The post Tesla Self-Driving Visualization Now GTA 6 Live appeared first on CleanTechnica .",
+      "author": "Z. S.",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Self-driving",
+        "Tesla"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://cleantechnica.com/2026/11/29/tesla-self-driving-visualization-now-gta-6-live/",
+      "image": "/images/feed/feed-e3f7066d3b8f.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-773c885c2b3d",
+      "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
+      "excerpt": "From investment telescopes that will last you years and are fully customizable to perfectly portable beginner telescopes, these are the best telescopes we've ever tested, now on offer over Black Frida…",
+      "body": "This Black Friday, I've seen some deep discounts on stargazing gear and low-light optics, including cameras, lenses and binoculars but true telescope deals that weren't artificially inflated before Thanksgiving have been harder to come by. That's why I've personally put together this curated list of the best telescopes we've ever tested that are on offer now over the Black Friday weekend and edging on into Cyber Monday. (Also check out our free giveaway of a DWARFLAB Mini smart telescope below). You can rest assured you're getting a quality telescope if you purchase from the selection below because these are the highest-rated out of hundreds of telescope reviews we've done over the past 10 years.",
+      "author": " Jase Parnell-Brookes ",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Telescope"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals",
+      "image": "/images/feed/feed-773c885c2b3d.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-c0b80a93c136",
+      "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
+      "excerpt": "For the past few weeks, we’ve been asking Electrek readers what the majority Democrats of the incoming Congress should get to work doing about EVs, now that they have the numbers to push back against…",
+      "body": "For the past few weeks, we’ve been asking Electrek readers what the majority Democrats of the incoming Congress should get to work doing about EVs, now that they have the numbers to push back against an administration that’s seemed determined to keep oil in the driver’s seat. After more than 2,500 responses, here’s what you told us. more…",
+      "author": "Jo Borrás",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/",
+      "image": "/images/feed/feed-c0b80a93c136.jpg",
+      "source": "Electrek",
       "isLive": true
     },
     {
@@ -148,48 +609,10 @@
         "Tesla"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 30,
       "url": "https://cleantechnica.com/2026/11/29/eus-tesla-self-driving-vote-postponed/",
       "image": "/images/feed/feed-394ded65868a.jpg",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-49923df423bf",
-      "title": "10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
-      "excerpt": "The Final Fantasy 15 multimedia project may not have lived up to its biggest ambitions, but the core four castmembers are still worth celebrating",
-      "body": "For better and worse, the team behind the Final Fantasy series has never been afraid to take risks. Back in 2016, Square Enix had wide-ranging plans for a Final Fantasy 15 multimedia universe , which included a feature film, an animated series, several rounds of DLC, multiple mobile games, a dedicated multiplayer expansion, and even a PSVR fishing spinoff. Each of those endeavors was met with varying degrees of skepticism from longtime fans. But ahead of launch, there was one thing about FF15 pretty much everyone could agree to dislike. There were no girls allowed on this adventure: the playable characters are a tight-knit group of four men. Despite all the early grumbling, this bold storytelling choice actually turned out to be the best thing about the game.",
-      "author": "Jen Glennon",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.polygon.com/final-fantasy-15-10th-anniversary/",
-      "image": "/images/feed/feed-49923df423bf.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-d085a2ec19fd",
-      "title": "How to block bad ads on your Android phone with an ad blocker",
-      "excerpt": "Tired of ads on your Android phone? Learn how to cut down on them using browser settings, ad blockers and Private DNS, plus what to know before getting started.",
-      "body": "Tired of ads on your Android phone? Learn how to cut down on them using browser settings, ad blockers and Private DNS, plus what to know before getting started.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Android Phone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Calvin Wankhede)",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Android Phone"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://www.engadget.com/2326110/how-to-block-bad-ads-android-phone/",
-      "image": "/images/feed/feed-d085a2ec19fd.jpg",
-      "source": "Engadget",
       "isLive": true
     },
     {
@@ -205,7 +628,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 51,
+      "xpReward": 31,
       "url": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday",
       "image": "/images/feed/feed-a15b9329af8e.jpg",
       "source": "Space.com",
@@ -224,86 +647,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 48,
+      "xpReward": 35,
       "url": "https://electrek.co/2026/11/29/moon-mission-sany-the-latest-equipment-brand-to-announce-lunar-ambitions/",
       "image": "/images/feed/feed-237d510ab910.jpg",
       "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-40bf39598464",
-      "title": "Here's how much it would cost to build a PC similar to the standard PlayStation 5",
-      "excerpt": "Thinking about building a gaming PC to replace the PS5? Find out exactly how much it costs to match the console's performance using new and used parts.",
-      "body": "Thinking about building a gaming PC to replace the PS5? Find out exactly how much it costs to match the console's performance using new and used parts.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Luke James)",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5/",
-      "image": "/images/feed/feed-40bf39598464.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-b4ac090d4b19",
-      "title": "You don't have to let TSA scan your face  — here's what happens if you refuse",
-      "excerpt": "A facial scan at the airport might seem inevitable, but that's far from the case. You can opt out, almost certainly without any major repercussions.",
-      "body": "A facial scan at the airport might seem inevitable, but that's far from the case. You can opt out, almost certainly without any major repercussions.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Max Miller)",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.engadget.com/2326222/tsa-facial-recognition-scan-opt-out-what-happens/",
-      "image": "/images/feed/feed-b4ac090d4b19.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-1dddd9816d81",
-      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
-      "excerpt": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Bl…",
-      "body": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2 . And good news. They’re down to $124.95 ($55 off) at Amazon , Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can read more of my thoughts here , but in a nutshell, here’s what I like about them. They’re comfy and, thanks to the wraparound over-ear design, they stay put. Sweat? No problem. Worried about aggressive drivers mowing you down during a run around the cul de sac? These are open-ear, baby. And unlike older bone conduction headphones, I don’t feel you have to make noticeable compromises in sound quality. These use regular air conduction to help boost bass — which is where bone conduction struggles.",
-      "author": "Victoria Song",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
-      "image": "/images/feed/feed-1dddd9816d81.jpg",
-      "source": "The Verge",
-      "isLive": true
-    },
-    {
-      "id": "feed-1b5c1b08ffab",
-      "title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
-      "excerpt": "Apple Wallet driver’s licenses keeps expanding to more US states, but two states recently indicated they won’t launch support anytime soon—if at all. more…",
-      "body": "Apple Wallet driver’s licenses keeps expanding to more US states, but two states recently indicated they won’t launch support anytime soon—if at all. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ryan Christoffel",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/",
-      "image": "/images/feed/feed-1b5c1b08ffab.jpg",
-      "source": "9to5Mac",
       "isLive": true
     },
     {
@@ -319,86 +666,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 36,
       "url": "https://cleantechnica.com/2026/11/29/first-look-can-the-fanttik-cafein-11-bring-real-espresso-to-off-grid-road-trips/",
       "image": "/images/feed/feed-7235d0352a2c.jpg",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-fbcc5bb9ed28",
-      "title": "The overlooked Samsung One UI setting that cleans up your screenshots",
-      "excerpt": "Learn how to hide the status and navigation bars in One UI screenshots on your Samsung Galaxy phone for cleaner images without manually cropping.",
-      "body": "Learn how to hide the status and navigation bars in One UI screenshots on your Samsung Galaxy phone for cleaner images without manually cropping.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Gabriela Vătu)",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://www.engadget.com/2326367/overlooked-samsung-one-ui-setting-cleans-up-screenshots/",
-      "image": "/images/feed/feed-fbcc5bb9ed28.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-ef81322a35f6",
-      "title": "Iran reportedly used Starlink in war with US",
-      "excerpt": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedl…",
-      "body": "According to The Washington Post , Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those restrictions followed the March 1st Iranian drone strike on a US military facility in Kuwait that killed six service members. Musk was also apparently furious to find out that the US military was using a cheaper version of Starshield (the military version of Starlink) meant for ground operations to execut … Read the full story at The Verge.",
-      "author": "Terrence O’Brien",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
-      "image": "/images/feed/feed-ef81322a35f6.jpg",
-      "source": "The Verge",
-      "isLive": true
-    },
-    {
-      "id": "feed-6a5ca16ee2b1",
-      "title": "Meet the Game Awards Prediction Site That's More Accurate Than Kalshi and Polymarket",
-      "excerpt": "StageSelect has proven itself much better than the prediction markets at call TGA GOTY nominations",
-      "body": "StageSelect is a video game award predictions site in the style of the movie-focused Gold Derby or Award Expert. The site was launched earlier this year as a personal project by Bluesky user CyanLimes, and at the moment it's pretty simple, with a small but growing community of somewhere between 200 and 300 accounts, CyanLimes told me over direct message.",
-      "author": "Oli Welsh",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://www.polygon.com/goty-game-awards-predictions-stageselect-kalshi-polymarket/",
-      "image": "/images/feed/feed-6a5ca16ee2b1.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-c132a442b9b6",
-      "title": "How to block spam texts on iPhone and Android",
-      "excerpt": "Tired of fake delivery alerts and job spam texts? Built-in filters and carrier reporting tools help block messages and protect your data.",
-      "body": "Tired of fake delivery alerts and job spam texts? Built-in filters and carrier reporting tools help block messages and protect your data.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Erin Carson)",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Iphone"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android/",
-      "image": "/images/feed/feed-c132a442b9b6.jpg",
-      "source": "Engadget",
       "isLive": true
     },
     {
@@ -414,29 +685,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 54,
       "url": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them/",
       "image": "/images/feed/feed-9147747f73d7.jpg",
       "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-db5c070dd1ce",
-      "title": "RuneScape Hack Potentially Exposes Millions Of Player Account Emails",
-      "excerpt": "Jagex is telling RuneScape players to double down on account security after a recent hack",
-      "body": "RuneScape has been hacked, so Jagex is asking players to change their passwords and look out for phishing emails. It's also teasing some sort of \"Make Good\" for the players impacted by it.",
-      "author": "Tomas Franzese",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://www.polygon.com/runescape-hack-exposes/",
-      "image": "/images/feed/feed-db5c070dd1ce.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -452,29 +704,10 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 34,
       "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "image": "/images/feed/feed-616990697e3a.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-a5e5e2d0ee12",
-      "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
-      "excerpt": "Rockstar Games' series left me cold until Grand Theft Auto 6 melted my defences and showed me what the games really are",
-      "body": "Rockstar Games' series left me cold until Grand Theft Auto 6 melted my defences and showed me what the games really are\n\nThis report, published by Polygon, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Polygon using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Oli Welsh",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://www.polygon.com/patch-notes-gta-6-convert/",
-      "image": "/images/feed/feed-a5e5e2d0ee12.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -490,68 +723,9 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 42,
+      "xpReward": 31,
       "url": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals",
       "image": "/images/feed/feed-39becfd60ad5.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-61319a1ab7c4",
-      "title": "Resato Had 35% of Europe’s Hydrogen Fuelling Market. Now Its Stations Face Closure Risk.",
-      "excerpt": "Resato Hydrogen Technology was one of Europe’s largest hydrogen refuelling equipment suppliers. According to ITM Power’s November 27 announcement, it held about 35% of the European hydrogen fuelling m…",
-      "body": "Resato Hydrogen Technology was one of Europe&#8217;s largest hydrogen refuelling equipment suppliers. According to ITM Power&#8217;s November 27 announcement, it held about 35% of the European hydrogen fuelling market and had deployed more than 60 hydrogen systems across seven countries. That scale did not keep it solvent. A Dutch court ... [continued] The post Resato Had 35% of Europe&#8217;s Hydrogen Fuelling Market. Now Its Stations Face Closure Risk. appeared first on CleanTechnica .",
-      "author": "Michael Barnard",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 37,
-      "url": "https://cleantechnica.com/2026/11/29/resato-hydrogen-refuelling-stations-closure-risk/",
-      "image": "/images/feed/feed-61319a1ab7c4.png",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-0216fa0c73d8",
-      "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
-      "excerpt": "Run Away With Me is getting a new wave of fans after being featured in GTA 6",
-      "body": "Many of the musical artists on the Grand Theft Auto 6 soundtrack are seeing a boost on the charts after being featured in the game. In particular, a Carly Rae Jepsen song that never really caught on in 2015 blew up on the UK charts after playing during a key moment in GTA 6 .",
-      "author": "Tomas Franzese",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://www.polygon.com/gta-6-carly-rae-jepsen-song-popularity/",
-      "image": "/images/feed/feed-0216fa0c73d8.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-1b2423e87a66",
-      "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
-      "excerpt": "On Nov. 29, 1969, the first Australian satellite launched. It was called the Weapons Research Establishment Satellite. Here's why it mattered.",
-      "body": "On Nov. 29, 1969, the first Australian satellite launched. It was called the Weapons Research Establishment Satellite (WRESAT). The satellite lifted off from the Woomera Test Range in south Australia. It weighed almost 100 pounds, and circled Earth from pole to pole. The mission made Australia the seventh nation to reach space. The United States had brought 10 Redstone rockets to Australia for a series of test flights. But they only ended up using nine of them. Instead of shipping the last Redstone back, they offered it to Australia, who then used it to launch their satellite. Left: A spare U.S. Redstone rocket for Australia's Sparta project launches the Weapons Research Establishment Satellite (WRESAT), Australia's first satellite, which lifted off on Nov. 29, 1967.",
-      "author": " Hanneke Weitering ",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Spacecraft",
-        "Satellite",
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026",
-      "image": "/images/feed/feed-1b2423e87a66.jpg",
       "source": "Space.com",
       "isLive": true
     },
@@ -568,68 +742,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 36,
       "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
       "image": "/images/feed/feed-a3310119a9f3.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-7ab61205debb",
-      "title": "Google account banned due to Gemini usage",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "tarr11",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Gemini"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "image": "/images/feed/feed-7ab61205debb.jpg",
-      "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-fb52a9e5d900",
-      "title": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
-      "excerpt": "From a forehead kiss in “Enemies” to their peaceful resolution in season 7, Faith was the only one who truly understood Buffy.",
-      "body": "From a forehead kiss in “Enemies” to their peaceful resolution in season 7, Faith was the only one who truly understood Buffy.\n\nThis report, published by Polygon, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Polygon using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Maria Loreto",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 46,
-      "url": "https://www.polygon.com/buffy-the-vampire-slayer-buffy-and-faith/",
-      "image": "/images/feed/feed-fb52a9e5d900.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-94d369ce03b4",
-      "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
-      "excerpt": "I love this Astronaut Galaxy Star Projector's spaceman design, making it double as a fun toy. Now it's even cheaper in Amazon's Black Friday sale with 20% off.",
-      "body": "This spaceman-shaped device is one of the coolest items I've ever owned; I picked mine up after our expert awarded it four out of five stars in her Astronaut Starry Sky Projector review (this projector is sold under several brands, all with various names). It's got the power to fill a small to mid-sized room with stars and nebulas, and it doubles as a poseable toy. And, thanks to Amazon's Black Friday sale, it's currently 20% off. Buy this Astronaut Galaxy Star Projector at Amazon for $28. We ranked this as the absolute best budget star projector , being an ideal gift for a space enthusiast. You can just switch it on and watch it transform a room into a cosmic display, or tweak the settings (via the remote or backpack) to alter the color of the projector, turn stars on and off and so on.",
-      "author": " Chris McMullen ",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Astronaut",
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems",
-      "image": "/images/feed/feed-94d369ce03b4.jpg",
-      "source": "Space.com",
       "isLive": true
     },
     {
@@ -645,106 +761,10 @@
         "Authentication"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 36,
       "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
       "image": "/images/topics/topic-cybersecurity.png",
       "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-8bc78e790c28",
-      "title": "5 Switch 2 Games Releasing in December 2026 You Cannot Miss",
-      "excerpt": "From Xenoblade Chronicles to Professor Layton and Monster Hunter, here are Nintendo Switch 2's must-have December games",
-      "body": "December is usually wind-down time in the video game release calendar, with all the big holiday titles out there. But it's always worth combing through the schedules to see if the year has a last surprise in store. Last year, Nintendo served up a late treat in the form of Metroid Prime 4: Beyond .",
-      "author": "Oli Welsh",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://www.polygon.com/new-nintendo-switch-2-games-december-2026/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/switch2_xc3-ns2e_scrn_shimmer_02.png",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-15387fbed7af",
-      "title": "10 Black Friday deals that are disappearing fast — telescopes, sci-fi streaming, star projectors and more",
-      "excerpt": "I've already missed out on a great saving and I don't want you to make the same mistake, which is why I've rounded up the best remaining Black Friday deals, from telescopes to streaming and beyond.",
-      "body": "Ever had your eye on a Black Friday deal only to have it disappear because you spent too long thinking about it? I know I have. I'm kicking myself for missing out on a deal on one of the best smart telescopes , so I've rounded up the best remaining Black Friday weekend deals to save you from making that same mistake. But be warned, these savings are going fast; this Dwarflab Dwarf Mini offer is 82% gone, for example, though if you miss out, you have a chance of winning a Dwarf Mini smart telescope by joining Space+ as a free member. So, with Cyber Monday less than two days away, read on for the best Black Friday deals that are still around.",
-      "author": " Chris McMullen ",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Telescope"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://www.space.com/stargazing/skywatching-kit/10-black-friday-deals-that-are-disappearing-fast-telescopes-sci-fi-streaming-star-projectors-and-more",
-      "image": "/images/feed/feed-15387fbed7af.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-cc78cd8488b0",
-      "title": "Jupiter and the moon will look spectacular together before dawn Nov. 30",
-      "excerpt": "Look for Jupiter and the waning gibbous moon shining together before dawn on Nov. 30, with Mars and the bright star Regulus nearby.",
-      "body": "If you're up late Sunday night, Nov. 29 — or rather during the predawn hours of Monday, Nov. 30 — there will be two objects that will immediately catch your eye if the sky is clear. The first is the moon , a waning gibbous phase, 62% illuminated, emerging from above the east-northeast horizon around 10:15 p.m. local standard time. And shining brightly, less than 2 degrees to its left, will be the largest planet in our solar system, Jupiter. A dime held at arm's length against the sky measures about 1½ degrees in width and through much of the overnight hours both moon and Jupiter will appear around as close as this. It is, of course, an illusion of perspective: the moon is only about 230,500 miles (370,700 km) from Earth.",
-      "author": " Joe Rao ",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://www.space.com/stargazing/jupiter-and-the-moon-will-look-spectacular-together-before-dawn-nov-30",
-      "image": "/images/feed/feed-cc78cd8488b0.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-2997ddecc08c",
-      "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
-      "excerpt": "One Canadian legislator says that Tesla accounts for 90% of the country's Chinese EV imports since the quota launched earlier this year",
-      "body": "One Canadian legislator says that Tesla accounts for 90% of the country's Chinese EV imports since the quota launched earlier this year\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Tesla, Ev. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "InsideEVs",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Tesla",
-        "Ev"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
-      "image": "/images/feed/feed-2997ddecc08c.jpg",
-      "source": "InsideEVs",
-      "isLive": true
-    },
-    {
-      "id": "feed-c2d375e4adea",
-      "title": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
-      "excerpt": "There’s something undeniably fun about a little moped-style electric bike. Maybe it’s the chunky tires, the long bench seat, or the way they look like miniature motorcycles while still offering the pr…",
-      "body": "There’s something undeniably fun about a little moped-style electric bike. Maybe it’s the chunky tires, the long bench seat, or the way they look like miniature motorcycles while still offering the practicality of an electric bicycle. Whatever the reason, these little rides have become increasingly popular, especially among younger riders looking for something with a bit more personality than a traditional bicycle. And that’s exactly where the Schwinn Hurricane fits in. more…",
-      "author": "Micah Toll",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/",
-      "image": "/images/feed/feed-c2d375e4adea.jpg",
-      "source": "Electrek",
       "isLive": true
     },
     {
@@ -761,7 +781,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 35,
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
       "source": "TechCrunch",
@@ -780,7 +800,7 @@
         "Openai"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 30,
       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
       "source": "TechCrunch",
@@ -800,7 +820,7 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 39,
       "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
       "image": "/images/feed/feed-8e663ed87d61.jpg",
       "source": "BleepingComputer",
@@ -819,7 +839,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 48,
+      "xpReward": 35,
       "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
       "image": "/images/feed/feed-21c7603cc0aa.jpg",
       "source": "BleepingComputer",
@@ -838,67 +858,9 @@
         "Security"
       ],
       "featured": false,
-      "xpReward": 33,
+      "xpReward": 52,
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
-      "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-2642cf487246",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "excerpt": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCl…",
-      "body": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cyber Attack"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "image": "/images/feed/feed-2642cf487246.jpg",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-68617ed988fe",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "excerpt": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "body": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai, Chatgpt. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Jagmeet Singh",
-      "date": "2026-11-25",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Openai",
-        "Chatgpt"
-      ],
-      "featured": false,
-      "xpReward": 43,
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
-      "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-bac2d3e3f4a6",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "excerpt": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model devel…",
-      "body": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model devel — a development drawing significant attention in the artificial intelligence and machine learning space.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Rebecca Bellan",
-      "date": "2026-11-25",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Anthropic"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/Dario-Amodei-Anthropic-viva-tech.jpg?w=1024",
       "source": "TechCrunch",
       "isLive": true
     },
@@ -915,7 +877,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 42,
       "url": "https://www.zdnet.com/innovation/claude-artifacts-desktop-apps-mac-windows/",
       "image": "/images/feed/feed-ef26a9acb704.jpg",
       "source": "ZDNet",
@@ -934,24 +896,62 @@
         "Chatgpt"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 34,
       "url": "https://www.cnet.com/tech/services-and-software/meta-muse-and-chatgpt-dots-ai-agents-save-groceries/",
       "image": "/images/feed/feed-d7dba48375d6.png",
       "source": "CNET",
       "isLive": true
+    },
+    {
+      "id": "feed-3d6e23b2e727",
+      "title": "New Gemini setting lets you keep chat history, but turn off AI training [U]",
+      "excerpt": "Google is rolling out new privacy settings for the Gemini app that will let you “keep your history while independently controlling generative AI model training.” more…",
+      "body": "Google is rolling out new privacy settings for the Gemini app that will let you “keep your history while independently controlling generative AI model training.” more — a development drawing significant attention in the artificial intelligence and machine learning space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "9to5Google",
+      "date": "2026-11-24",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Gemini"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://9to5google.com/2026/11/24/gemini-history-ai-training/",
+      "image": "/images/feed/feed-3d6e23b2e727.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-42ff55b30476",
+      "title": "I gave Gemini access to my Wallet, and it immediately started saving me money",
+      "excerpt": "Gemini gave me a little tough love and told me what I needed to hear about my finances.",
+      "body": "Gemini gave me a little tough love and told me what I needed to hear about my finances.\n\nThis report, published by ZDNet, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to ZDNet using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Artie Beaty",
+      "date": "2026-11-24",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Gemini"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://www.zdnet.com/innovation/gemini-wallet-personal-intelligence/",
+      "image": "/images/feed/feed-42ff55b30476.jpg",
+      "source": "ZDNet",
+      "isLive": true
     }
   ],
   "breakingNews": [
-    "THE VERGE: How GoPro built a better action camera at the exact right time",
-    "THE VERGE: Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
-    "DEV.TO: Introducing Vahana: run MoE models bigger than your GPU, with the same bits on every device",
-    "DEV.TO: What self-driving cars taught me about reliable AI agents",
-    "DEV.TO: Your agent can pay another agent. Here's how to make sure the work shows up first.",
-    "DEV.TO: Delayed SMS OTP Delivery Explained: Support Evidence for Login Code Failures",
-    "DEV.TO: NirmalAir: turning today's smog reading into a plan for every person at home",
-    "CLEANTECHNICA: EU’s Tesla Self-Driving Vote Postponed",
-    "POLYGON: 10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
-    "ENGADGET: How to block bad ads on your Android phone with an ad blocker"
+    "DEV.TO: I Replaced a Polling setInterval With an AbortController Timeout",
+    "DEV.TO: Is your SBOM ready for the Cyber Resilience Act? A one-minute check",
+    "DEV.TO: O que aprendi construindo meu próprio agregador de preços de streaming",
+    "DEV.TO: Your Open-Weight Model Is Executable Code: Static & Docker-Isolated Auditing with OpenWeight Forensics",
+    "DEV.TO: Mid/side stereo width in the browser: encode, scale, and export a WAV in plain JavaScript",
+    "DEV.TO: Kiri: a tiny open-source container runtime that speaks the Docker API",
+    "DEV.TO: Adobe Campaign Classic's code injection sits inside an on-premise platform",
+    "ENGADGET: Here's what you need to know before buying an Amazon Fire TV Stick",
+    "POLYGON: Chris Pratt and Anya Taylor-Joy's $1B Animated Hit Officially Lands New Streaming Home",
+    "SPACE.COM: Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)"
   ],
   "sectionVideos": {}
 }
