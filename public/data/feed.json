@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-11-29T00:53:53.118Z",
+  "fetchedAt": "2026-11-29T08:04:47.739Z",
   "articles": [
     {
-      "id": "feed-353eed92ea09",
-      "title": "Running Arch Linux (Omarchy ARM64) on the HP OmniBook 5 16\" (Snapdragon X Plus)",
-      "excerpt": "I use Arch Linux as my daily driver. When the 16-inch HP OmniBook 5 (Snapdragon X Plus, 32 GB RAM) went on a Black Friday sale, the value proposition was hard to pass up: 32 GB of fast unified memory…",
-      "body": "I use Arch Linux as my daily driver. When the 16-inch HP OmniBook 5 (Snapdragon X Plus, 32 GB RAM) went on a Black Friday sale, the value proposition was hard to pass up: 32 GB of fast unified memory in a thin, quiet chassis gives enough headroom to target local 27B quantized LLMs on the road. The catch is that official Arch Linux targets x86_64 , while Linux on Qualcomm Snapdragon X hardware still relies on community distributions, Device Tree Blobs (DTBs), and extracted vendor firmware. I pulled the trigger anyway, installed an ARM64 Arch-based system onto a USB drive, and paired an AI coding agent with a wired SSH recovery loop to turn the laptop into a usable daily machine.",
-      "author": "George Ma",
+      "id": "feed-7737be1c37a6",
+      "title": "Collecting failed runs from all my Apify actors in one dataset (and what it can't see)",
+      "excerpt": "I have 24 public actors on the Apify Store. When one of them fails for a user, the Store counts it against the actor's success rate, and I want to know why it failed. Apify doesn't show an actor's own…",
+      "body": "I have 24 public actors on the Apify Store. When one of them fails for a user, the Store counts it against the actor's success rate, and I want to know why it failed. Apify doesn't show an actor's owner anything about runs started by other users: no run object, no log, no input. There's only a 30-day count of runs per status. So I set up webhooks that write every failed, timed-out or aborted run into one dataset. The setup works and I still use it. It also turned out to have a hard limit that I should have tested on day one. Both parts below. The setup One webhook per actor, all pointing at the same dataset.",
+      "author": "Fabian",
       "date": "2026-11-29",
       "readTime": "2 min",
       "section": "software",
@@ -14,56 +14,37 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 34,
-      "url": "https://dev.to/z_george_ma/running-arch-linux-omarchy-arm64-on-the-hp-omnibook-5-16-snapdragon-x-plus-4992",
-      "image": "/images/feed/feed-353eed92ea09.webp",
+      "xpReward": 45,
+      "url": "https://dev.to/fade97/collecting-failed-runs-from-all-my-apify-actors-in-one-dataset-and-what-it-cant-see-4550",
+      "image": "/images/feed/feed-7737be1c37a6.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-f0b15c1bbf78",
-      "title": "Why Two Developers Using AI on the Same Project Generate Incompatible Code — And How We Solved It with SCAD",
-      "excerpt": "SCAD: A Software Engineering Methodology for Governing Parallel AI Agent Development When a senior developer works independently with a capable AI coding agent — such as Claude Code, Claude Desktop, o…",
-      "body": "SCAD: A Software Engineering Methodology for Governing Parallel AI Agent Development When a senior developer works independently with a capable AI coding agent — such as Claude Code, Claude Desktop, or Cursor — development velocity can feel almost magical. Entire features can materialize in minutes. However, at BDTech , when we scaled this workflow to parallel team development, we encountered a hidden bottleneck that eroded much of those productivity gains: context divergence . The Invisible Problem of Team-Based Agentic Development Imagine two developers working simultaneously on the same codebase. Developer A asks their AI agent to build the billing module. Developer B asks their agent to build the order management module.",
-      "author": "Beny Allan Rolim Barbosa Oliveira",
+      "id": "feed-1917ba8cf5a8",
+      "title": "Anya Taylor-Joy's Dark Fantasy Masterpiece Is Officially Being Removed From Netflix",
+      "excerpt": "Anya Taylor-Joy never fails to deliver a captivating performance, but that is especially true in Robert Eggers's 'The Northman.'",
+      "body": "If there’s one thing we can say for certain, it’s that Anya Taylor-Joy has incredible range as an actor. She enthralled audiences worldwide as chess prodigy Beth Harmon in Netflix’s 2020 miniseries The Queen’s Gambit , then brought families together as the kickass Princess Peach in Nintendo and Illumination’s The Super Mario Bros. Movie and The Super Mario Galaxy Movie .",
+      "author": "Aimee Hart",
       "date": "2026-11-29",
       "readTime": "2 min",
-      "section": "software",
+      "section": "gaming",
       "tags": [
-        "Developer"
+        "Gaming"
       ],
       "featured": true,
-      "xpReward": 40,
-      "url": "https://dev.to/beny_allanrolimbarbosa/why-two-developers-using-ai-on-the-same-project-generate-incompatible-code-and-how-we-solved-it-496",
-      "image": "/images/feed/feed-f0b15c1bbf78.webp",
-      "source": "Dev.to",
+      "xpReward": 30,
+      "url": "https://www.polygon.com/anya-taylor-joy-fantasy-epic-the-northman/",
+      "image": "/images/feed/feed-1917ba8cf5a8.jpg",
+      "source": "Polygon",
       "isLive": true
     },
     {
-      "id": "feed-48d03f2ddf57",
-      "title": "Implementing Signed Browser Upload URLs for Private File Storage (With Deletion Deadlines)",
-      "excerpt": "Short answer: For signed B2B documents, keep the file body out of the application server: record a durable upload intent and deletion deadline, issue a narrowly scoped upload capability, let the brows…",
-      "body": "Short answer: For signed B2B documents, keep the file body out of the application server: record a durable upload intent and deletion deadline, issue a narrowly scoped upload capability, let the browser write to private storage, and accept the document only after independently verifying the stored object. The upload response is not the commit point. Verification is. Cost begins with retained capacity Start with the bill because retention, rather than signing, usually determines the long-running shape of this system. A useful capacity model is documents per month x mean bytes per document x retained months ; request classes, retrieval, lifecycle operations, and data transfer are separate dimensions that must then be added from the selected service's current pricing documentation.",
-      "author": "IrvinCole5861",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 40,
-      "url": "https://dev.to/irvincole5861/implementing-signed-browser-upload-urls-for-private-file-storage-with-deletion-deadlines-2a5k",
-      "image": "/images/feed/feed-48d03f2ddf57.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-382c0f85f7cb",
-      "title": "How We Built a Multi-Tenant Invoicing & Inventory SaaS on Next.js 15, Cloudflare Workers & D1",
-      "excerpt": "When we started building AuraInvoice at Aura Core Digital, we wanted a fast, global invoicing and auto-stock inventory SaaS that runs at the edge with near-zero cold starts and zero credit card storag…",
-      "body": "When we started building AuraInvoice at Aura Core Digital , we wanted a fast, global invoicing and auto-stock inventory SaaS that runs at the edge with near-zero cold starts and zero credit card storage. Here is the exact stack and architecture we shipped: 1. Edge Runtime: Next.js 15 + OpenNext on Cloudflare Workers Using @opennextjs/cloudflare , our App Router pages, API routes, and server-side A4 PDF generation run directly on Cloudflare Workers with sub-20ms worker startup times worldwide. 2. Multi-Tenant Persistence: Cloudflare D1 SQL Every user's invoices, quotes, clients, inventory SKUs, stock movement audit trail, purchase orders, expenses, and time entries are isolated by authenticated account ID inside Cloudflare D1. 3.",
-      "author": "Growi SEO",
+      "id": "feed-b2686cbb2182",
+      "title": "improve-codebase-architecture in Claude Code: what \"deepening shallow modules\" means before any code moves",
+      "excerpt": "Disclosure: we run Skillselion, an independent directory of Claude Code, Codex and Cursor extensions ranked by real installs. We have no tie to Matt Pocock. Quotes come from the skill's SKILL.md at co…",
+      "body": "Disclosure: we run Skillselion, an independent directory of Claude Code, Codex and Cursor extensions ranked by real installs. We have no tie to Matt Pocock. Quotes come from the skill's SKILL.md at commit abeeaf9 , the head of main on 22 November 2026. Short answer: improve-codebase-architecture is a survey you run on purpose. You type /improve-codebase-architecture , it reads your git history and domain docs, looks for modules whose interface is nearly as complex as their code, and writes the candidates to an HTML report in your temp directory. Then it stops and asks which one to explore. Refactoring comes later, in a session you start. On 22 November 2026 Skillselion's catalog API recorded 1,294,711 installs for the improve-codebase-architecture skill listing (skills.sh registry data).",
+      "author": "Skillselion",
       "date": "2026-11-29",
       "readTime": "2 min",
       "section": "software",
@@ -71,18 +52,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 43,
-      "url": "https://dev.to/growi_seo_68c2036cdc15b54/how-we-built-a-multi-tenant-invoicing-inventory-saas-on-nextjs-15-cloudflare-workers-d1-512a",
-      "image": "/images/feed/feed-382c0f85f7cb.webp",
+      "xpReward": 45,
+      "url": "https://dev.to/skillselion/improve-codebase-architecture-in-claude-code-what-deepening-shallow-modules-means-before-any-363j",
+      "image": "/images/feed/feed-b2686cbb2182.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-9d629cc63374",
-      "title": "My directory publishes 4,289 review counts. None of them is a review.",
-      "excerpt": "Every card in my AI tool directory carries a star rating. I have never looked at where those stars come from, because the column felt like the one number on the page I could not get wrong: it was not…",
-      "body": "Every card in my AI tool directory carries a star rating. I have never looked at where those stars come from, because the column felt like the one number on the page I could not get wrong: it was not text I wrote, it was data I mirrored. Yesterday I finally traced it. Two answers, and neither one is good. The rating column has no provenance flag The schema has six models: Tool , Category , Tag , two join tables, and a crawl log. None of them can store a review. There is no review form for readers, no submission route - the app has exactly three route handlers, a click redirect, a badge renderer and an import template - and the only manual surface is an admin edit box that the 21 hand-written editorial entries in git never used to set a rating.",
-      "author": "Mindutil",
+      "id": "feed-18e9c4347836",
+      "title": "MrBeast has 528M subscribers. His typical video reaches 25% of them",
+      "excerpt": "Subscriber count is the number everyone quotes for a YouTube channel, and it is the least useful one. It only goes up, it counts people who subscribed years ago, and it says nothing about who watches…",
+      "body": "Subscriber count is the number everyone quotes for a YouTube channel, and it is the least useful one. It only goes up, it counts people who subscribed years ago, and it says nothing about who watches today. A better quick check: take a channel's recent videos, find the median views, and divide by subscribers. Call it reach. I ran that on four large channels this afternoon with a small open-source script. Here is what came back, and the code to do it yourself. The numbers Channel Subscribers Median views, 10 newest videos Reach Mrwhosetheboss 23.1M 11,268,349 49% MKBHD 21.5M 7,537,972 35% MrBeast 528M 132,741,922 25% Linus Tech Tips 16.9M 2,034,020 12% A few things stand out. The biggest channel has middling reach.",
+      "author": "Conn Ho",
       "date": "2026-11-29",
       "readTime": "2 min",
       "section": "software",
@@ -90,18 +71,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 48,
-      "url": "https://dev.to/li_yi_dcec96bf2647dec1b7e/my-directory-publishes-4289-review-counts-none-of-them-is-a-review-45e",
-      "image": "/images/feed/feed-9d629cc63374.webp",
+      "xpReward": 45,
+      "url": "https://dev.to/connho/mrbeast-has-528m-subscribers-his-typical-video-reaches-25-of-them-5ed2",
+      "image": "/images/feed/feed-18e9c4347836.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-978f76cd1620",
-      "title": "Go Poster Readiness Gates Before Publish (Keeping Every Page View Independent)",
-      "excerpt": "The page that deserves an on-call response is a published fintech campaign whose video poster cannot be served. In this proposed alert, the responder sees the campaign identifier, source revision, whe…",
-      "body": "The page that deserves an on-call response is a published fintech campaign whose video poster cannot be served. In this proposed alert, the responder sees the campaign identifier, source revision, whether a poster was stored, and whether that stored object can still be retrieved. The least complex useful design is a stored poster plus a publication-readiness check, so the first actionable signal arrives before a customer encounters the missing image. Short answer: Derive the poster once before publishing, store it as a static asset, and regenerate only when the source video changes. For a system generating short promo videos from prompts, prepare the poster when the completed source arrives at upload or ingestion; check readiness at publish rather than processing again on every page view.",
-      "author": "thomasmoore5082",
+      "id": "feed-ce3005eb3759",
+      "title": "How I run link building outreach from Claude Code",
+      "excerpt": "Liquid syntax error: Unknown tag 'endraw'",
+      "body": "Liquid syntax error: Unknown tag 'endraw'\n\nThis report, published by Dev.to, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Software. As the situation continues to evolve, professionals and enthusiasts in the software development and engineering field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Dev.to using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Vincent Schmalbach",
       "date": "2026-11-29",
       "readTime": "2 min",
       "section": "software",
@@ -109,18 +90,37 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 49,
-      "url": "https://dev.to/thomasmoore5082/go-poster-readiness-gates-before-publish-keeping-every-page-view-independent-4ph5",
-      "image": "/images/feed/feed-978f76cd1620.webp",
+      "xpReward": 44,
+      "url": "https://dev.to/vipoutreach/how-i-run-link-building-outreach-from-claude-code-2ij",
+      "image": "/images/feed/feed-ce3005eb3759.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-0c201ce8643a",
-      "title": "Alert Deduplication and Flap Suppression: Cutting IoT Alert Noise by 90%",
-      "excerpt": "A gateway that loses uplink does not produce one alert. It produces an alert per sensor for as long as it is down. With 18 sensors behind a gateway, a 40-minute outage is 720 alerts arriving at once,…",
-      "body": "A gateway that loses uplink does not produce one alert. It produces an alert per sensor for as long as it is down. With 18 sensors behind a gateway, a 40-minute outage is 720 alerts arriving at once, all describing the same event, all stamped with the sensor's local clock, and all competing with the actual incident that the operator is trying to handle. Alert noise is not a cosmetic problem. It is the mechanism by which monitoring systems get muted, and muted monitoring is worse than no monitoring because it creates false confidence. This post is the six-layer pipeline that reduced alert volume on a 2,000-sensor fleet from ~14,000 events per day to ~1,150 — a 92% reduction — while increasing the number of incidents the team acted on.",
-      "author": "mp3sss",
+      "id": "feed-4fb279fb7a0a",
+      "title": "I audited 346 sites. 61% score good, but only 1.4% reach excellent. Here are the gaps.",
+      "excerpt": "I have 346 GEO audit runs in the platform telemetry. 133 unique URLs, audited between May and November 2026. The median score is 75. The mean is 63.8. The distribution tells a story that surprises peo…",
+      "body": "I have 346 GEO audit runs in the platform telemetry. 133 unique URLs, audited between May and November 2026. The median score is 75. The mean is 63.8. The distribution tells a story that surprises people who assume their site is fine. The band distribution The GEO score uses four bands: critical (0-35), foundation (36-67), good (68-85), excellent (86-100). Critical: 28 sites (8.1%) Foundation: 103 sites (29.8%) Good: 210 sites (60.7%) Excellent: 5 sites (1.4%) 61% of sites score \"good.\" That sounds reassuring until you look at what \"good\" means. A score of 75 means the site has robots.txt, some schema, a meta description, and readable content.",
+      "author": "Juan Camilo Auriti",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 44,
+      "url": "https://dev.to/juanauriti/i-audited-346-sites-61-score-good-but-only-14-reach-excellent-here-are-the-gaps-2ph7",
+      "image": "/images/feed/feed-4fb279fb7a0a.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-3d09fa69042b",
+      "title": "When should you upgrade your GPU to RTX PRO 6000?",
+      "excerpt": "Every few months, someone asks me if it is finally time to upgrade their GPU. Usually they are looking at a spec sheet, comparing CUDA core counts, and trying to decide if the jump is worth it. Honest…",
+      "body": "Every few months, someone asks me if it is finally time to upgrade their GPU. Usually they are looking at a spec sheet, comparing CUDA core counts, and trying to decide if the jump is worth it. Honestly, that is the wrong way to think about this decision. The right signals are not on a spec sheet. They show up in your actual work, as errors, slowdowns, and workarounds you have started accepting as normal. Let me walk through what those signals actually look like, so you can tell the difference between spec envy and a genuine upgrade need. What are the real signs it is time to upgrade, instead of just spec envy? A few things, and they are all observable in your day to day work, not theoretical.",
+      "author": "Prateek Navani",
       "date": "2026-11-29",
       "readTime": "2 min",
       "section": "software",
@@ -128,10 +128,295 @@
         "Software"
       ],
       "featured": false,
-      "xpReward": 46,
-      "url": "https://dev.to/mp3sss31/alert-deduplication-and-flap-suppression-cutting-iot-alert-noise-by-90-5f9i",
-      "image": "/images/feed/feed-0c201ce8643a.webp",
+      "xpReward": 50,
+      "url": "https://dev.to/prateek_navani_157c1ed2b7/when-should-you-upgrade-your-gpu-to-rtx-pro-6000-2k1b",
+      "image": "/images/feed/feed-3d09fa69042b.webp",
       "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-6ec1a6cc23ef",
+      "title": "A SQL Query Found Two Articles With Zero Outbound Links",
+      "excerpt": "A crawler will tell you about broken links pointing at your site. It will not reliably tell you which of your own pages have no links leaving them. We found two, and we found them with four lines of S…",
+      "body": "A crawler will tell you about broken links pointing at your site. It will not reliably tell you which of your own pages have no links leaving them. We found two, and we found them with four lines of SQL. The query SELECT p . ID , p . post_title , p . post_name FROM wp_posts p WHERE p . post_type = 'post' AND p . post_status = 'publish' AND p . post_content NOT LIKE '%superwander.shop%' AND p . post_content NOT LIKE '%href=\"/%' ; Twenty-two published articles. Two of them had no internal link and no external link in the body at all — 256317 and 256433. Both were \"aftercare\" pieces: how to clean a suede bag, how to store a lambskin bag.",
+      "author": "Visen",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://dev.to/visen_7809cf1871d161956b0/a-sql-query-found-two-articles-with-zero-outbound-links-3585",
+      "image": "/images/feed/feed-6ec1a6cc23ef.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-c2d375e4adea",
+      "title": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
+      "excerpt": "There’s something undeniably fun about a little moped-style electric bike. Maybe it’s the chunky tires, the long bench seat, or the way they look like miniature motorcycles while still offering the pr…",
+      "body": "There’s something undeniably fun about a little moped-style electric bike. Maybe it’s the chunky tires, the long bench seat, or the way they look like miniature motorcycles while still offering the practicality of an electric bicycle. Whatever the reason, these little rides have become increasingly popular, especially among younger riders looking for something with a bit more personality than a traditional bicycle. And that’s exactly where the Schwinn Hurricane fits in. more…",
+      "author": "Micah Toll",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/",
+      "image": "/images/feed/feed-c2d375e4adea.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-2af733e502b1",
+      "title": "Audible's Black Friday Deal Is Live: Get 3 Months for Just $0.99 Per Month Plus $20 in Audiobook Credit",
+      "excerpt": "Both Amazon Prime and non-Prime members, new and previous subscribers are eligible.",
+      "body": "Don&#39;t miss out on Amazon&#39;s Audible Black Friday deal . Starting now and running through December 28, both Amazon Prime and non-Prime members can sign up for three months of Audible Standard for $0.99 per month. In addition to the discounted membership, you also get an extra $20 in Audible credit. This deal is valid for new and previous (currently expired) subscribers, however your mileage may vary (we noticed that some this deal doesn&#39;t show up for some account). Afterwards your subscription will convert to the standard $8.99/mo, but you can cancel the auto-renewal at any time. Audible Black Friday Deal: $0.99 Per Month + $20 in Audible Credit New and previous subscribers Amazon offers two Audible subscription tiers: Standard and Premium Plus.",
+      "author": "Eric Song",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://www.ign.com/articles/amazon-audible-deal-black-friday-sale-2026",
+      "image": "/images/feed/feed-2af733e502b1.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-7294a618f6c3",
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "excerpt": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differe…",
+      "body": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark Molecular Cloud Explanation: Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud. Here, a high concentration of dust and molecular gas absorbs practically all the visible light emitted from background stars. The eerily dark surroundings help make the interiors of molecular clouds some of the coldest and most isolated place s in the universe.",
+      "author": "NASA Breaking News",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "image": "/images/feed/feed-7294a618f6c3.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-cfd537eaf3ea",
+      "title": "8 Perfect Thriller Books That Hook You in the First 10 Pages",
+      "excerpt": "Looking for an instant page-turner? These fast-paced thriller books hook you in the first ten minutes and refuse to let up on the intrigue.",
+      "body": "The best kinds of thriller books waste little time dropping you into the thick of their burgeoning mysteries. Whether it's a missing child, a mysterious murder, a cold case with renewed insight, or a bizarre situation that defies logical explanation, such stories grab you through a combination of compelling characters and mounting intrigue . Before you know it, you’re 50 pages deep and have completely forgotten all of your other responsibilities.",
+      "author": "Ryan Epps",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://www.polygon.com/perfect-thriller-books-that-hook-you-in-the-first-10-pages/",
+      "image": "/images/feed/feed-cfd537eaf3ea.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-5e3c52695743",
+      "title": "Gas Cars Suck. People Just Don’t Realize It Yet.",
+      "excerpt": "Professor Ray Willis, Raphael Wellmann, and Peter Newman had a very interesting article a few days ago on EV adoption trends in different countries and how full electrics (BEVs) eventually take over m…",
+      "body": "Professor Ray Willis, Raphael Wellmann, and Peter Newman had a very interesting article a few days ago on EV adoption trends in different countries and how full electrics (BEVs) eventually take over markets while plug-in hybrids (PHEVs) tend to have their moment somewhere along the growth curve but then fall ... [continued] The post Gas Cars Suck. People Just Don&#8217;t Realize It Yet. appeared first on CleanTechnica .",
+      "author": "Z. S.",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://cleantechnica.com/2026/11/28/gas-cars-suck-people-just-dont-realize-it-yet/",
+      "image": "/images/feed/feed-5e3c52695743.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-a6d6c9b6bed6",
+      "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
+      "excerpt": "This budget tee is an easy win for all Zelda fans. One shirt to Hy(rule) them all.",
+      "body": "GTA 6 sure is popular, but so is Zelda (always)! The beloved franchise even has a live-action movie coming out in early 2027 to keep the hype going. With it being peak sales season right now, many Zelda fans are hitting pause on playing the Ocarina of Time remake for a minute to shop around for the best Zelda deals and gift ideas across the web for Black Friday and beyond. While I, myself was browsing deals today, I found a cool Zelda t-shirt that&#39;s not even on sale, but just happens to be super cheap, and it&#39;s from Walmart, of all places. No shade to Walmart, but I don&#39;t typically shop for graphic t-shirts there. However, I think it&#39;s one of the best Zelda shirts I&#39;ve seen in a while and definitely the best Zelda shirt Walmart has carried, in my opinion.",
+      "author": "Lindsey Salzer",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
+      "image": "/images/feed/feed-a6d6c9b6bed6.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-c9551407d204",
+      "title": "Hacker Laws",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Hacker. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Olshansky",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Hacker"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "image": "/images/feed/feed-c9551407d204.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-aa1ceed1f35b",
+      "title": "John Carpenter and William Shatner Trade Messages After Horror Director Called Star Trek Actor a 'Piece of S**t'",
+      "excerpt": "John Carpenter and William Shatner appear to have buried the hatchet after an unpleasant convention interaction resulted in the horror filmmaker calling the Star Trek actor a \"piece of s**t.\"",
+      "body": "John Carpenter and William Shatner appear to have buried the hatchet after an unpleasant convention interaction resulted in the horror filmmaker calling the Star Trek actor a &quot;piece of s**t.&quot; The unexpected internet beef between two of the most established names in horror and sci-fi history began when Carpenter made an appearance on Dropping Names with Brent and Jonny , a show hosted by Star Trek alums Brent Spiner and Jonathan Frakes. One segment saw the Halloween and The Thing director recount an interaction with the Captain Kirk actor at a past convention in Orlando, Florida, but for Carpenter, it was anything but a happy memory. &quot;Shatner was there,&quot; he recalled.",
+      "author": "Michael Cripe",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://www.ign.com/articles/john-carpenter-and-william-shatner-trade-messages-after-horror-director-called-star-trek-actor-a-piece-of-st",
+      "image": "/images/feed/feed-aa1ceed1f35b.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-b9b24d958ee2",
+      "title": "Walmart Has Big Black Friday Discounts on Christmas Inflatables Featuring Star Wars' Chewbacca and More Fan-Favorite Characters",
+      "excerpt": "Featuring Star Wars, Disney and other cute characters to chillax in your front yard.",
+      "body": "Although Black Friday itself is over, several deals are still active this weekend as we head into Cyber Monday. While many of the most popular deals revolve around video games, Blu-rays, and tech, there are great savings to find on home items as well. Some of our favorites are actually for Christmas-themed inflatables, with Walmart offering many fun mascot inflatables on sale for a limited time. If your yard is in need of some spirit, this sale can make your house one of the favorites in the neighborhood. Decorate Your Yard With These Fan-Favorite Inflatables on Sale for Black Friday There is a solid selection of inflatables on sale, with many recognizable characters to choose from.",
+      "author": "Noah Hunter",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://www.ign.com/articles/walmart-black-friday-christmas-inflatable-deals",
+      "image": "/images/feed/feed-b9b24d958ee2.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-4b332f4dd6a5",
+      "title": "Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
+      "excerpt": "Reacher star Alan Ritchson is in talks to become the Helldivers movie's leading man, officially replacing Jason Momoa in the sci-fi action adaptation.",
+      "body": "Reacher star Alan Ritchson has carved out a niche as Hollywood's most lovable big guy, starring in one of Prime Video's biggest streaming hits and unapologetic action fare like The Ministry of Ungentlemanly Warfare , Motor City , and Runner .",
+      "author": "Elijah Gonzalez",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://www.polygon.com/alan-ritchson-helldivers-movie-sony/",
+      "image": "/images/feed/feed-4b332f4dd6a5.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-29e50c48700d",
+      "title": "BYD’s Sales Abroad Up 103% in October",
+      "excerpt": "I covered BYD’s October sales a few weeks ago — the company’s fully electric passenger vehicle sales were up 40.6% year over year, its overall passenger vehicle sales were up 11.8% (because its plug-i…",
+      "body": "I covered BYD&#8217;s October sales a few weeks ago — the company&#8217;s fully electric passenger vehicle sales were up 40.6% year over year, its overall passenger vehicle sales were up 11.8% (because its plug-in hybrid sales dropped), and its commercial electric vehicle sales rose 68.3%. However, I left something out ... [continued] The post BYD&#8217;s Sales Abroad Up 103% in October appeared first on CleanTechnica .",
+      "author": "Z. S.",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://cleantechnica.com/2026/11/28/byds-sales-abroad-up-103-in-october/",
+      "image": "/images/feed/feed-29e50c48700d.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-8840c20aa51d",
+      "title": "5 charging mistakes that could ruin your phone's battery life",
+      "excerpt": "Avoid these habits to get the most out of your phone's battery.",
+      "body": "Avoid these habits to get the most out of your phone's battery.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Nimrod Aldea)",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
+      "image": "/images/feed/feed-8840c20aa51d.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-23d4619b5e4e",
+      "title": "The pros and cons of using mechanical vs. membrane keyboards",
+      "excerpt": "Mechanical keyboards have certain advantages over membrane keyboards, but each has its strengths, and what works best for you depends on what you need.",
+      "body": "Mechanical keyboards have certain advantages over membrane keyboards, but each has its strengths, and what works best for you depends on what you need.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Robin Bea)",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
+      "image": "/images/feed/feed-23d4619b5e4e.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-8f16e307128b",
+      "title": "How long is a new smart TV actually supposed to last?",
+      "excerpt": "If you're spending your hard-earned cash on a smart TV, you may want to have an idea how long it will last.",
+      "body": "If you're spending your hard-earned cash on a smart TV, you may want to have an idea how long it will last.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Isaac Egbon)",
+      "date": "2026-11-29",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
+      "image": "/images/feed/feed-8f16e307128b.jpg",
+      "source": "Engadget",
       "isLive": true
     },
     {
@@ -147,29 +432,10 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 41,
+      "xpReward": 33,
       "url": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
       "image": "/images/feed/feed-fb92aa7a8d31.jpg",
       "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-748308d83bce",
-      "title": "Game of Thrones Sets Official Return to HBO for 2027",
-      "excerpt": "Game of Thrones prequel A Knight of the Seven will get a season 2 in the first half of 2027, HBO has confirmed.",
-      "body": "With the first season of A Knight of the Seven Kingdoms and the third season of House of the Dragon airing this year, Game of Thrones fans could potentially be left out in the cold in 2027. Sure, The Mad King stage play will have a production in London next year, but what about television audiences? Luckily, HBO has confirmed the state of Game of Thrones prequel A Knight of the Seven Kingdoms ' future.",
-      "author": "Willa Rowe",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://www.polygon.com/game-of-thrones-knight-of-seven-kingdoms-season-2-date-hbo/",
-      "image": "/images/feed/feed-748308d83bce.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -185,29 +451,10 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 46,
       "url": "https://www.engadget.com/2324755/handy-ways-reuse-old-ipad/",
       "image": "/images/feed/feed-947a284a59a9.jpg",
       "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-7c0ffb76da75",
-      "title": "51 years later, the Most Unhinged Lucy 'Peanuts' Quote Is a Forgotten Masterpiece",
-      "excerpt": "This Peanuts comic strip should be a meme. Maybe now it will be",
-      "body": "Peanuts never had many actual villains (besides the Kite-Eating Tree ), but Lucy Van Pelt was its most consistent antagonist. Whether it was by bullying her brother, harassing Schroeder , or delivering yet another top-rope slam to Charlie Brown's sense of self-worth, Lucy is in Peanuts to be mean. While she does get the occasional moment of sympathy and she takes a couple of fat L’s along the way, Lucy being terrible is one of the comedic engines that powers the comic.",
-      "author": "Thomas Hindmarch",
-      "date": "2026-11-29",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://www.polygon.com/lucy-loses-peanuts/",
-      "image": "/images/feed/feed-7c0ffb76da75.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -223,7 +470,7 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 33,
+      "xpReward": 35,
       "url": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/",
       "image": "/images/feed/feed-74e9c369c42c.jpg",
       "source": "Engadget",
@@ -242,86 +489,10 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 41,
+      "xpReward": 31,
       "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
       "image": "/images/feed/feed-3d22d54b4919.jpg",
       "source": "Wired",
-      "isLive": true
-    },
-    {
-      "id": "feed-78bd0cd6a419",
-      "title": "Why you should consider using your old phone as a smart home remote",
-      "excerpt": "Sick of juggling multiple smart home apps and voice commands? Learn how to turn an old phone into a dedicated smart home remote, complete with camera feeds.",
-      "body": "Sick of juggling multiple smart home apps and voice commands? Learn how to turn an old phone into a dedicated smart home remote, complete with camera feeds.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Calvin Wankhede)",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote/",
-      "image": "/images/feed/feed-78bd0cd6a419.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-e561d88e74d0",
-      "title": "BMW explains why it’s skipping CarPlay Ultra",
-      "excerpt": "BMW made it clear last year that it has no plans to support Apple’s CarPlay Ultra platform, calling it “not so exciting.” In a new interview this week, the automaker doubled down on that decision, say…",
-      "body": "BMW made it clear last year that it has no plans to support Apple’s CarPlay Ultra platform, calling it “not so exciting.” In a new interview this week, the automaker doubled down on that decision, saying it comes down to keeping user data in-house so it’s “very secure.” 9to5Mac is supported by Twelve South: AirFly Drive converts wired CarPlay to wireless in thousands of cars. Now just $32, down from $40. more…",
-      "author": "Chance Miller",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
-      "image": "/images/feed/feed-e561d88e74d0.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-e523b98f3c85",
-      "title": "Your iPhone's camera can do a lot more than take pictures",
-      "excerpt": "The iPhone camera app has some surprisingly handy tricks that go beyond taking pictures. Here are a few lesser-known capabilities worth knowing about.",
-      "body": "The iPhone camera app has some surprisingly handy tricks that go beyond taking pictures. Here are a few lesser-known capabilities worth knowing about.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Erin Carson)",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Iphone"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/",
-      "image": "/images/feed/feed-e523b98f3c85.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-86c8bec84315",
-      "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
-      "excerpt": "The WereCleaner is the 20th highest rated game on Steam, but chances are you haven't played it. Oh, and it's also free.",
-      "body": "There are more than 12,000 free games on Steam . Some of them are incredibly popular — Apex Legends , Dota 2 , and Marvel Rivals , to name a few — and for good reason. However, Steam is also often flooded with thousands of free games that aren't worth the time of day. Then there's a third category, which is where The WereCleaner fits: phenomenal free games that, for one reason or another, didn't get the attention they deserved on launch.",
-      "author": "Ford James",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
-      "image": "/images/feed/feed-86c8bec84315.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -337,86 +508,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 34,
       "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
       "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-6cf0532c6426",
-      "title": "Ginuwine Drops AI-Made Beat-Em-Up About Breaking Into Sony And Stealing His Masters",
-      "excerpt": "My Ride: The Ginuwine Story Game is no Streets of Rage I'll say that much",
-      "body": "My Ride: The Ginuwine Story Game is no Streets of Rage I'll say that much\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zack Kotzer",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 43,
-      "url": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584",
-      "image": "/images/feed/feed-6cf0532c6426.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-c4a2a0cce470",
-      "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
-      "excerpt": "Epic Games will reveal the identity of Captain X before he performs a one-of-a-kind live show during Fortnite's Out of Time event.",
-      "body": "The end of a chapter is arguably the biggest day of the year for Fortnite players. It not only means the current season and Battle Pass will be renewed, but it also resets Battle Royale as Fortnite enters a new stage of its story. The island is replaced, and players get to see the map that they'll play on for the entirety of the year.",
-      "author": "Ashely Claudino",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Fortnite"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
-      "image": "/images/feed/feed-c4a2a0cce470.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-3cb802534d19",
-      "title": "The XGIMI Horizon Pro 30 4K Laser Projector Is $600 Off During Black Friday",
-      "excerpt": "It's a pretty good alternative to a 100\" TV.",
-      "body": "Ever wonder what it&#39;s like to watch on a movie sized screen but at the comfort of your own home, or outside? Projectors are the best way to do that, and with Black Friday deals still going strong, you can save yourself a couple of bucks in the process. You can get the XGIMI Horizon 30 Pro 4K projector from Amazon for $1899, down from its sticker price of $2499. Black Friday Deal: $600 Off the XGIMI Horizon 30 Pro 4K Projector It has built-in Google TV access right out of the box so you can watch your preferred streaming services on the projector, but you&#39;ll need HDMI cables to plug in your console or 4K Blu-ray player.",
-      "author": "Myles Obenza",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.ign.com/articles/xgimi-horizon-pro-30-4k-laser-projector-deal-black-friday-sale-2026",
-      "image": "/images/feed/feed-3cb802534d19.jpg",
-      "source": "IGN",
-      "isLive": true
-    },
-    {
-      "id": "feed-276236b993cf",
-      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
-      "excerpt": "Worth it for Grand Theft Auto 6.",
-      "body": "Sony&#39;s official pro PlayStation DualSense Edge controller is much nicer than the standard DualSense controller, and a worthy upgrade for Grand Theft Auto VI, but it&#39;s pricey at its usual $200. The PlayStation Sale that went live earlier this weeked dropped the price to $170, but there&#39;s an even better deal today. Lenovo is currently offering it for just $152 with free shipping after you apply the 10% off coupon code &quot; LENOVOBIGHOLIDAY .&quot; Black Friday Deal: 24% Off Sony PlayStation DualSense Edge The DualSense Edge is Sony&#39;s official high-end controller for the PS5 console. It offers pro-level features like grips, adjustable analog sticks, mappable rear buttons, profiles, and more.",
-      "author": "Eric Song",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Playstation"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
-      "image": "/images/feed/feed-276236b993cf.jpg",
-      "source": "IGN",
       "isLive": true
     },
     {
@@ -433,7 +528,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 51,
+      "xpReward": 43,
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
       "source": "TechCrunch",
@@ -452,7 +547,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 38,
       "url": "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday",
       "image": "/images/feed/feed-99707ad43a56.jpg",
       "source": "Space.com",
@@ -471,7 +566,7 @@
         "Openai"
       ],
       "featured": false,
-      "xpReward": 42,
+      "xpReward": 39,
       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
       "source": "TechCrunch",
@@ -491,7 +586,7 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 33,
+      "xpReward": 47,
       "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
       "image": "/images/feed/feed-8e663ed87d61.jpg",
       "source": "BleepingComputer",
@@ -510,7 +605,7 @@
         "Telescope"
       ],
       "featured": false,
-      "xpReward": 54,
+      "xpReward": 36,
       "url": "https://www.space.com/stargazing/skywatching-kit/skip-black-friday-shopping-win-a-dwarf-mini-telescope",
       "image": "/images/feed/feed-206e2ab5f501.jpg",
       "source": "Space.com",
@@ -529,7 +624,7 @@
         "Ev"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 50,
       "url": "https://cleantechnica.com/2026/11/28/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road/",
       "image": "/images/feed/feed-8d056247be3d.jpg",
       "source": "CleanTechnica",
@@ -548,7 +643,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 46,
       "url": "https://www.space.com/technology/drones/a-serious-drone-shortage-is-brewing-these-are-the-six-black-friday-drone-deals-youll-want-to-grab-now",
       "image": "/images/feed/feed-d3582e20a40c.jpg",
       "source": "Space.com",
@@ -567,7 +662,7 @@
         "Ev"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 38,
       "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/",
       "image": "/images/feed/feed-67957d196d05.jpg",
       "source": "Electrek",
@@ -586,7 +681,7 @@
         "Ev"
       ],
       "featured": false,
-      "xpReward": 44,
+      "xpReward": 52,
       "url": "https://cleantechnica.com/2026/11/28/first-look-why-the-fanttik-x9-ultra-is-staying-in-my-evs-frunk-this-winter/",
       "image": "/images/feed/feed-921ab9d72bbb.jpg",
       "source": "CleanTechnica",
@@ -605,7 +700,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 30,
+      "xpReward": 47,
       "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
       "image": "/images/feed/feed-21c7603cc0aa.jpg",
       "source": "BleepingComputer",
@@ -624,7 +719,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 41,
+      "xpReward": 34,
       "url": "https://cleantechnica.com/2026/11/28/europe-industrial-inputs-hydrogen-strategy/",
       "image": "/images/feed/feed-d1ccdd9b115c.png",
       "source": "CleanTechnica",
@@ -643,7 +738,7 @@
         "Nasa"
       ],
       "featured": false,
-      "xpReward": 36,
+      "xpReward": 50,
       "url": "https://www.space.com/astronomy/moon/how-moon-dust-and-recycled-cardboard-could-help-nasa-build-its-lunar-base",
       "image": "/images/feed/feed-b6636a4aa5a5.jpg",
       "source": "Space.com",
@@ -662,48 +757,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 31,
       "url": "https://www.space.com/stargazing/skywatching-kit/looking-for-your-first-drone-this-dji-mini-3-bundle-has-everything-you-need-for-420-dollars-this-black-friday-weekend",
       "image": "/images/feed/feed-0224de398aab.jpg",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-3ab90d0c3ecb",
-      "title": "On this day in space! Nov. 28, 1967: Astronomers Jocelyn Bell and Antony Hewish disover the 1st pulsar with Little Green Men 1 signal",
-      "excerpt": "On November 28, 1967, astronomers found the first pulsar and they called the signal Little Green Men 1. Here's why it mattered.",
-      "body": "On November 28, 1967, astronomers found the first pulsar. A pulsar is a super-dense star that rotates super fast. As the pulsar spins, it emits two beams of light in opposite directions. When astronomers look at a pulsar, it looks like a star that's flickering on and off at a steady, constant pace. The first pulsar was observed by Jocelyn Bell Burnell and Antony Hewish. They were looking at the constellation Vulpecula when they saw a star flickering with regular pulses separated by 1.33 seconds. At first they had no idea what it was, so they jokingly nicknamed the signal Little Green Men 1. After more pulsars were discovered, they were able to rule out aliens. This chart tracked the signal of the first pulsar ever discoverered on Nov. 28, 1967.",
-      "author": " Hanneke Weitering ",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-november-28-2026",
-      "image": "/images/feed/feed-3ab90d0c3ecb.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-c5e5c942bca0",
-      "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
-      "excerpt": "Between increasingly extreme weather, rising electricity demands, and the rapid expansion of data centers, energy independence is starting to look less like a talking point for doomsday preppers and m…",
-      "body": "Between increasingly extreme weather , rising electricity demands, and the rapid expansion of data centers, energy independence is starting to look less like a talking point for doomsday preppers and more like sound planning. That shift in thinking is driving more homeowners than ever towards solar-plus-battery energy solutions like the industry-leading Tesla Powerwall – but Powerwall isn’t the only game in town, anymore. UPDATE 28NOV26 : added the new Briggs &amp; Stratton 16 kWh SimpliPHI. more…",
-      "author": "Jo Borrás",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Tesla"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there/",
-      "image": "/images/feed/feed-c5e5c942bca0.png",
-      "source": "Electrek",
       "isLive": true
     },
     {
@@ -719,66 +776,28 @@
         "Security"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 37,
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
       "source": "TechCrunch",
       "isLive": true
     },
     {
-      "id": "feed-788c17f8169f",
-      "title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
-      "excerpt": "The battery chemistry helps keep costs low. The prismatic cell takes the advantages far beyond that.",
-      "body": "The battery chemistry helps keep costs low. The prismatic cell takes the advantages far beyond that.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "InsideEVs",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://insideevs.com/news/816662/ford-fathom-lfp-prismatic-battery/",
-      "image": "/images/feed/feed-788c17f8169f.jpg",
-      "source": "InsideEVs",
-      "isLive": true
-    },
-    {
-      "id": "feed-fe491984936d",
-      "title": "Harbinger scores $340M in latest funding rounds [update]",
-      "excerpt": "Electric truck maker Harbinger has been racking up wins in recent months, and after scoring a $300 million order from international shipping giant FedEx and a defense contract with the US military, th…",
-      "body": "Electric truck maker Harbinger has been racking up wins in recent months, and after scoring a $300 million order from international shipping giant FedEx and a defense contract with the US military, the company has drummed up another $240 million in Series D funding. UPDATE 28NOV2026 : now, they’ve got access to $100 million more . more…",
-      "author": "Jo Borrás",
-      "date": "2026-11-28",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/",
-      "image": "/images/feed/feed-fe491984936d.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-2db2dbaeed8c",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "id": "feed-d09e8118739d",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Malware. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "homarp",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Claude. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "abedelez",
       "date": "2026-11-28",
       "readTime": "2 min",
-      "section": "cybersecurity",
+      "section": "ai",
       "tags": [
-        "Malware"
+        "Claude"
       ],
       "featured": false,
-      "xpReward": 39,
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "image": "/images/feed/feed-2db2dbaeed8c.png",
+      "xpReward": 30,
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "image": "/images/topics/topic-ai-ml.png",
       "source": "Hacker News",
       "isLive": true
     },
@@ -814,7 +833,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 51,
+      "xpReward": 37,
       "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
       "image": "/images/feed/feed-7d1dde138b52.jpg",
       "source": "BleepingComputer",
@@ -834,7 +853,7 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 32,
       "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
       "image": "/images/feed/feed-c45d6dda9f12.jpg",
       "source": "BleepingComputer",
@@ -854,7 +873,7 @@
         "Chatgpt"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 51,
       "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
       "source": "TechCrunch",
@@ -873,7 +892,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 30,
+      "xpReward": 32,
       "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/Dario-Amodei-Anthropic-viva-tech.jpg?w=1024",
       "source": "TechCrunch",
@@ -892,7 +911,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 41,
+      "xpReward": 45,
       "url": "https://www.zdnet.com/innovation/claude-artifacts-desktop-apps-mac-windows/",
       "image": "/images/feed/feed-ef26a9acb704.jpg",
       "source": "ZDNet",
@@ -911,43 +930,24 @@
         "Chatgpt"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 34,
       "url": "https://www.cnet.com/tech/services-and-software/meta-muse-and-chatgpt-dots-ai-agents-save-groceries/",
       "image": "/images/feed/feed-d7dba48375d6.png",
       "source": "CNET",
       "isLive": true
-    },
-    {
-      "id": "feed-3d6e23b2e727",
-      "title": "New Gemini setting lets you keep chat history, but turn off AI training [U]",
-      "excerpt": "Google is rolling out new privacy settings for the Gemini app that will let you “keep your history while independently controlling generative AI model training.” more…",
-      "body": "Google is rolling out new privacy settings for the Gemini app that will let you “keep your history while independently controlling generative AI model training.” more — a development drawing significant attention in the artificial intelligence and machine learning space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "9to5Google",
-      "date": "2026-11-24",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Gemini"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://9to5google.com/2026/11/24/gemini-history-ai-training/",
-      "image": "/images/feed/feed-3d6e23b2e727.jpg",
-      "source": "9to5Mac",
-      "isLive": true
     }
   ],
   "breakingNews": [
-    "DEV.TO: Running Arch Linux (Omarchy ARM64) on the HP OmniBook 5 16\" (Snapdragon X Plus)",
-    "DEV.TO: Why Two Developers Using AI on the Same Project Generate Incompatible Code — And How We Solved It with SCAD",
-    "DEV.TO: Implementing Signed Browser Upload URLs for Private File Storage (With Deletion Deadlines)",
-    "DEV.TO: How We Built a Multi-Tenant Invoicing & Inventory SaaS on Next.js 15, Cloudflare Workers & D1",
-    "DEV.TO: My directory publishes 4,289 review counts. None of them is a review.",
-    "DEV.TO: Go Poster Readiness Gates Before Publish (Keeping Every Page View Independent)",
-    "DEV.TO: Alert Deduplication and Flap Suppression: Cutting IoT Alert Noise by 90%",
-    "ENGADGET: Are Intel Arc GPUs still worth buying in 2026?",
-    "POLYGON: Game of Thrones Sets Official Return to HBO for 2027",
-    "ENGADGET: 11 handy ways you can reuse your old iPad"
+    "DEV.TO: Collecting failed runs from all my Apify actors in one dataset (and what it can't see)",
+    "POLYGON: Anya Taylor-Joy's Dark Fantasy Masterpiece Is Officially Being Removed From Netflix",
+    "DEV.TO: improve-codebase-architecture in Claude Code: what \"deepening shallow modules\" means before any code moves",
+    "DEV.TO: MrBeast has 528M subscribers. His typical video reaches 25% of them",
+    "DEV.TO: How I run link building outreach from Claude Code",
+    "DEV.TO: I audited 346 sites. 61% score good, but only 1.4% reach excellent. Here are the gaps.",
+    "DEV.TO: When should you upgrade your GPU to RTX PRO 6000?",
+    "DEV.TO: A SQL Query Found Two Articles With Zero Outbound Links",
+    "ELECTREK: Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
+    "IGN: Audible's Black Friday Deal Is Live: Get 3 Months for Just $0.99 Per Month Plus $20 in Audiobook Credit"
   ],
   "sectionVideos": {}
 }
