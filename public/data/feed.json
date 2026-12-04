@@ -1,88 +1,31 @@
 {
-  "fetchedAt": "2026-12-04T06:31:15.334Z",
+  "fetchedAt": "2026-12-04T15:29:34.159Z",
   "articles": [
     {
-      "id": "feed-f586dd5a6339",
-      "title": "Cashback Coupons vs Instant Wallet Cashback: An Engineering Comparison",
-      "excerpt": "If you are building rewards into an Indian ecommerce or D2C product, you will hit this decision early: do you issue cashback coupons that the customer applies on a future order, or do you credit insta…",
-      "body": "If you are building rewards into an Indian ecommerce or D2C product, you will hit this decision early: do you issue cashback coupons that the customer applies on a future order, or do you credit instant cashback to a wallet they can withdraw? Both look similar in a marketing deck. Under the hood they are very different systems, with different failure modes, costs and conversion behaviour. Here is a side by side look from an engineering point of view. How cashback coupons work A coupon is a promise of a future discount. After a qualifying order, you generate a code tied to the user, with a value, a minimum order and an expiry.",
-      "author": "adi chauhan",
+      "id": "feed-32c851b79fa9",
+      "title": "Event Delegation in JavaScript: Stop Adding Listeners to Every Element",
+      "excerpt": "If you have ever built a to-do list, a comment section, or a product grid, you have probably written a loop that adds a click listener to every single button. It works — until the list grows, or new i…",
+      "body": "If you have ever built a to-do list, a comment section, or a product grid, you have probably written a loop that adds a click listener to every single button. It works — until the list grows, or new items get added later and their buttons do nothing. Event delegation fixes both problems with one listener. The idea is simple. Events in JavaScript bubble up. When you click a button inside a list, the click event travels up through the list, the container, and the body. So instead of listening on every button, you listen once on the parent and check which child was actually clicked. // The slow way: one listener per button document . querySelectorAll ( '.delete-btn' ) . forEach ( btn =&gt; { btn . addEventListener ( 'click' , ( ) =&gt; btn . closest ( 'li' ) .",
+      "author": "Arhan Khan",
       "date": "2026-12-04",
       "readTime": "2 min",
       "section": "software",
       "tags": [
-        "Software"
+        "Javascript"
       ],
       "featured": true,
-      "xpReward": 50,
-      "url": "https://dev.to/mywebrank/cashback-coupons-vs-instant-wallet-cashback-an-engineering-comparison-5caf",
-      "image": "/images/feed/feed-f586dd5a6339.webp",
+      "xpReward": 35,
+      "url": "https://dev.to/arhan_khan/event-delegation-in-javascript-stop-adding-listeners-to-every-element-87m",
+      "image": "/images/feed/feed-32c851b79fa9.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-b670e95f8996",
-      "title": "The apps that grew got bigger payments, not just more of them",
-      "excerpt": "When a small app grows, most founders picture more customers. We looked at small apps whose founders publish their real revenue and payment history, and compared their first three paid months with the…",
-      "body": "When a small app grows, most founders picture more customers. We looked at small apps whose founders publish their real revenue and payment history, and compared their first three paid months with their latest three. The ones that grew most did get more payments. But what really set them apart was that each payment got bigger. A word on the data first. These founders chose to publish their numbers, so they are not a random sample, and everything below shows what goes together, not what causes what. 1. Bigger payments went with four times the revenue We took 1,372 apps with at least eight paid months and sorted them by how the average payment changed between the first three months and the latest three.",
-      "author": "Panche I.",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 54,
-      "url": "https://dev.to/panchei/the-apps-that-grew-got-bigger-payments-not-just-more-of-them-5653",
-      "image": "/images/feed/feed-b670e95f8996.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-59ebbedcce93",
-      "title": "No OpenAI key? Build AI prototypes on the GitHub Copilot you already have",
-      "excerpt": "I wanted to try an AI feature at work. Summarise a ticket, pull fields out of an invoice, answer questions from our docs. The usual blocker came up straight away: no OpenAI key. Getting one meant a re…",
-      "body": "I wanted to try an AI feature at work. Summarise a ticket, pull fields out of an invoice, answer questions from our docs. The usual blocker came up straight away: no OpenAI key . Getting one meant a request, an approval and a budget conversation, all for an idea that might not survive the afternoon. But I already had GitHub Copilot . Most developers do now, and even the free plan gives you capable chat models. So I asked a simple question: can my own prototype talk to the Copilot I'm already signed in to? It can. I packaged the answer into one command. npm create copilot-sdk-app@latest my-poc That creates a project, installs everything, signs you in to Copilot if needed and opens a working AI chat app in your browser.",
-      "author": "Mahesh Sd",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Github"
-      ],
-      "featured": true,
-      "xpReward": 40,
-      "url": "https://dev.to/mahesh_sd_76c22cef6fa98b9/no-openai-key-build-ai-prototypes-on-the-github-copilot-you-already-have-b69",
-      "image": "/images/feed/feed-59ebbedcce93.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-fc1e687a4eb0",
-      "title": "RPG Maker MZ & MV Sprite Sheet Formats Explained: $ 3x4 Walk Sheets, 4x2 Faces, and 9x6 SV Battlers",
-      "excerpt": "If you have ever dropped a custom character PNG into an RPG Maker MZ or MV project and watched the engine slice your hero into eight tiny, misaligned fragments, you ran into RPG Maker's strict filenam…",
-      "body": "If you have ever dropped a custom character PNG into an RPG Maker MZ or MV project and watched the engine slice your hero into eight tiny, misaligned fragments, you ran into RPG Maker's strict filename and grid contract. This reference breaks down the exact pixel dimensions, $ and ! filename prefixes, direction row orders, and 18-motion side-view (SV) battler layouts for RPG Maker MZ , RPG Maker MV , and RPG Maker VX Ace —plus the five most common import bugs and how to fix them. 1. The Master Size &amp; Grid Table RPG Maker MZ and RPG Maker MV share identical character, face, and SV battler dimensions. VX Ace uses smaller 32×32 character cells. Engine Asset Type Filename Prefix Cell Size Grid (Cols × Rows) Total PNG Size Project Folder MZ / MV Single-character walk sheet $ (e.g.",
-      "author": "Trey",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 51,
-      "url": "https://dev.to/spriteai/rpg-maker-mz-mv-sprite-sheet-formats-explained-3x4-walk-sheets-4x2-faces-and-9x6-sv-battlers-1d86",
-      "image": "/images/feed/feed-fc1e687a4eb0.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-1fd9a601b1b8",
-      "title": "CODESYS disclosed a no-password code-execution flaw this week",
-      "excerpt": "CVE-2026-127148 lets an attacker run code on a CODESYS Control runtime with no password and no user action. The only requirement is network reach to the controller's online services, the interface pro…",
-      "body": "CVE-2026-127148 lets an attacker run code on a CODESYS Control runtime with no password and no user action. The only requirement is network reach to the controller's online services, the interface programming tools use to load and manage logic on the device. CERT@VDE scored it 9.8, and CISA rates it automatable, with no known exploitation as of the agency's assessment earlier this week. The bug is an out-of-bounds write in the two components that process online-service traffic, and CODESYS GmbH disclosed it this week through CERT@VDE. The affected list matters more than the single CVE number.",
-      "author": "RC",
+      "id": "feed-42dc8fc631d6",
+      "title": "How to Submit a Sitemap to Google and Bing (and Check It Actually Worked)",
+      "excerpt": "A r/SideProject thread from June 1, 2026 is titled \"Friendly reminder to submit your sitemap to Bing. Google ended up as my 5th biggest traffic source last month\". The traffic table in it puts Bing fi…",
+      "body": "A r/SideProject thread from June 1, 2026 is titled \"Friendly reminder to submit your sitemap to Bing. Google ended up as my 5th biggest traffic source last month\". The traffic table in it puts Bing first with 330 sessions (28.25%) and Google fifth with 77 (6.59%), and it had 28 upvotes and 20 comments when I read it on December 4, 2026. Submitting a sitemap is a few clicks, while proving that each search engine picked it up takes longer, and this post is about that second half. RankControl, an AI SEO and AEO platform , covers the click-by-click version for Shopify, Webflow, Wix, Squarespace and Ghost in its sitemap guide .",
+      "author": "Ram",
       "date": "2026-12-04",
       "readTime": "2 min",
       "section": "software",
@@ -91,17 +34,17 @@
       ],
       "featured": true,
       "xpReward": 52,
-      "url": "https://dev.to/randomchaos/codesys-disclosed-a-no-password-code-execution-flaw-this-week-4akb",
-      "image": "/images/feed/feed-1fd9a601b1b8.webp",
+      "url": "https://dev.to/thesearchshift/how-to-submit-a-sitemap-to-google-and-bing-and-check-it-actually-worked-2e62",
+      "image": "/images/feed/feed-42dc8fc631d6.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-ee0bae24ec59",
-      "title": "18 EasyCTF page matches show why small training platforms still need review",
-      "excerpt": "18 EasyCTF page matches show why small training platforms still need review EasyCTF Improved is unlikely to dominate a public scan, but competition services need the same asset discipline as productio…",
-      "body": "18 EasyCTF page matches show why small training platforms still need review EasyCTF Improved is unlikely to dominate a public scan, but competition services need the same asset discipline as production applications. CVE-2026-129346 affects versions 1.4p through 1.4p2 and may expose questions before a contest begins. Version 1.4p3 fixes the issue. Observed count and scope ZoomEye query: (title=\"EasyCTF\" || http.body=\"EasyCTF\") The query returned 18 matches at 2026-12-03T23:44:01Z with sub_type=all , page 1, and page size 1. The count is a combination of title and body signals. Use the small list deliberately Review the 18 records by host, certificate, organization, and page purpose. Separate live events from demos, archives, and documentation.",
-      "author": "johnettwawers",
+      "id": "feed-c7146d80f56a",
+      "title": "How I Make YouTube Tutorials and Shorts with Code, Not a Video Editor",
+      "excerpt": "When I started my YouTube channel, I hit the same wall many creators hit: editing. A ten-minute tutorial can take hours to edit, and Shorts need fast cuts, captions and motion every few seconds. I wan…",
+      "body": "When I started my YouTube channel, I hit the same wall many creators hit: editing. A ten-minute tutorial can take hours to edit, and Shorts need fast cuts, captions and motion every few seconds. I wanted to publish dozens of videos in a consistent style, and doing that by hand was not realistic for one person. So I stopped treating videos as something to edit and started treating them as something to generate . Today almost every video on my channel is built from a written script by a pipeline of free and open tools. This post explains how that pipeline works and what I learned building it. The core idea: a video is data A tutorial video is mostly a sequence of scenes. Each scene has some spoken text, a visual (a title, a diagram, a list, a comparison, a chart), and a duration.",
+      "author": "Omkar Ghate",
       "date": "2026-12-04",
       "readTime": "2 min",
       "section": "software",
@@ -109,18 +52,75 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 54,
-      "url": "https://dev.to/johnettwawers/18-easyctf-page-matches-show-why-small-training-platforms-still-need-review-am9",
-      "image": "/images/feed/feed-ee0bae24ec59.webp",
+      "xpReward": 34,
+      "url": "https://dev.to/omkarghate0777/how-i-make-youtube-tutorials-and-shorts-with-code-not-a-video-editor-310i",
+      "image": "/images/feed/feed-c7146d80f56a.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-b0c555a85a9b",
-      "title": "I built StacklyUI: 50+ animated, accessible React components you can copy or install",
-      "excerpt": "I've been building StacklyUI, an open-source React component library, and it's ready for feedback. I wanted components that feel alive (motion built in) without giving up accessibility or theming. 50+…",
-      "body": "I've been building StacklyUI , an open-source React component library, and it's ready for feedback. I wanted components that feel alive (motion built in) without giving up accessibility or theming. What's in it 50+ components built on Radix primitives, with accessibility as the base Light and dark themes using OKLCH design tokens Motion built in , with prefers-reduced-motion respected A few playful ones too: dice roller, scratch card, coin flip, memory match Two ways to use it Copy the source with the registry CLI and own every line: pnpm dlx shadcn@latest add @stacklyui/spotlight-card Or install the package: npm i @stacklyui/ui motion react react-dom import { Button , GradientText , SpotlightCard } from \"@stacklyui/ui\" ; import \"@stacklyui/ui/styles.css\" ; export function Example ( ) { re…",
-      "author": "Soumyajit Basak",
+      "id": "feed-4763812f2403",
+      "title": "A Flutter command palette where the search is the hard part",
+      "excerpt": "A command palette looks like a text field with a list under it. The list is the easy half. Everything that made mine take three rewrites was underneath the field: a ranking nobody could predict, resul…",
+      "body": "A command palette looks like a text field with a list under it. The list is the easy half. Everything that made mine take three rewrites was underneath the field: a ranking nobody could predict, results that arrived for a query the user had already left, and a keyboard that fought the caret. I built it with no third-party packages — pure Dart scoring, a ChangeNotifier controller, widgets on top — and ran it at 320 dp with 3.0× text. These are the parts that only break once real data, real typing speed and a real keyboard are in the room. 1. The field is part of the score, not a tiebreaker My first ranker searched the label, the subtitle and the body, and sorted by \"how well did the query match\".",
+      "author": "Stephen Color",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 45,
+      "url": "https://dev.to/stephencolor/a-flutter-command-palette-where-the-search-is-the-hard-part-4e02",
+      "image": "/images/feed/feed-4763812f2403.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-1355eabb34ad",
+      "title": "How I Automated YouTube Uploads for Free with GitHub Actions",
+      "excerpt": "I run a YouTube channel called Omilabs that publishes tutorials and Shorts about voice AI and AI agents. At one point I had more than a hundred finished videos waiting to go live, and uploading them b…",
+      "body": "I run a YouTube channel called Omilabs that publishes tutorials and Shorts about voice AI and AI agents. At one point I had more than a hundred finished videos waiting to go live, and uploading them by hand, writing titles and descriptions, adding thumbnails and scheduling each one, would have taken days. So I built a small system that uploads and schedules everything automatically, costs nothing to run, and does not depend on my laptop being switched on. This post explains how it works, the mistakes I made on the way, and how you can build something similar for your own channel. The first version failed My first attempt was a script running on a cloud machine that I used for development. It worked well for a few days.",
+      "author": "Omkar Ghate",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Github"
+      ],
+      "featured": true,
+      "xpReward": 42,
+      "url": "https://dev.to/omkarghate0777/how-i-automated-youtube-uploads-for-free-with-github-actions-jf8",
+      "image": "/images/feed/feed-1355eabb34ad.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-d172ed6e1e02",
+      "title": "What's the worst double-execution bug you've seen in production?",
+      "excerpt": "A request times out. The caller retries. Both attempts actually succeeded. It happens with card authorisations, instant bank transfers, webhooks, message queues, and now with AI agents calling write t…",
+      "body": "A request times out. The caller retries. Both attempts actually succeeded. It happens with card authorisations, instant bank transfers, webhooks, message queues, and now with AI agents calling write tools. The pattern is old, but it keeps finding new places to hide. I'm collecting real stories so others can learn the failure shapes without living through them. If you're willing to share: What got executed twice? (a payment, an email, an order, a job, a database write…) What caused the retry? (a timeout, a deploy, a consumer restart, a client library default…) How was it caught? (a customer complaint, reconciliation, an alert, luck…) What fixed it for good? (idempotency keys, outbox pattern, reversal flows, exactly-once claims you later regretted…) Anonymise anything you need to.",
+      "author": "digbijoylabs",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 41,
+      "url": "https://dev.to/digbijoylabs/whats-the-worst-double-execution-bug-youve-seen-in-production-46ld",
+      "image": "/images/feed/feed-d172ed6e1e02.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-8ccf6a0c0766",
+      "title": "Agent harnesses need their eBPF: notes from the payments side on verified policies",
+      "excerpt": "This week's most-discussed agent infrastructure post on Hacker News was Agent Harnesses Need Their eBPF by Ron Yifeng Wang and Aditya Akella (UT Austin). It's worth reading in full. Here's my short su…",
+      "body": "This week's most-discussed agent infrastructure post on Hacker News was Agent Harnesses Need Their eBPF by Ron Yifeng Wang and Aditya Akella (UT Austin). It's worth reading in full. Here's my short summary and a few notes from building systems where a wrong retry costs real money. What the post argues Coding agents run inside harnesses with fixed rules chosen by the harness developer: when to compact context, how to summarise, how much reasoning effort to spend. The agent often knows better, so there's growing interest in letting agents change their own harness. The authors' point is that the exokernel model (\"each app manages its own resources and suffers its own bugs\") breaks down here. A bad agent-written policy doesn't only hurt the agent.",
+      "author": "digbijoylabs",
       "date": "2026-12-04",
       "readTime": "2 min",
       "section": "software",
@@ -128,18 +128,170 @@
         "Software"
       ],
       "featured": false,
-      "xpReward": 32,
-      "url": "https://dev.to/soumyajiitttt/i-built-stacklyui-50-animated-accessible-react-components-you-can-copy-or-install-19dh",
-      "image": "/images/feed/feed-b0c555a85a9b.webp",
+      "xpReward": 48,
+      "url": "https://dev.to/digbijoylabs/agent-harnesses-need-their-ebpf-notes-from-the-payments-side-on-verified-policies-4m71",
+      "image": "/images/feed/feed-8ccf6a0c0766.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-9732e4492087",
-      "title": "Lenovo Coupon Codes: 15% Off in December 2026",
-      "excerpt": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
-      "body": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Luke Larsen",
+      "id": "feed-aebcb8e8aa4c",
+      "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
+      "excerpt": "A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.",
+      "body": "A former NASA contractor pleaded guilty yesterday (Dec. 2) as federal prosecutors said he attempted to sell a lunar rover wheel on Facebook. The department said the contractor attempted to use Facebook Marketplace to sell a wheel for $2,000 from NASA's Volatiles Investigating Polar Exploration Rover (VIPER) moon rover, which is expected to fly no earlier than late 2027 for a mission to the moon's south pole. The contractor pled guilty to a count of theft of government property, according to a Department of Justice release on the matter. Sentencing will be set for February. \"A NASA employee discovered the listing and reported it to authorities at Johnson Space Center,\" the justice department stated.",
+      "author": " Elizabeth Howell ",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Nasa"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs",
+      "image": "/images/feed/feed-aebcb8e8aa4c.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-54c322252b75",
+      "title": "Dispatch Season 2 Has Finally Been Officially Announced",
+      "excerpt": "Dispatch developer AdHoc Studio has confirmed the superhero narrative game will get a second season after all",
+      "body": "AdHoc Studio's 2025 choice-based superhero comedy Dispatch was a standout in a year packed with great games. Made by a team of former Telltale developers , Dispatch has top-notch writing and a star-studded cast featuring Breaking Bad 's Aaron Paul alongside industry vets like Travis Willingham and Laura Bailey. Fans have been asking for a second season, and the studio has confirmed one is in the works.",
+      "author": "Willa Rowe",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://www.polygon.com/dispatch-season-2-finally-confirmed/",
+      "image": "/images/feed/feed-54c322252b75.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-2382fb85da75",
+      "title": "Zero recalls its cheapest new electric motorcycles over unexpected power surge",
+      "excerpt": "Zero Motorcycles has issued a recall for its new XB and XE electric off-road motorcycles over a cruise control issue that can cause the bikes to unexpectedly increase power, creating a potential crash…",
+      "body": "Zero Motorcycles has issued a recall for its new XB and XE electric off-road motorcycles over a cruise control issue that can cause the bikes to unexpectedly increase power, creating a potential crash — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Electric Motor. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Micah Toll",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Electric Motor"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://electrek.co/2026/12/04/zero-recalls-its-cheapest-new-electric-motorcycles-over-unexpected-power-surge/",
+      "image": "/images/feed/feed-2382fb85da75.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-9519e1b4374a",
+      "title": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on",
+      "excerpt": "iOS 27.3 is coming soon, and it’s a big update for all iPhone users, but especially iPhone Duo owners. Here’s a new setting coming in iOS 27.3 that lots of iPhone Duo users will want to turn on. more…",
+      "body": "iOS 27.3 is coming soon, and it’s a big update for all iPhone users, but especially iPhone Duo owners. Here’s a new setting coming in iOS 27.3 that lots of iPhone Duo users will want to turn on. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Ryan Christoffel",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Iphone"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on/",
+      "image": "/images/feed/feed-9519e1b4374a.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-a31f2ab28f2b",
+      "title": "The 10 Greatest Marvel Video Games In History",
+      "excerpt": "The best Marvel games of all time run the gamut across genres. Here are the best Marvel video games of all time.",
+      "body": "Marvel heroes have been mainstays in video games since 1982, when Spider-Man first swung onto the Atari 2600 in a titular outing. But not every attempt to bring the dynamic heroes to digital life has met with success (if you don’t remember The Uncanny X-Men on the NES, your life is better for it).",
+      "author": "Jason Venter",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Video Game"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://www.polygon.com/best-marvel-games/",
+      "image": "/images/feed/feed-a31f2ab28f2b.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-c2e95a2938c1",
+      "title": "Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14",
+      "excerpt": "Tesla started pushing its “Full Self-Driving” software to owners in China today, selling it as “Tesla Assisted Driving” for ¥64,000 ($9,600). Only 10 vehicle configurations qualify, all with Tesla’s A…",
+      "body": "Tesla started pushing its “Full Self-Driving” software to owners in China today, selling it as “Tesla Assisted Driving” for ¥64,000 ($9,600). Only 10 vehicle configurations qualify, all with Tesla’s AI4 computer. A China-based Tesla representative told Bloomberg the company has “partial approval” for the features. Nobody has said which part is missing. But the product itself tells you a lot. more…",
+      "author": "Fred Lambert",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Hands-on"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
+      "image": "/images/feed/feed-c2e95a2938c1.png",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-7fede074034c",
+      "title": "One of Gaming's Best Trilogies Officially Ends Next Year",
+      "excerpt": "The Talos Principle 3 will launch next spring, bringing Croteam's acclaimed puzzle series to a close.",
+      "body": "The Talos Principle 3 , the final installment of Croteam's critically acclaimed puzzle series, finally has a release date. It's set to launch on March 11, 2027 for PlayStation 5, Windows PC, and Xbox Series X.",
+      "author": "Giovanni Colantonio",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://www.polygon.com/the-talos-principle-3-release-date/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/talos-principle-3-puzzles.png",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-633baafb2fe9",
+      "title": "Disney’s Hexed Released Date for Disney Plus, Streaming, Blu-ray, and DVD: Our Best Predictions",
+      "excerpt": "Here’s when you can open a portal to the world of witches in your living room",
+      "body": "Hexed puts a witchy spin on the Disney princess movie, following a rebellious teenage girl as she discovers her secret powers and birthright in the magical realm of Hexe. To help all witches and wizards oppressed by the wicked Queen Celeste (Jodie Foster), Billie (Hailee Steinfeld) needs to forge a better relationship with her overprotective mom, Alice (Rashida Jones). If you’re a big Disney fan or looking to prove to your kids that their parents can secretly be super cool, you might be wondering when Hexed will be available to watch at home. Here is our best estimate of when you’ll be able to open a portal to Hexe in your living room.",
+      "author": "Sam Nelson",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://www.polygon.com/disney-hexed-movie-streaming-release-date-vod-disney-plus/",
+      "image": "/images/feed/feed-633baafb2fe9.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-e6b3a8089ea0",
+      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+      "excerpt": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Goo…",
+      "body": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon , matching its Black Friday low. Other colors are also on sale for $299.99 ($100 off) at Amazon , Best Buy , and Walmart . Google Pixel Watch 5 Where to Buy: $399.99 $284.99 at Amazon (41mm, Wi-Fi) $399.99 $299.99 at Best Buy $429.99 $326 at Amazon (45mm, Wi-Fi) While the Watch 5 isn’t a significant hardware upgrade over its predecessor, it remains the Android smartwatch most people should buy. Google made some minor improvements to the processor and battery, but the most notable changes are on the software side.",
+      "author": "Sheena Vasani",
       "date": "2026-12-04",
       "readTime": "2 min",
       "section": "gadgets",
@@ -147,18 +299,76 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 54,
-      "url": "https://www.wired.com/story/lenovo-coupon-code/",
-      "image": "/images/feed/feed-9732e4492087.png",
-      "source": "Wired",
+      "xpReward": 34,
+      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "image": "/images/feed/feed-e6b3a8089ea0.png",
+      "source": "The Verge",
       "isLive": true
     },
     {
-      "id": "feed-d62697390c43",
-      "title": "Spotify won’t introduce you to your Wrapped Audio Twin, so fans are doing it themselves",
-      "excerpt": "Wrapped 2026 gives you a musical twin, and now fan-made sites claim they can help you get in touch with yours.",
-      "body": "TL;DR Spotify Wrapped 2026’s new Audio Twin feature matches you with another listener who has similar taste, but there’s no way to contact them. Users are now asking Spotify to add an opt-in way to connect with their musical twins. In the meantime, several unofficial fan-made sites have popped up that try to match Spotify Audio Twins using screenshots of Wrapped cards. Audio Twin is one of the headline additions to Spotify Wrapped 2026 . It anonymously pairs you with someone elsewhere in the world whose listening habits look a lot like yours. And as it turns out, a lot of people would really like to meet that someone.",
-      "author": "Adamya Sharma",
+      "id": "feed-e98e6294154a",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "excerpt": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analys…",
+      "body": "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Orion spacecraft captures the Moon and the Earth in one frame during the Artemis II crew’s deep space journey on the sixth day of the mission. Credit: NASA As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond low Earth orbit, offering insights that could help NASA expand tracking capabilities for Artemis IV and other lunar missions.",
+      "author": "Katrina Lee",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Artemis",
+        "Nasa"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "image": "/images/feed/feed-e98e6294154a.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-31a7f3860476",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "excerpt": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers…",
+      "body": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "author": "Sponsored by Gen Digital",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "image": "/images/feed/feed-31a7f3860476.jpg",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-7715da80b295",
+      "title": "Notorious Celebrity Gatecrasher Lunges At Chris Hemsworth During Avengers: Doomsday Interview",
+      "excerpt": "The Thor actor was promoting the upcoming MCU crossover movie in Australia",
+      "body": "The Thor actor was promoting the upcoming MCU crossover movie in Australia\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Kenneth Shepard",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://kotaku.com/chris-hemsworth-johnson-wen-avengers-doomsday-rush-barricade-wicked-2001004195",
+      "image": "/images/feed/feed-7715da80b295.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-fb9ef279c7e3",
+      "title": "Apple TV hit series named among 10 best shows of the year",
+      "excerpt": "The American Film Institute has just named its prestigious 10 best TV shows of the year, and two hit Apple TV series made the 2026 list. more…",
+      "body": "The American Film Institute has just named its prestigious 10 best TV shows of the year, and two hit Apple TV series made the 2026 list. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Ryan Christoffel",
       "date": "2026-12-04",
       "readTime": "2 min",
       "section": "gadgets",
@@ -166,17 +376,229 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 35,
-      "url": "https://www.androidauthority.com/spotify-wrapped-2026-audio-twin-find-match-fan-sites-3742856/",
-      "image": "/images/feed/feed-d62697390c43.jpg",
-      "source": "Android Authority",
+      "xpReward": 41,
+      "url": "https://9to5mac.com/2026/12/04/apple-tv-hit-series-named-among-10-best-shows-of-the-year-2026/",
+      "image": "/images/feed/feed-fb9ef279c7e3.jpg",
+      "source": "9to5Mac",
       "isLive": true
     },
     {
-      "id": "feed-81fe46e5e90e",
-      "title": "Google releases Android 17 QPR2 source code, unlocking months of updates for custom ROMs",
-      "excerpt": "The next major source code drop isn't expected until mid-2027.",
-      "body": "TL;DR Google has published Android 17 QPR2 source code to AOSP, its first full platform source code release since June 2026. The release gives custom ROM developers access to platform changes from QPR1 and QPR2, including improved multitasking, easier sideloading, and new privacy controls. Google is also preparing developers for stricter file access permissions in Android 18, which is expected to coincide with the next major AOSP source code release. Google’s decision to halve the frequency of Android source code releases at the beginning of 2026 meant custom ROM developers would have to wait months to get their hands on some of the latest platform changes.",
+      "id": "feed-1847862713a5",
+      "title": "Genshin Impact version 7.3 livestream codes",
+      "excerpt": "Redeem these Genshin Impact codes from the version 7.3 livestream to get some free and easy Primogems.",
+      "body": "Hoyoverse just wrapped up the Genshin Impact version 7.3 preview livestream, showing off all sorts of details about the upcoming patch. Most importantly, there were several codes that award Primogems and other rewards shown during the stream. Our Genshin Impact 7.3 livestream code list provides you with the three stream codes for rewards and explains how to redeem them.",
+      "author": "Julia Lee",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://www.polygon.com/genshin-impact-version-7-3-livestream-code-redeem/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/anastasya-1.png",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-255966415e2b",
+      "title": "More Previously Unseen Clips of Avengers: Doomsday Are Hitting the Internet",
+      "excerpt": "More previously unseen clips of Avengers: Doomsday are hitting the internet as its official release date nears.",
+      "body": "More previously unseen clips of Avengers: Doomsday are hitting the internet as its official release date nears. Good Morning America today showed off Chris Hemsworth’s Thor battling Robert Downey Jr.’s Doom on the same battlefield we’ve seen so much of in pre-launch trailers and TV spots. We have a better, longer look at how this fight players out in the clip, below. Thor, wielding Stormbreaker, strikes the ground, sending lightning bolting towards Doom. Doom effortlessly defends himself, raising a fist wreathed in green magic that in turns raises material from the ground to form an absorption shield of sorts. Doom then uses his other hand to send the material back at Thor, who tries in vain to strike it down.",
+      "author": "Wesley Yin-Poole",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://www.ign.com/articles/more-previously-unseen-clips-of-avengers-doomsday-are-hitting-the-internet",
+      "image": "/images/feed/feed-255966415e2b.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-d29b527fbb40",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "excerpt": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "body": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Malware, Hacker. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Bill Toulas",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Malware",
+        "Hacker"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "image": "/images/feed/feed-d29b527fbb40.jpg",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-a9013ada7dba",
+      "title": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
+      "excerpt": "The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.",
+      "body": "There are plenty of great Alien games around, but if you're a Xenomorph fan of a certain age, the 90s FPS is as enduring in your heart as the creature on its cover. A Doom -like filled with extraterrestrial bugs and pulse rifles? What's not to love? Well, dust off those nostalgia glasses, because \"Alien Trilogy\" is coming back with a remaster thanks to publisher Atari and Nightdive Studios, a developer known for its killer retro remasters . We don't have a fixed release date beyond \"2027\" at this point, but we do know that this \"Definitive Edition\" is bringing it back with all levels of the original release, enhanced visuals (while retaining its retro identity), the ability to toggle between the old and new graphics, quality-of-life features, and an \"enhanced difficulty\" mode.",
+      "author": " Fran Ruiz ",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027",
+      "image": "/images/feed/feed-a9013ada7dba.png",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-22493289fc56",
+      "title": "The Kindle is finally a great gadget",
+      "excerpt": "The Kindle, Kindle Colorsoft, and Kindle Paperwhite. You do not need all three. I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ev…",
+      "body": "The Kindle, Kindle Colorsoft, and Kindle Paperwhite. You do not need all three. I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) I could show you every generation of Kindle Paperwhite, all the way back to 2012, and the only way you'd really be able to tell the difference is the bezel sizes. If you didn't know any better, you might think the 2016 Oasis was still the fanciest thing in the lineup. You might even be right. The newest Kindles, though? They're n … Read the full story at The Verge.",
+      "author": "David Pierce",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadget"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "image": "/images/feed/feed-22493289fc56.jpg",
+      "source": "The Verge",
+      "isLive": true
+    },
+    {
+      "id": "feed-277f68ff6d6f",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers ac…",
+      "body": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" DoorDash said. \"For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding c … Read the full story at The Verge.",
+      "author": "Jess Weatherbed",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "image": "/images/feed/feed-277f68ff6d6f.jpg",
+      "source": "The Verge",
+      "isLive": true
+    },
+    {
+      "id": "feed-c75a9e02b7ed",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "jcolot",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "image": "/images/feed/feed-c75a9e02b7ed.jpg",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-1ca520f10be2",
+      "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
+      "excerpt": "The Tesla Model 3 squeezed more miles out of each kilowatt-hour, but it still finished 71 miles behind the BMW on a drive from England into Scotland.",
+      "body": "The Tesla Model 3 squeezed more miles out of each kilowatt-hour, but it still finished 71 miles behind the BMW on a drive from England into Scotland.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "InsideEVs",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 33,
+      "url": "https://insideevs.com/news/817826/electric-sedans-group-range-test/",
+      "image": "/images/feed/feed-1ca520f10be2.jpg",
+      "source": "InsideEVs",
+      "isLive": true
+    },
+    {
+      "id": "feed-a92f62432030",
+      "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
+      "excerpt": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.",
+      "body": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4), four of which will observe our planet in radar light. A Falcon 9 rocket lifted off from Florida's Cape Canaveral Space Force Station today at 7:55 a.m. EST (1155 GMT), carrying two synthetic aperture radar (SAR) spacecraft for the Canadian company MDA and two for the Finnish firm ICEYE. The fifth satellite — Rose, also known as PECCY — is more mysterious. We know that Rose was manifested by the Texas-based company SEOPS, but we don't know what exactly it will do in the final frontier. SpaceX launches a Falcon 9 rocket on the MDA-Chorus mission on Dec. 4, 2026. (Image credit: SpaceX) The Falcon 9's two stages separated on schedule about 2.5 minutes into today's flight.",
+      "author": " Mike Wall ",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Spacex",
+        "Spacecraft",
+        "Satellite"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+      "image": "/images/feed/feed-a92f62432030.png",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-056f5d2d84a1",
+      "title": "NYC just voted to ban its fastest street-legal e-bikes",
+      "excerpt": "New York City is moving to eliminate Class 3 electric bicycles from its streets, after the City Council voted this week to ban both the sale and eventual operation of the faster category of legal e-bi…",
+      "body": "New York City is moving to eliminate Class 3 electric bicycles from its streets, after the City Council voted this week to ban both the sale and eventual operation of the faster category of legal e-bi — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Micah Toll",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://electrek.co/2026/12/04/nyc-just-voted-to-ban-its-fastest-street-legal-e-bikes/",
+      "image": "/images/feed/feed-056f5d2d84a1.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-f8970237f807",
+      "title": "Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor",
+      "excerpt": "This version of the Odyssey G8 is the first 6K gaming monitor, but far from the best one today.",
+      "body": "This version of the Odyssey G8 is the first 6K gaming monitor, but far from the best one today.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Devindra Hardawar)",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/",
+      "image": "/images/feed/feed-f8970237f807.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-a137aff9d19f",
+      "title": "Android 17 breaks Ray-Ban Meta calls on some phones",
+      "excerpt": "One phone maker already has a fix lined up for December.",
+      "body": "TL;DR Some Motorola and Nothing phone owners report that their Ray-Ban Meta glasses can no longer handle calls after updating to Android 17. Regular phone calls and WhatsApp calls are affected, but music playback and other media audio continue to work. Motorola is investigating the issue, while Nothing has prepared a fix for its December software update. Ray-Ban Meta glasses let you take calls without reaching for your phone, but upgrading to Android 17 could take that convenience away. Some Motorola and Nothing phone owners have found they can’t make or receive calls through their smart glasses after the update, even though music and other Bluetooth audio features work normally. While both manufacturers are aware of the problem, only one has provided a timeline for a fix.",
       "author": "Hillary Keverenge",
       "date": "2026-12-04",
       "readTime": "2 min",
@@ -185,48 +607,200 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 36,
-      "url": "https://www.androidauthority.com/android-17-qpr2-aosp-source-code-3742851/",
-      "image": "/images/feed/feed-81fe46e5e90e.jpg",
+      "xpReward": 52,
+      "url": "https://www.androidauthority.com/ray-ban-meta-android-17-calling-issues-3743027/",
+      "image": "/images/feed/feed-a137aff9d19f.jpg",
       "source": "Android Authority",
       "isLive": true
     },
     {
-      "id": "feed-82bee18cc650",
-      "title": "Samsung’s new PlayConnect service lets you chat with your gaming friends without opening a game",
-      "excerpt": "Staying in touch with your gaming friends could get a lot easier.",
-      "body": "TL;DR Samsung has unveiled PlayConnect, a service that links game accounts with your Galaxy phone’s built-in apps. It works with Messages, Contacts, Calendar, Now Brief, and Gaming Hub. The service is expected to launch in South Korea in Q1 2027. Samsung has been building out its Galaxy ecosystem and integrating more services into its built-in apps and features. Now, it has teamed up with Nexon Games and launched a new service that does a similar job for games. At a media briefing in South Korea, Samsung unveiled PlayConnect, a new service that connects your game accounts to five Galaxy apps: Messages, Contacts, Calendar, Now Brief, and Gaming Hub (via Financial News ).",
-      "author": "Akshay Gangwar",
+      "id": "feed-5bd2716a4332",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbit…",
+      "body": "This is today&#8217;s edition of The Download , our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. It’s uncrowded, and satellites there could provide faster communications networks and sharper images of Earth’s surface. But there’s one big problem: atmospheric drag, which causes satellites to spiral ever lower until they burn up. A DARPA program aims to solve it with an air-breathing electric engine, which would use the thin air around it as propellant.",
+      "author": "Thomas Macaulay",
       "date": "2026-12-04",
       "readTime": "2 min",
-      "section": "gadgets",
+      "section": "space",
       "tags": [
-        "Gadgets"
+        "Satellite"
       ],
       "featured": false,
-      "xpReward": 31,
-      "url": "https://www.androidauthority.com/samsung-playconnect-gaming-chats-galaxy-apps-3742857/",
-      "image": "/images/feed/feed-82bee18cc650.jpg",
-      "source": "Android Authority",
+      "xpReward": 35,
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "image": "/images/feed/feed-5bd2716a4332.jpg",
+      "source": "MIT Tech Review",
       "isLive": true
     },
     {
-      "id": "feed-0b78fb37e81a",
-      "title": "36 Years Later, Kevin Bacon's Legendary Sci-Fi Thriller Is Free to Watch on YouTube",
-      "excerpt": "Careful, they sense vibrations",
-      "body": "There are surprisingly few movies that have genuinely universal acclaim. You can almost always find somebody who didn't care for even the most popular film. Sometimes they're simply a contrarian looking for attention or an ideologue with an axe to grind, but there are often valid reasons behind someone's dislike. That's part of the point of criticism as a field of inquiry. You learn more about your own opinions and why you have them by reading other people's informed takes.",
-      "author": "Thomas Hindmarch",
+      "id": "feed-90949af529d5",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "excerpt": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "body": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Exploit. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Bill Toulas",
       "date": "2026-12-04",
       "readTime": "2 min",
-      "section": "gaming",
+      "section": "cybersecurity",
       "tags": [
-        "Gaming"
+        "Exploit"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "image": "/images/feed/feed-90949af529d5.jpg",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-1d199ebd69fc",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "excerpt": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an a…",
+      "body": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Hacker"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "image": "/images/feed/feed-1d199ebd69fc.png",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-80629beb89c5",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "excerpt": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own…",
+      "body": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "image": "/images/feed/feed-80629beb89c5.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-967c26e48b19",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "excerpt": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framewor…",
+      "body": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
       ],
       "featured": false,
       "xpReward": 46,
-      "url": "https://www.polygon.com/tremors-free-youtube/",
-      "image": "/images/feed/feed-0b78fb37e81a.jpg",
-      "source": "Polygon",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "image": "/images/feed/feed-967c26e48b19.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-9d41f420f682",
+      "title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
+      "excerpt": "The Geminid meteor shower is active from Dec. 4-20, bringing the possibility of shooting stars to the autumn night sky.",
+      "body": "The Geminid meteor shower has begun! Over the coming weeks, Earth will plunge through the debris trail associated with asteroid 3200 Phaethon, treating skywatchers to one of the most spectacular shooting star displays of 2026. Geminid meteors are visible from Dec. 4-20, as tiny pieces of debris from 3200 Phaethon collide with Earth 's atmosphere at speeds of up to 79,000 miles per hour (126,000 kmph) , producing bright streaks of light as they heat up and vaporize in Earth's atmosphere. The shower peaks overnight on Dec. 13-14, as Earth passes through the densest part of 3200 Phaethon's debris field.",
+      "author": " Anthony Wood ",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
+      "image": "/images/feed/feed-9d41f420f682.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-bce34ad747c9",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "excerpt": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remai…",
+      "body": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it as propellant. Most satellites occupy low Earth orbit, or LEO, which extends from 100 to 2,000 kilometers. Very low Earth orbit, or VLEO,&nbsp;is the lowest part of this range, extending from about 400 kilometers above the surface down to 100 kilometers.",
+      "author": "David Hambling",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Orbit"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "image": "/images/feed/feed-bce34ad747c9.jpg",
+      "source": "MIT Tech Review",
+      "isLive": true
+    },
+    {
+      "id": "feed-64255b3fe4d2",
+      "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
+      "excerpt": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
+      "body": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Ritsuko Kawai",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Gemini"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
+      "image": "/images/feed/feed-64255b3fe4d2.jpg",
+      "source": "Wired",
+      "isLive": true
+    },
+    {
+      "id": "feed-f4c0202f860a",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "excerpt": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab…",
+      "body": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario Amodei, has been hiring biologists, buying biotech companies, and claiming that artificial intelligence will turn Alzheimer’s disease, heart attacks, and mental illness into “relics of the past” in “ less than a decade. ” In other words, AI is going to deliver better and cheaper cures so quickly that today’s pharmaceutical industry could become obsolescent. On their face, these claims are doubtful.",
+      "author": "Antonio Regalado",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Ai"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "image": "/images/feed/feed-f4c0202f860a.jpg",
+      "source": "MIT Tech Review",
+      "isLive": true
+    },
+    {
+      "id": "feed-cd7a4a309d0d",
+      "title": "Intellectual Debt After Generative AI",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Generative Ai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "theanonymousone",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Generative Ai"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "image": "/images/feed/feed-cd7a4a309d0d.jpg",
+      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -242,49 +816,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 35,
       "url": "https://cleantechnica.com/2026/12/03/us-offshore-wind-wins-trump-loses-baaja/",
       "image": "/images/feed/feed-7e5d8f8d5082.jpg",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-ec6f84244ac9",
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acroni…",
-      "body": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Exploit",
-        "Hacker"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "image": "/images/feed/feed-ec6f84244ac9.jpg",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-5ac77b640acb",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "ryan_j_naughton",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Openai"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "image": "/images/feed/feed-5ac77b640acb.jpg",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -300,86 +835,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 48,
       "url": "https://cleantechnica.com/2026/12/03/laser-drilling-geothermal-superhot-terrawave/",
       "image": "/images/feed/feed-623b1b174c2d.png",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-5cce2223472b",
-      "title": "Apple TV’s new Fraggle Rock holiday special now available to stream",
-      "excerpt": "Just weeks after the debut of “Snoopy Presents: 12 Days of Snoopy,” Apple TV is now streaming its second new holiday special of the season with “Fraggle Rock: A Holiday Gift.” Watch the trailer below.…",
-      "body": "Just weeks after the debut of “Snoopy Presents: 12 Days of Snoopy,” Apple TV is now streaming its second new holiday special of the season with “Fraggle Rock: A Holiday Gift.” Watch the trailer below — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Marcus Mendes",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://9to5mac.com/2026/12/03/apple-tvs-new-fraggle-rock-holiday-special-now-available-to-stream/",
-      "image": "/images/feed/feed-5cce2223472b.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-e94dff021609",
-      "title": "DoorDash says hackers used AI to break into its systems",
-      "excerpt": "And now, users have a new reason to watch out for phishing scams.",
-      "body": "Credit: DoorDash TL;DR DoorDash has disclosed a November security breach in which unauthorized actors used automated AI tools to access its systems. The breach exposed customer names, email addresses, phone numbers, delivery addresses, and more. DoorDash says passwords, full bank account, and payment card information were not accessed. DoorDash has confirmed that a security breach has exposed its customer data after hackers used automated AI tools to gain access to its systems. The company says it discovered the incident in November, shut down the unauthorized access, and has since patched the affected systems.",
-      "author": "Adamya Sharma",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://www.androidauthority.com/doordash-hack-ai-customer-data-breach-3742837/",
-      "image": "/images/feed/feed-e94dff021609.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-54f6dc3ceaff",
-      "title": "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary",
-      "excerpt": "Gotta cash 'em all!",
-      "body": "Pokémon is a classic case of \"if it ain't broke, don't fix it.\" Since its 1996 debut, the Game Freak franchise has released countless entries, most of which follow the familiar formula of collecting gym badges and battling for the top spot in the Pokémon League. What's kept fans coming back is how the developers fashion that formula around different settings. Players love exploring new regions and meeting the exotic pocket monsters within. Taking these journeys is the gaming equivalent of comfort food, and that acclaim isn't lost on publishers.",
-      "author": "Joseph Heindl",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/",
-      "image": "/images/feed/feed-54f6dc3ceaff.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-b81ebdc7b6e7",
-      "title": "WhatsApp will make it harder for strangers to contact you by username",
-      "excerpt": "WhatsApp is now testing improvements to a privacy feature that lets users control who can contact them without knowing their phone number. Here are the details. more…",
-      "body": "WhatsApp is now testing improvements to a privacy feature that lets users control who can contact them without knowing their phone number. Here are the details. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Marcus Mendes",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://9to5mac.com/2026/12/03/whatsapp-will-make-it-harder-for-strangers-to-contact-you-by-username/",
-      "image": "/images/feed/feed-b81ebdc7b6e7.jpg",
-      "source": "9to5Mac",
       "isLive": true
     },
     {
@@ -395,68 +854,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 51,
+      "xpReward": 52,
       "url": "https://cleantechnica.com/2026/12/03/behind-the-meter-energy-storage-inside-residential-multifamily-buildings-a-year-of-success/",
       "image": "/images/feed/feed-aa01d96a33f7.png",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-0394e0ab3b61",
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "excerpt": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "body": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Data Breach, Breach. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Lawrence Abrams",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Data Breach",
-        "Breach"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "image": "/images/feed/feed-0394e0ab3b61.jpg",
-      "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-652536636384",
-      "title": "10 beginner's tips to help your planet flourish in Petit Planet",
-      "excerpt": "Here's 10 things to know before you start the new cozy game, Petit Planet, including how to make money and make the most of what you have early on.",
-      "body": "Petit Planet is Genshin Impact developer Hoyoverse's foray into the cozy game genre. Your job is to grow your island into something you can be proud of. You'll need to bring in neighbors, catch critters, decorate the land, and explore the galaxy to make something truly unique. There's a lot to do in this game, so it can be overwhelming to start with, but don't worry, we have some tips to help you get a grasp on what you should be doing.",
-      "author": "Julia Lee",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://www.polygon.com/petit-planet-beginners-tips-tricks-guide/",
-      "image": "/images/feed/feed-652536636384.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-471844fdc91a",
-      "title": "Should you start in the Hexia or Taffeh Galaxy in Petit Planet?",
-      "excerpt": "Our guide lists the differences between the Hexia and Taffeh Galaxies in Petit Planet, so you can decide which you want to make your home in.",
-      "body": "One of the earliest things you'll do in Petit Planet is pick what galaxy you want your planet to be in: Hexia or Taffeh? These galaxies are quite different, and your choice will influence the early game for you. Don't be afraid of getting locked out of any content though, as the objects in both galaxies will become available to you later in the game.",
-      "author": "Julia Lee",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://www.polygon.com/petit-planet-hexia-taffeh-galaxy-which-to-pick/",
-      "image": "/images/feed/feed-471844fdc91a.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -473,48 +874,10 @@
         "Vehicle"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 40,
       "url": "https://cleantechnica.com/2026/12/03/sustainability-partners-begins-delivery-of-130-electric-vehicles-ordered-by-new-mexico-dot/",
       "image": "/images/feed/feed-d0fc20e44ae8.webp",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-d2b6aa462c79",
-      "title": "From Solar EBOS to Rapidly Deployable Power: Voltage Energy Addresses Evolving Infrastructure Challenges",
-      "excerpt": "After debuting three new solutions at RE+ 2026, Voltage Energy is expanding its power solutions portfolio to help customers deploy power faster, simplify electrical infrastructure, and improve project…",
-      "body": "After debuting three new solutions at RE+ 2026, Voltage Energy is expanding its power solutions portfolio to help customers deploy power faster, simplify electrical infrastructure, and improve project economics across utility-scale solar and emerging mission-critical applications. TIMBERLAKE, N.C. — The energy industry faces two increasingly important challenges: delivering reliable electricity ... [continued] The post From Solar EBOS to Rapidly Deployable Power: Voltage Energy Addresses Evolving Infrastructure Challenges appeared first on CleanTechnica .",
-      "author": "Press Release",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://cleantechnica.com/2026/12/03/from-solar-ebos-to-rapidly-deployable-power-voltage-energy-addresses-evolving-infrastructure-challenges/",
-      "image": "/images/feed/feed-d2b6aa462c79.jpg",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-502744c62984",
-      "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
-      "excerpt": "Elon Musk told shareholders at Tesla’s 2026 annual meeting today that the company is selling its first Cybercabs this month “partly to fulfill a personal bet.” That’s his long-running wager with YouTu…",
-      "body": "Elon Musk told shareholders at Tesla’s 2026 annual meeting today that the company is selling its first Cybercabs this month “partly to fulfill a personal bet.” That’s his long-running wager with YouTuber Marques Brownlee (MKBHD), which runs out on December 31. His other Cybercab answers didn’t help. Shareholders asked how to insure the vehicle and when they could run their own fleets, and they got rants about safety, remote control, and cleaning bodily fluids off seats. more…",
-      "author": "Fred Lambert",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Tesla"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
-      "image": "/images/feed/feed-502744c62984.jpg",
-      "source": "Electrek",
       "isLive": true
     },
     {
@@ -530,257 +893,10 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 47,
       "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
       "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-1530a0e15ae1",
-      "title": "Star Wars: Episode 10 Casting Reportedly Underway, Several Young Actors Are Already in the Mix",
-      "excerpt": "The next film in Star Wars' Skywalker Saga, tentatively known as Episode 10, is reportedly in the process of casting its new leads.",
-      "body": "The next film in Star Wars&#39; Skywalker Saga, tentatively known as Episode 10 , is reportedly in the process of casting its new leads. According to a new report from Deadline , screen tests for Star Wars: Episode 10&#39;s two leads are expected to take place this weekend in San Francisco, presumably at Lucasfilm&#39;s headquarters. Disney is looking to cast a man and a woman, both in their 20s, and they&#39;re currently eyeing young up-and-coming talent from the UK. Deadline reports that the male lead is known as Jace, and a few actors are already in the mix for the two roles. The actors mentioned by Deadline include: Cormac McAlinden Gilli Jones Oliver Edis Safia Oakley-Green The studio has reportedly been taking part in an extensive casting search for at least a month and a half.",
-      "author": "Cade Onder",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://www.ign.com/articles/star-wars-episode-10-casting-reportedly-underway-several-young-actors-are-already-in-the-mix",
-      "image": "/images/feed/feed-1530a0e15ae1.jpg",
-      "source": "IGN",
-      "isLive": true
-    },
-    {
-      "id": "feed-1cd33f168476",
-      "title": "The Solstice Project Expands Access to Zero-Cost Solar Energy for Local Homeowners",
-      "excerpt": "With utility rates continuing to rise, finding reliable ways to lower household expenses is more important than ever. Through The Solstice Project, powered by All Energy Solar, qualified local homeown…",
-      "body": "With utility rates continuing to rise, finding reliable ways to lower household expenses is more important than ever. Through The Solstice Project, powered by All Energy Solar, qualified local homeowners have the opportunity to reduce monthly electricity bills while powering their homes with renewable energy at zero cost. In order ... [continued] The post The Solstice Project Expands Access to Zero-Cost Solar Energy for Local Homeowners appeared first on CleanTechnica .",
-      "author": "Press Release",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://cleantechnica.com/2026/12/03/the-solstice-project-expands-access-to-zero-cost-solar-energy-for-local-homeowners/",
-      "image": "/images/feed/feed-1cd33f168476.png",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-b9caacf3d3c1",
-      "title": "Personal Finance in Claude",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Claude. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "alwillis",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Claude"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "image": "/images/feed/feed-b9caacf3d3c1.png",
-      "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-9f6c1ef3f611",
-      "title": "The Biggest GTA 6 Merch Drops We've Found So Far in 2026",
-      "excerpt": "Score a six-star wanted haul with the best Grand Theft Auto 6 merch released so far.",
-      "body": "Have you hit the streets of Vice City and beyond yet? With Grand Theft Auto 6 racking up $3.79 billion in sales in its first 24 hours, it seems like just about everyone has played the highest-rated video game of all time . It’s only fitting that a whole bunch of incredible merch has dropped that Lucia would definitely appreciate. From the official GTA 6 vinyl or CD soundtrack to the limited-edition Travis Scott x Rockstar Games Nike Air Force 1s , a massive collection of apparel, accessories, and collectibles have debuted to commemorate GTA 6&#39;s launch. Take a look at all the biggest merch drops so far below: While there’s a lot to grab out there, the popularity of the IGN 10/10-rated game means many items are out of stock. Plus, there are exclusives and invite-only drops.",
-      "author": "Danielle Abraham",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://www.ign.com/articles/best-grand-theft-auto-6-merchandise",
-      "image": "/images/feed/feed-9f6c1ef3f611.png",
-      "source": "IGN",
-      "isLive": true
-    },
-    {
-      "id": "feed-99a6ac2b0db2",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "excerpt": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring…",
-      "body": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX . The reason they avoided the topic was clear from the get-go: Tesla said don't ask. In her introductory remarks, the company's board chair, Robyn Denholm, acknowledged that she was leading the special committee at Tesla that's exploring the merger. But other than that, she said the topic was off the table for the shareholder meeting: We continue to work closely with our a … Read the full story at The Verge.",
-      "author": "Andrew J. Hawkins",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Spacex"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "image": "/images/feed/feed-99a6ac2b0db2.jpg",
-      "source": "The Verge",
-      "isLive": true
-    },
-    {
-      "id": "feed-d3a0e94636b9",
-      "title": "Fourteen Years of Flames: New Far-East WWII-Era FPS Revealed",
-      "excerpt": "Developer Flames Studio has announced Fourteen Years of Flames, a new cinematic, linear, narrative-driven single-player first-person shooter set during Japan's invasion of China during the 1930s and '…",
-      "body": "Developer Flames Studio has announced Fourteen Years of Flames, a new cinematic, linear, narrative-driven single-player first-person shooter set during Japan&#39;s invasion of China during the 1930s and &#39;40s. Players will experience 16 battles through the eyes of seven different protagonists. It&#39;s in development for PC and consoles and it will be published by 2P Games. The team says that Fourteen Years of Flames is &quot;set against the backdrop of pivotal events including the Battle of Pingxingguan, the raid on Yangmingbao Airfield, the Defence of Nanjing and the Hundred Regiments Offensive.&quot; It certainly sounds like it&#39;s taking a page from the Call of Duty playbook with &quot;bayonet fighting, cavalry charges and a sequence in which a character clings to an aircraft with…",
-      "author": "Ryan McCaffrey",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://www.ign.com/articles/fourteen-years-of-flames-new-far-east-wwii-era-fps-revealed",
-      "image": "https://assets-prd.ignimgs.com/2026/12/02/11-1796242029016.png",
-      "source": "IGN",
-      "isLive": true
-    },
-    {
-      "id": "feed-93f9531a4221",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "excerpt": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanc…",
-      "body": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X . \"hearing … it's probably over for [Bitcoin],\" read a popular X post . More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors of the end of encryption don't seem to be dying down. Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech. It turned out that things weren't so immediately catastrophic. But tensions flared again Wednesday night when Anthropic, OpenAI, Cloudflare, and … Read the full story at The Verge.",
-      "author": "Yael Grauer",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Encryption"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "image": "/images/feed/feed-93f9531a4221.jpg",
-      "source": "The Verge",
-      "isLive": true
-    },
-    {
-      "id": "feed-b8e1802a4820",
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "excerpt": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-      "body": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cybersecurity. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Bill Toulas",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "image": "/images/feed/feed-b8e1802a4820.jpg",
-      "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-f312292d4a27",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-      "excerpt": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising comp…",
-      "body": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising comp — a development drawing significant attention in the cybersecurity and digital privacy space.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Security. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zack Whittaker",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Security"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ssn-card-2207996242.jpg?resize=1200,819",
-      "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-5ec996fc1f98",
-      "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
-      "excerpt": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions.",
-      "body": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions. Tardigrades are microscopic creatures that can survive in extreme environments that are poor in water or air, or have very high or low temperatures. This makes them interesting analogs for what could live on other planets. A study in Astrobiology , published in November 2026, suggests that these creatures could last 1,000 years on Mars if they are protected from its radiation (perhaps by being underground, for example). But more protection may be needed against the regolith of Mars for that to happen.",
-      "author": " Elizabeth Howell ",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
-      "image": "/images/feed/feed-5ec996fc1f98.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-8ee88b9f9aaf",
-      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-      "excerpt": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
-      "body": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Spacex. As the situation continues to evolve, professionals and enthusiasts in the space exploration and astronomy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Tim De Chant",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Spacex"
-      ],
-      "featured": false,
-      "xpReward": 46,
-      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/elon-musk-tesla-shareholder-meeting-2026.jpg?resize=1200,628",
-      "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-3aae5f4ae195",
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "excerpt": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questione…",
-      "body": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was threatened with possible prosecution if he was caught lying and urged to resign. Huang stepped down from his role on November 12th after reports about his affairs surfaced, but the board reinstated him just weeks later , citing input from government officials that his return \"poses no nationa … Read the full story at The Verge.",
-      "author": "Emma Roth",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "image": "/images/feed/feed-3aae5f4ae195.jpg",
-      "source": "The Verge",
-      "isLive": true
-    },
-    {
-      "id": "feed-5ecbda8e2cd1",
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "excerpt": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "body": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cybersecurity. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Lawrence Abrams",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "image": "/images/feed/feed-5ecbda8e2cd1.jpg",
-      "source": "BleepingComputer",
       "isLive": true
     },
     {
@@ -796,105 +912,10 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 32,
       "url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
       "image": "/images/feed/feed-f5cc41b0b149.jpg",
       "source": "Wired",
-      "isLive": true
-    },
-    {
-      "id": "feed-e4fa7d835c2c",
-      "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
-      "excerpt": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
-      "body": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. The asteroid is named 162173 Ryugu, but it's also known as 1999 JU3. Hayabusa2 lifted off from the Tanegashima Space Center on a Japanese H-IIA rocket. It arrived at the asteroid three and a half years later in 2018. The Hayabusa2 spacecraft brought along four small rovers to drop on the surface of asteroid Ryugu . After searching for a good landing site, the Hayabusa2 mothership touched down to Ryugu's surface twice in 2019, scooping up some asteroid dirt each time, and returned the samples to Earth on Dec. 5, 2020. By studying the asteroid sample up close, scientists hope to learn more about the history of our solar system.",
-      "author": " Hanneke Weitering ",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
-      "image": "/images/feed/feed-e4fa7d835c2c.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-3e3b545a4ab6",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "excerpt": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleg…",
-      "body": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\" The company's plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege. The complaint, filed by international … Read the full story at The Verge.",
-      "author": "Justine Calma",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Openai"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "image": "/images/feed/feed-3e3b545a4ab6.jpg",
-      "source": "The Verge",
-      "isLive": true
-    },
-    {
-      "id": "feed-3cf179e4d8ea",
-      "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-      "excerpt": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
-      "body": "Two of Jeff Bezos' companies just signed a record-breaking rocket deal. Amazon just ordered 120 launches of Blue Origin's powerful New Glenn rocket, which will go toward building and maintaining the next iteration of the Amazon Leo broadband constellation in low Earth orbit (LEO). The companies did not disclose the value of the contract, but it's likely the richest launch deal in spaceflight history. The previous record holder was the 2022 contract that Amazon signed with multiple providers for 68 Leo liftoffs, which was worth an estimated $10 billion, according to Ars Technica . Amazon Leo (previously known as Project Kuiper) is the company's version of SpaceX's Starlink , which provides broadband service to customers around the globe via a constellation of more than 11,000 satellites.",
-      "author": " Mike Wall ",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-      "image": "/images/feed/feed-3cf179e4d8ea.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-3ed384eb5e00",
-      "title": "'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, '80s nostalgia, and Henry Cavill (video)",
-      "excerpt": "\"The fate of the universe rests upon you and your team. Five champions to guard against evil.\"",
-      "body": "We first delivered news of this live-action \" Voltron \" project in 2024, and now Amazon MGM Studios just launched the first teaser, which looks like a geeky good time for all. Adapted from the classic 1980s animation series \"Voltron: Defender of the Universe\" and directed by Rawson Marshall Thurber (\"Red Notice,\" \"Dodgeball: A True Underdog Story\"), \"Voltron\" and its mighty mech action stomp onto Prime Video on May 7, 2027. It stars Alba Baptista (\"Warrior Nun\"), Samson Kayo (\"Puss in Boots: The Last Wish\"), Tharanya Tharan (\"Year Of\"), Daniel Quinn-Toye (\"Sterling Point\"), and John Harlan Kim (\"Cruel Intentions\") as a fresh generation of young Paladins battling cosmic forces as the humongous collective robot, Voltron.",
-      "author": " Jeff Spry ",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video",
-      "image": "/images/feed/feed-3ed384eb5e00.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-550afc769ad8",
-      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-      "excerpt": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AUROR…",
-      "body": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a [&#8230;] The post Cimarron Selects AdaCore&#8217;s SPARK Pro for AURORA Resilient Space Middleware appeared first on SpaceNews .",
-      "author": "AdaCore",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-      "image": "/images/feed/feed-550afc769ad8.png",
-      "source": "SpaceNews",
       "isLive": true
     },
     {
@@ -910,43 +931,24 @@
         "Gemini"
       ],
       "featured": false,
-      "xpReward": 42,
+      "xpReward": 43,
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "isLive": true
-    },
-    {
-      "id": "feed-2832213402be",
-      "title": "The latest AI news we announced in November 2026",
-      "excerpt": "Here are Google’s latest AI updates from November 2026",
-      "body": "Here are Google’s latest AI updates from November 2026\n\nThis report, published by Google AI Blog, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Google AI Blog using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Google AI Blog",
-      "date": "2026-12-03",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Ai"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
       "isLive": true
     }
   ],
   "breakingNews": [
-    "DEV.TO: Cashback Coupons vs Instant Wallet Cashback: An Engineering Comparison",
-    "DEV.TO: The apps that grew got bigger payments, not just more of them",
-    "DEV.TO: No OpenAI key? Build AI prototypes on the GitHub Copilot you already have",
-    "DEV.TO: RPG Maker MZ & MV Sprite Sheet Formats Explained: $ 3x4 Walk Sheets, 4x2 Faces, and 9x6 SV Battlers",
-    "DEV.TO: CODESYS disclosed a no-password code-execution flaw this week",
-    "DEV.TO: 18 EasyCTF page matches show why small training platforms still need review",
-    "DEV.TO: I built StacklyUI: 50+ animated, accessible React components you can copy or install",
-    "WIRED: Lenovo Coupon Codes: 15% Off in December 2026",
-    "ANDROID AUTHORITY: Spotify won’t introduce you to your Wrapped Audio Twin, so fans are doing it themselves",
-    "ANDROID AUTHORITY: Google releases Android 17 QPR2 source code, unlocking months of updates for custom ROMs"
+    "DEV.TO: Event Delegation in JavaScript: Stop Adding Listeners to Every Element",
+    "DEV.TO: How to Submit a Sitemap to Google and Bing (and Check It Actually Worked)",
+    "DEV.TO: How I Make YouTube Tutorials and Shorts with Code, Not a Video Editor",
+    "DEV.TO: A Flutter command palette where the search is the hard part",
+    "DEV.TO: How I Automated YouTube Uploads for Free with GitHub Actions",
+    "DEV.TO: What's the worst double-execution bug you've seen in production?",
+    "DEV.TO: Agent harnesses need their eBPF: notes from the payments side on verified policies",
+    "SPACE.COM: A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
+    "POLYGON: Dispatch Season 2 Has Finally Been Officially Announced",
+    "ELECTREK: Zero recalls its cheapest new electric motorcycles over unexpected power surge"
   ],
   "sectionVideos": {}
 }
