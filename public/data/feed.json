@@ -1,137 +1,593 @@
 {
-  "fetchedAt": "2026-12-04T22:51:12.789Z",
+  "fetchedAt": "2026-12-05T03:57:13.060Z",
   "articles": [
     {
-      "id": "feed-2172bd18c137",
-      "title": "2FA Login SMS OTP API — Bounding Resend Work During Media Signup",
-      "excerpt": "A media signup cannot wait indefinitely for its verification link; adding a 2FA login SMS OTP API means its resend and cancel decisions must also respect the reader's deadline. Sending another message…",
-      "body": "A media signup cannot wait indefinitely for its verification link; adding a 2FA login SMS OTP API means its resend and cancel decisions must also respect the reader's deadline. Sending another message whenever a reader clicks again can increase the work competing with the original delivery. The engineering constraint is the number of unresolved verification journeys the application can responsibly keep open. Subscription renewal notices add another class of traffic, with a different deadline and no authority to verify an account. TL;DR: Choose an SMS OTP API with generation, verification, resend and cancel controls for the phone-based part of 2FA login; keep the signup link's validity under application control. Admit new delivery work only within an explicit retry and observation budget.",
-      "author": "FletcherVance3712",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Api"
-      ],
-      "featured": true,
-      "xpReward": 48,
-      "url": "https://dev.to/fletchervance3712/2fa-login-sms-otp-api-bounding-resend-work-during-media-signup-4igj",
-      "image": "/images/feed/feed-2172bd18c137.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-eab5adcae86f",
-      "title": "When Your Network Changes, Reconnect to SSH Without Reopening Every Terminal",
-      "excerpt": "If several SSH terminals stop responding after you switch Wi-Fi networks or connect to a VPN, they may be sharing one SSH connection. OpenSSH connection multiplexing can reuse an authenticated master…",
-      "body": "If several SSH terminals stop responding after you switch Wi-Fi networks or connect to a VPN, they may be sharing one SSH connection. OpenSSH connection multiplexing can reuse an authenticated master connection for multiple sessions, which saves repeated handshakes—but it also means those sessions depend on the same underlying network path. The important distinction: multiplexing does not reconnect existing shells when the network changes. Recovery means retiring the old shared connection and making a new one. First, identify what is shared and whether ending it could interrupt other sessions. Configure a dedicated host alias Use a host-specific alias so multiplexing is enabled only where you want it.",
-      "author": "Nate",
-      "date": "2026-12-04",
+      "id": "feed-ec08e948196a",
+      "title": "Lakeflow Pipelines 深入剖析",
+      "excerpt": "Lakeflow Pipelines 深入剖析 演讲者信息 Taranpreet Singh Grover 高级专家解决方案架构师 (Sr. Specialist Solutions Architect) 用于 ETL 处理的现代软件工程。 Lakeflow Pipeline 是首个使用简单声明式方法来构建可靠数据管道的 ETL 框架。这些管道能够自动管理大规模基础设施，让数据分析师和工程师可以减…",
+      "body": "Lakeflow Pipelines 深入剖析 演讲者信息 Taranpreet Singh Grover 高级专家解决方案架构师 (Sr. Specialist Solutions Architect) Lakeflow Pipelines 简介 用于 ETL 处理的现代软件工程。 Lakeflow Pipeline 是首个使用简单声明式方法来构建可靠数据管道的 ETL 框架。这些管道能够自动管理大规模基础设施，让数据分析师和工程师可以减少在工具上花费的时间，从而专注于从数据中获取价值。 加速 ETL 开发 自动管理您的基础设施 对您的数据充满信心 简化批处理和流处理 声明式编程 说出应该做什么，而不是如何做。 Spark 命令式程序示例 def upsertToDelta ( microBatchOutputDF : DataFrame , batchId : Long ) { microBatchOutputDF . groupBy ( \"key\" ) . agg ( max_by ( \"ts\" , struct ( \"*\" ) . alias ( \"row\" ) ) ) . select ( \"row.*\" ) . createOrReplaceTempView ( \"updates\" ) microBatchOutputDF . sparkSession .",
+      "author": "Danny C.",
+      "date": "2026-12-05",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 52,
-      "url": "https://dev.to/__3381495fd2b/when-your-network-changes-reconnect-to-ssh-without-reopening-every-terminal-59nc",
-      "image": "/images/feed/feed-eab5adcae86f.webp",
+      "xpReward": 33,
+      "url": "https://dev.to/_danny_cat/lakeflow-pipelines-shen-ru-pou-xi-30fe",
+      "image": "/images/feed/feed-ec08e948196a.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-6fa6d7695e55",
-      "title": "SSH Says “Too Many Authentication Failures”? Make It Use the Right Key",
-      "excerpt": "You can have the correct SSH key and still be rejected before the server gets a chance to use it. If ssh-agent has several identities loaded, the SSH client may offer them in sequence. The server coun…",
-      "body": "You can have the correct SSH key and still be rejected before the server gets a chance to use it. If ssh-agent has several identities loaded, the SSH client may offer them in sequence. The server counts unsuccessful authentication attempts, and its limit can be reached before your intended key is offered. This is different from a server rejecting the right public key. The fix is usually to narrow which identities the client offers for that connection—not to change server authentication settings. Check which keys the agent has loaded List the identities currently available through your agent: ssh-add -l The output includes key fingerprints and, depending on the key, a comment.",
-      "author": "Nate",
-      "date": "2026-12-04",
+      "id": "feed-fe8d2a4ef50d",
+      "title": "How to save a resume PDF that software can actually read",
+      "excerpt": "Software often reads your resume before a person does. If the file you upload is a picture of text, that software may see nothing at all. Here is a short way to make sure your PDF holds real words. Op…",
+      "body": "Software often reads your resume before a person does. If the file you upload is a picture of text, that software may see nothing at all. Here is a short way to make sure your PDF holds real words. The 10 second test Open the PDF, drag your mouse across a line, copy it, and paste it into a notes app. If the line comes through in the right order, the text is real. If nothing selects, you saved an image. What tends to cause trouble Tables and text boxes that cut your content into pieces Two or three columns that mix up the reading order Photos, icons and graphics that carry facts Fonts that do not embed well Saving from the print box If you build the resume in a browser, printing to PDF keeps the text.",
+      "author": "Tasmiya Siddiqui",
+      "date": "2026-12-05",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 40,
-      "url": "https://dev.to/__3381495fd2b/ssh-says-too-many-authentication-failures-make-it-use-the-right-key-2lb3",
-      "image": "/images/feed/feed-6fa6d7695e55.webp",
+      "xpReward": 41,
+      "url": "https://dev.to/vaslix/how-to-save-a-resume-pdf-that-software-can-actually-read-283p",
+      "image": "/images/feed/feed-fe8d2a4ef50d.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-22efd56d6512",
-      "title": "SQLite Basics: Why Do Local Apps Choose a \"Single-File Database\"?",
-      "excerpt": "Many browsers, mobile apps, and desktop tools store their data in SQLite. Unlike server-based databases such as MySQL or PostgreSQL, SQLite makes one file the database itself. This article explains wh…",
-      "body": "Many browsers, mobile apps, and desktop tools store their data in SQLite . Unlike server-based databases such as MySQL or PostgreSQL, SQLite makes one file the database itself . This article explains what SQLite is, using small experiments with Python's standard sqlite3 module. It describes general properties, not the implementation of any specific product. Note: The numbers come from running Python 3 (SQLite 3.45.3) on October 14, 2026. They will vary by environment. What Is SQLite? SQLite is a database engine embedded inside an application . There is no separate process to start and connect to; the app reads and writes the file directly.",
-      "author": "Susumu Takahashi",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Database"
-      ],
-      "featured": true,
-      "xpReward": 54,
-      "url": "https://dev.to/susumun/sqlite-basics-why-do-local-apps-choose-a-single-file-database-1555",
-      "image": "/images/feed/feed-22efd56d6512.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-62e4cb8b43fd",
-      "title": "What Could Possibly Have Gone Wrong? 10 Hands-On Kubernetes Debugging Labs",
-      "excerpt": "When a Kubernetes deployment breaks in staging or production, theory quickly gives way to muscle memory: Which kubectl command tells me why this Pod isn't starting? Is it an image tag, a missing Confi…",
-      "body": "When a Kubernetes deployment breaks in staging or production, theory quickly gives way to muscle memory: Which kubectl command tells me why this Pod isn't starting? Is it an image tag, a missing ConfigMap , a failing readinessProbe , or an unbound PersistentVolumeClaim ? To help application developers, testers, and operators (especially those who are new to kubernetes) practice those diagnostic workflows safely, I created \"What Could Possibly Have Gone Wrong?\" — a series of 10 interactive, browser-based Kubernetes troubleshooting scenarios on KillerCoda , backed by an open-source repository.",
-      "author": "Bernd Künnen",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Kubernetes"
-      ],
-      "featured": true,
-      "xpReward": 53,
-      "url": "https://dev.to/docdiesel/what-could-possibly-have-gone-wrong-10-hands-on-kubernetes-debugging-labs-1eh6",
-      "image": "/images/feed/feed-62e4cb8b43fd.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-2b8667333b57",
-      "title": "Building Data Review APIs for Autonomous AI Agents with x402",
-      "excerpt": "From an idea to six working API services I recently started experimenting with a question: can autonomous AI agents use specialized data analysis services and pay for individual API requests? With AI…",
-      "body": "From an idea to six working API services I recently started experimenting with a question: can autonomous AI agents use specialized data analysis services and pay for individual API requests? With AI assistance, I developed a testnet prototype using Node.js, REST APIs and the x402 payment protocol. The goal was to explore the technical feasibility of machine-to-machine payments and automated data review. 1. Building deterministic services Instead of relying on a language model for every API request, the prototype uses predefined analytical rules.",
-      "author": "Antonio",
-      "date": "2026-12-04",
+      "id": "feed-c853e8afc499",
+      "title": "How to Record Your First Product Demo with tday in 15 Minutes (MCP Setup + First Recording)",
+      "excerpt": "How to use tday: install the MCP server and record your first demo in 10 minutes Most demo tools ask you to learn a recorder. tday.com asks you to install one MCP server and then talk to the coding ag…",
+      "body": "How to use tday: install the MCP server and record your first demo in 10 minutes Most demo tools ask you to learn a recorder. tday.com asks you to install one MCP server and then talk to the coding agent you already use. The agent does the recording. Here is the whole setup, and the one sentence that records your first demo. What you need first Node.js 18.17 or later , and ffmpeg on your PATH . macOS, Linux, or Windows WSL2. A coding agent: Claude Code, Cursor, Codex, VS Code, Gemini CLI, or any MCP client that runs stdio servers. That's it. No browser extension, no screen-recording app, no account dance on your machine — the server runs locally over stdio. Step 1: get the install line from tday.com On tday.com, go to your Demos page and choose Record a demo .",
+      "author": "Sugunah",
+      "date": "2026-12-05",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 46,
-      "url": "https://dev.to/signalcaseai/building-data-review-apis-for-autonomous-ai-agents-with-x402-36an",
-      "image": "/images/feed/feed-2b8667333b57.webp",
+      "xpReward": 33,
+      "url": "https://dev.to/sugukavi/how-to-record-your-first-product-demo-with-tday-in-15-minutes-mcp-setup-first-recording-pk7",
+      "image": "/images/feed/feed-c853e8afc499.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-319a54030185",
-      "title": "Rookery v0.3.0-alpha: mTLS, TOTP 2FA, Overlay Mesh Discovery, Subdirectory Quadlets, and a New Logo",
-      "excerpt": "Rookery v0.3.0-alpha is out now! Rookery is a thin, Quadlet-native web UI for Podman — manage systemd .container, .pod, .network, and .volume units across local and remote hosts from your browser, whi…",
-      "body": "Rookery v0.3.0-alpha is out now! Rookery is a thin, Quadlet-native web UI for Podman — manage systemd .container , .pod , .network , and .volume units across local and remote hosts from your browser, while unit files on disk remain the single source of truth. Alpha notice: Rookery is currently alpha software. Always place it behind TLS when exposing it beyond localhost , back up ROOKERY_DATA_DIR before upgrading, and test write paths with disposable units first. What's New in v0.3.0-alpha Control-Plane mTLS, Per-Agent Tokens, and Native HTTPS Multi-host deployments get first-class transport security out of the box: Mutual TLS for rookery-agent nodes via -agent-ca , -agent-cert , and -agent-key , alongside per-agent Bearer tokens so each host can be credentialed independently.",
-      "author": "Thiago Fernandes",
-      "date": "2026-12-04",
+      "id": "feed-015db4a402cb",
+      "title": "One firmware binary for the emulator and the real machine: HIL, PIO and deterministic scoring for a kart engine dyno",
+      "excerpt": "I have open-sourced the software and design of an engine dyno for Rotax, KZ and OK class kart engines: github.com/oleg-kukharenko/kart-engine-dyno. The mechanics are designed but not built yet. The so…",
+      "body": "I have open-sourced the software and design of an engine dyno for Rotax, KZ and OK class kart engines: github.com/oleg-kukharenko/kart-engine-dyno . The mechanics are designed but not built yet. The software runs end to end on a hardware-in-the-loop bench that pretends to be the stand. This post is about the software side: where the control loop lives, why the sensors moved into PIO, how the HIL bench works, and why the scoring is a table of rules rather than a model. The one-paragraph context A karting team does not need an absolute horsepower figure. It needs to know which of its engines is best right now and how each one changes with wear. So the stand measures relatively : same mechanics, same fixed test program every time, so stand losses cancel out between runs.",
+      "author": "oleg-kukharenko",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 35,
+      "url": "https://dev.to/olegkukharenko/one-firmware-binary-for-the-emulator-and-the-real-machine-hil-pio-and-deterministic-scoring-for-a-20b6",
+      "image": "/images/feed/feed-015db4a402cb.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-118fa882e5e0",
+      "title": "A Valid Port Pass Isn't Permission to Collect a Container",
+      "excerpt": "A truck driver arrives at a container terminal with a valid port credential. The vehicle is expected, the transport company is known, and the driver has permission to enter the site. None of those fac…",
+      "body": "A truck driver arrives at a container terminal with a valid port credential. The vehicle is expected, the transport company is known, and the driver has permission to enter the site. None of those facts, by itself, establishes that this person is authorized to collect the particular container waiting in the yard. Consider a morning pickup reassigned to another driver. The original driver still works for the same company and retains a valid access credential, but someone else is now responsible for the shipment. If both vehicles reach the terminal, the gate needs more information than their identities and the companies they represent. This is the access-control problem behind digital container-release processes at two European ports.",
+      "author": "Andrii Slobodskyi",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 49,
+      "url": "https://dev.to/andriislobodskyi/a-valid-port-pass-isnt-permission-to-collect-a-container-43i9",
+      "image": "/images/feed/feed-118fa882e5e0.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-34fd88fce623",
+      "title": "Richer Docstrings Didn't Change Which Tool My Agent Picked",
+      "excerpt": "A post trending in the MCP tag this week asked a question I'd never actually tested on my own code: does writing better tool descriptions improve tool selection, or is that just something we all assum…",
+      "body": "A post trending in the MCP tag this week asked a question I'd never actually tested on my own code: does writing better tool descriptions improve tool selection, or is that just something we all assume because it sounds right? The post framed it as a controlled evaluation for WebMCP tools registered inside a browser page. I run a small MCP server, server.py , with eight tools wired to GitHub and DEV.to, and I had never once checked whether the one-line docstrings I'd written for them actually mattered. So instead of writing about the trending post secondhand, I built the same kind of test against my own eight tools and ran it for real. Here's what those docstrings actually look like in production, unedited: @mcp .",
+      "author": "Enjoy Kumawat",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 34,
+      "url": "https://dev.to/enjoy_kumawat/richer-docstrings-didnt-change-which-tool-my-agent-picked-35ia",
+      "image": "/images/feed/feed-34fd88fce623.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-30059eef58db",
+      "title": "Your Car Can Now Do the Work. The Real Divide Is What You Do After You Hand It Off.",
+      "excerpt": "The Pain: We all know the dead time: in the car, on the subway, in a queue. It is too short for deep work and too long to rest. When a car can do tasks for you, the first reaction is excitement: final…",
+      "body": "The Pain : We all know the dead time: in the car, on the subway, in a queue. It is too short for deep work and too long to rest. When a car can do tasks for you, the first reaction is excitement: finally, that time can be used. After a few weeks, the time is full and the person is more tired. What You'll Learn : What Grok Bot actually changes and what it does not; why the real divide is execution versus judgment; and a three-step method you can apply today. A voice assistant executes one command. A task agent can keep going without you. September 22: the nature of the interaction changed On September 22, 2026, Tesla began rolling out Grok Bot across its Cybercab and Model Y fleet. The important part is not that the car gained another AI feature.",
+      "author": "weiwuji",
+      "date": "2026-12-05",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": false,
-      "xpReward": 45,
-      "url": "https://dev.to/tobagin/rookery-v030-alpha-mtls-totp-2fa-overlay-mesh-discovery-subdirectory-quadlets-and-a-new-logo-34p4",
-      "image": "/images/feed/feed-319a54030185.webp",
+      "xpReward": 51,
+      "url": "https://dev.to/weiwuji/your-car-can-now-do-the-work-the-real-divide-is-what-you-do-after-you-hand-it-off-ojp",
+      "image": "/images/feed/feed-30059eef58db.webp",
       "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-4d0d27112094",
+      "title": "Marvel's Digital App is Officially Shutting Down in 2026",
+      "excerpt": "Marvel's digital comics app Marvel Unlimited will shut down after 19 years as Webtoon takes over and launches the Marvel Comics app.",
+      "body": "For the past two decades, Marvel Comics fans have had one major and reliable option for reading the company's library of comic books : Marvel Unlimited. That era will soon come to an end, as Marvel announced this week that it plans to retire the Marvel Unlimited app in December and replace it with a new option from an established digital comics provider .",
+      "author": "Michael McWhertor",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.polygon.com/marvel-unlimited-shutting-down-end-date-november-2026/",
+      "image": "/images/feed/feed-4d0d27112094.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-69d0ab42827e",
+      "title": "NIO Sales Down 5%",
+      "excerpt": "In stark contrast to what we just saw from XPENG, NIO did not have a good month last month. Its deliveries were down 5% year over year. The good news, I guess, is that sales were up (by the slightest…",
+      "body": "In stark contrast to what we just saw from XPENG, NIO did not have a good month last month. Its deliveries were down 5% year over year. The good news, I guess, is that sales were up (by the slightest amount) month over month, rising from 34,246 to 34,323. (Deliveries ... [continued] The post NIO Sales Down 5% appeared first on CleanTechnica .",
+      "author": "Z. S.",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://cleantechnica.com/2026/12/04/nio-sales-down-5/",
+      "image": "/images/feed/feed-69d0ab42827e.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-72946c6ed0ce",
+      "title": "XPENG Sales Soar 63%, Shattering Previous Monthly Best!",
+      "excerpt": "XPENG has had a good year, with sales quite strong after a huge rise in 2025. However, November absolutely took that to another level. Sales rose 63% year over year and rose 20% month over month. Oh,…",
+      "body": "XPENG has had a good year, with sales quite strong after a huge rise in 2025. However, November absolutely took that to another level. Sales rose 63% year over year and rose 20% month over month. Oh, and by the way, October&#8217;s sales were far and away a monthly best ... [continued] The post XPENG Sales Soar 63%, Shattering Previous Monthly Best! appeared first on CleanTechnica .",
+      "author": "Z. S.",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://cleantechnica.com/2026/12/04/xpeng-sales-soar-63-shattering-previous-monthly-best/",
+      "image": "/images/feed/feed-72946c6ed0ce.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-c91dc5f7daf9",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "xhevahir",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "image": "/images/feed/feed-c91dc5f7daf9.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-ce6fc59dac17",
+      "title": "The Future of Driving Down Under — Will It Be Just Like GTA 6?",
+      "excerpt": "According to my two grandsons playing GTA 6, EVs are just normal cars. Is that where Australia is heading? As readers of my missives from Australia, you will have noticed that I mainly associate with…",
+      "body": "According to my two grandsons playing GTA 6, EVs are just normal cars. Is that where Australia is heading? As readers of my missives from Australia, you will have noticed that I mainly associate with and interview older people. The coffee group I convene is composed mainly of people over ... [continued] The post The Future of Driving Down Under — Will It Be Just Like GTA 6? appeared first on CleanTechnica .",
+      "author": "David Waterworth",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 33,
+      "url": "https://cleantechnica.com/2026/12/04/the-future-of-driving-down-under-will-it-be-just-like-gta-6/",
+      "image": "/images/feed/feed-ce6fc59dac17.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-9bb638c9adb8",
+      "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
+      "excerpt": "Apple TV celebrated multiple nominations today for the 32nd Annual Critics Choice Awards, with “Margo’s Got Money Troubles,” “Shrinking,” and “Widow’s Bay” accounting for 10 of its 15 nods. Here are t…",
+      "body": "Apple TV celebrated multiple nominations today for the 32nd Annual Critics Choice Awards, with “Margo’s Got Money Troubles,” “Shrinking,” and “Widow’s Bay” accounting for 10 of its 15 nods. Here are t — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Marcus Mendes",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
+      "image": "/images/feed/feed-9bb638c9adb8.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-913fe6196444",
+      "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
+      "excerpt": "Siri AI finally arrives on HomePod mini 2, and it’s a big upgrade. This week on 9to5Mac Overtime, we test natural follow-up conversations and personal context with 27.3. We also share a few days of im…",
+      "body": "Siri AI finally arrives on HomePod mini 2, and it’s a big upgrade . This week on 9to5Mac Overtime, we test natural follow-up conversations and personal context with 27.3. We also share a few days of impressions of the HomeView, compare our Apple Music Replay and Spotify Wrapped results, and look at Apple’s new Product RED lineup. Plus: the upcoming LG Apple Home collection, smart lock backup-power hacks, a first attempt at vibe coding an iPhone app with ChatGPT and Xcode, and why the M5 MacBook Air beats the MacBook Neo . Sponsored by Memoket : Memoket Gem is an AI wearable that slots beside your Apple Watch. One press captures a conversation, and KITE memory connects it to what you said weeks ago. Save 10% with code LL86MDO6 on Amazon and Memoket’s websit e. more…",
+      "author": "Jeff Benjamin",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals/",
+      "image": "/images/feed/feed-913fe6196444.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-98e28417bbe9",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "acossta",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "image": "/images/feed/feed-98e28417bbe9.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-6caf5f489986",
+      "title": "51 Years Ago, 'Peanuts' Put Snoopy in Its Weirdest Love Triangle",
+      "excerpt": "It's hard to catch a line drive when you have tears in your eyes",
+      "body": "Linus Van Pelt is Peanuts' resident philosopher and theologian. While his dialogue got somewhat less florid at roughly Peanuts' halfway point, Linus often reacted to situations by quoting the Gospels or going off on philosophical asides. A big part of Linus' punchlines, in fact, was that this 5-year-old kid with a security blanket also appeared to have graduated from seminary at some point.",
+      "author": "Thomas Hindmarch",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://www.polygon.com/peanuts-linus-snoopy-truffles/",
+      "image": "/images/feed/feed-6caf5f489986.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-8513ea92a2d1",
+      "title": "Two of D&D’s Missing Species Return in a New Forgotten Realms Book",
+      "excerpt": "Guide to the Dalelands is a new Forgotten Realms supplement from Ed Greenwood, and it includes rules for half-elves and half-orcs.",
+      "body": "The creator of the Forgotten Realms Dungeons & Dragons setting, Ed Greenwood, is back with a new regional guidebook that explores the beloved Dalelands. Guide to the Dalelands is the first in a planned tetralogy of books dedicated to the Dales, an iconic part of the Forgotten Realms setting. Published by Mythmakers, this book is part of the ambitious Realmsbound project , which aims to provide sourcebooks for every corner of the Realms.",
+      "author": "Francesco Cacciatore",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://www.polygon.com/dnd-dungeons-dragons-forgotten-realms-guide-to-the-dalelands-half-elf-orc/",
+      "image": "/images/feed/feed-8513ea92a2d1.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-71f10941abb6",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "maplet",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai"
+      ],
+      "featured": false,
+      "xpReward": 37,
+      "url": "https://echo.ls/dots-cwc/",
+      "image": "/images/topics/topic-ai-ml.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-8b8af9f57808",
+      "title": "“Groundhog Day” Climate Talks Leave Shipping Industry Adrift",
+      "excerpt": "T&E calls on progressive states to step into the vacuum and build a coalition of the willing, as talks break down at the International Maritime Organization under US pressure. LONDON — Shipping decarb…",
+      "body": "T&#38;E calls on progressive states to step into the vacuum and build a coalition of the willing, as talks break down at the International Maritime Organization under US pressure. LONDON — Shipping decarbonisation cannot wait for the IMO, says T&#38;E as efforts to adopt a binding global net-zero framework for ... [continued] The post &#8220;Groundhog Day&#8221; Climate Talks Leave Shipping Industry Adrift appeared first on CleanTechnica .",
+      "author": "Transport &#38; Environment (T&#38;E)",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://cleantechnica.com/2026/12/04/groundhog-day-climate-talks-leave-shipping-industry-adrift/",
+      "image": "/images/feed/feed-8b8af9f57808.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-3421035f7326",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "excerpt": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the under…",
+      "body": "Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home 2 min read Sols 5091-5096: The Little Camera That Could This twilight image was taken by Mars Descent Imager (MARDI) onboard NASA’s Mars rover Curiosity after the 79-foot (24-meter) drive on Dec. 2, 2026 — Sol 5091, or Martian day 5,091 of the Mars Science Laboratory mission — at 08:11:13 UTC. The image field of view is about 36 inches (92 centimeters) across.",
+      "author": "NASA Breaking News",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "image": "/images/feed/feed-3421035f7326.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-9650ffb4bf6d",
+      "title": "EU-UK TCA: The Failed Litmus Test for “Made in Europe”",
+      "excerpt": "The EU Commission has officially proposed to once again delay the EU-UK Trade and Cooperation Agreement (TCA) Rules of Origin for electric vehicles. The European Commission has officially proposed to…",
+      "body": "The EU Commission has officially proposed to once again delay the EU-UK Trade and Cooperation Agreement (TCA) Rules of Origin for electric vehicles. The European Commission has officially proposed to once again delay the EU-UK Trade and Cooperation Agreement (TCA) Rules of Origin for electric vehicles despite in 2023 EU ... [continued] The post EU-UK TCA: The Failed Litmus Test for &#8220;Made in Europe&#8221; appeared first on CleanTechnica .",
+      "author": "Transport &#38; Environment (T&#38;E)",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://cleantechnica.com/2026/12/04/eu-uk-tca-the-failed-litmus-test-for-made-in-europe/",
+      "image": "/images/feed/feed-9650ffb4bf6d.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-a79d7b1a4d32",
+      "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
+      "excerpt": "Level 5 has come under fire for imposing strict spoiler guidelines on Professor Layton and The New World of Steam. Now, the boss of the company has responded.",
+      "body": "Level 5 has come under fire for trying to impose strict spoiler guidelines on Professor Layton and The New World of Steam . Now, the boss of the company has responded. The Japanese developer drew complaints over restrictive guidelines regarding online coverage of the game. First and foremost, Level 5 states that “Posting puzzles, hints, or solutions from the game is prohibited, regardless of where they are posted (including walkthrough websites, blogs, and social media).” The reason given for this is that sharing puzzle solutions for Professor Layton’s eighth outing would “spoil the experience for other players.” So if you get stuck on a puzzle, it&#39;s back to the old days of having to figure it out yourself.",
+      "author": "Wesley Yin-Poole",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 33,
+      "url": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
+      "image": "/images/feed/feed-a79d7b1a4d32.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-17f3daa48d3c",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "body": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Julie Bort",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "isLive": true
+    },
+    {
+      "id": "feed-bb5baa0bbc05",
+      "title": "Trump Pardons 9 More Diesel Mechanics Convicted of Tampering with Truck Pollution Controls",
+      "excerpt": "WASHINGTON, D.C. — President Trump has pardoned nine more diesel mechanics convicted of tampering with pollution controls on heavy-duty trucks, adding to a growing list of individuals he has granted c…",
+      "body": "WASHINGTON, D.C. — President Trump has pardoned nine more diesel mechanics convicted of tampering with pollution controls on heavy-duty trucks, adding to a growing list of individuals he has granted clemency for undermining clean air protections. Among the latest recipients is a developer whose emissions-cheating software was used on more than ... [continued] The post Trump Pardons 9 More Diesel Mechanics Convicted of Tampering with Truck Pollution Controls appeared first on CleanTechnica .",
+      "author": "Sierra Club",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://cleantechnica.com/2026/12/04/trump-pardons-9-more-diesel-mechanics-convicted-of-tampering-with-truck-pollution-controls/",
+      "image": "/images/feed/feed-bb5baa0bbc05.webp",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-9d0f62ab818b",
+      "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+      "excerpt": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
+      "body": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game. GTA 6 is a massive game. In fact, many players are still working their way through Chapter 3, a section that’s chock full of side quests to complete and different areas to explore. There’s no shortage of things to do in Leonida and all manner of ways players can choose to approach missions, many of which we’ve been seeing in viral clips on social media .",
+      "author": "Virginia Glaze",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+      "image": "/images/feed/feed-9d0f62ab818b.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-4b53e7f8ccfb",
+      "title": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
+      "excerpt": "Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a ph…",
+      "body": "Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and impairs their performance. In doing so, they ... [continued] The post Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries appeared first on CleanTechnica .",
+      "author": "Guest Contributor",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
+      "image": "/images/feed/feed-4b53e7f8ccfb.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-654e583f5325",
+      "title": "YouTube is cutting off AI music from subscription revenue",
+      "excerpt": "YouTube isn't banning AI music, but it is taking a step down that path.",
+      "body": "YouTube isn't banning AI music, but it is taking a step down that path.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Ian Carlos Campbell)",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+      "image": "/images/feed/feed-654e583f5325.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-cd9127496d21",
+      "title": "Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details",
+      "excerpt": "Sony reveals a new teaser, poster, and plot details on Spider-Man: Beyond the Spider-Verse, which brings back Miles Morales as Spidey and the Prowler.",
+      "body": "Ahead of the first official trailer for Spider-Man: Beyond the Spider-Verse , which arrives online on Monday , Sony Pictures is giving fans another sneak peek at Miles Morales' long-awaited cinematic adventure. On Friday, Sony Pictures Animation revealed a new look at the third and final chapter in the Spider-Verse saga, posting a short teaser, an updated story synopsis, and the movie 's first official poster.",
+      "author": "Michael McWhertor",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/",
+      "image": "/images/feed/feed-cd9127496d21.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-76a36d8c2bb7",
+      "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
+      "excerpt": "Bring on the booty",
+      "body": "Bring on the booty\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Rebekah Valentine",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://kotaku.com/world-of-warcraft-forever-is-teasing-a-brand-new-pirate-themed-raid-2001004259",
+      "image": "/images/feed/feed-76a36d8c2bb7.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-2f0eff5835a8",
+      "title": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more",
+      "excerpt": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overca…",
+      "body": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : Backup you can rely on. Save 20% with code 9to5daily . more…",
+      "author": "Seth Kurkowski",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://9to5mac.com/2026/12/04/daily-december-4-2026/",
+      "image": "/images/feed/feed-2f0eff5835a8.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-499fe69910c6",
+      "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
+      "excerpt": "Apple has revised its AppleCare+ pricing for several Mac models, with monthly and annual plans seeing price increases of up to $5, while several fixed-term plans are now more affordable. Here are the…",
+      "body": "Apple has revised its AppleCare+ pricing for several Mac models, with monthly and annual plans seeing price increases of up to $5, while several fixed-term plans are now more affordable. Here are the — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Marcus Mendes",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
+      "image": "/images/feed/feed-499fe69910c6.jpg",
+      "source": "9to5Mac",
       "isLive": true
     },
     {
@@ -147,48 +603,10 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 45,
       "url": "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/",
       "image": "https://www.androidauthority.com/wp-content/uploads/2025/11/gemini-logo-november-2025-1-scaled.jpg",
       "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-19285edf520c",
-      "title": "Colorado’s largest solar farm is now online",
-      "excerpt": "Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more…",
-      "body": "Colorado’s largest solar farm is online. Xcel Energy announced on December 3 that Arroyo 2 Solar, a 335-megawatt (MW) project in Pueblo County, had started sending power to the grid. more — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Michelle Lewis",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
-      "image": "/images/feed/feed-19285edf520c.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-93d60e04ebd9",
-      "title": "How to get the resource crusher in Subnautica 2",
-      "excerpt": "Tracking down Subnautica 2's crusher blueprint is a tricky task. Here's where to find the crusher in Subnautica 2",
-      "body": "You'll need Subnautica 2 's resource crusher as you make your way through the \"Tar Trek\" update, as it's the only way to process certain large materials like lye clusters . It takes three resource crusher scans to unlock the blueprint though, and with little in the way of guidance showing you where to look, it's easy to spend a lot of time exploring the wrong areas and attracting the unwanted attention of the local Collector Leviathan.",
-      "author": "Josh Broadwell",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 37,
-      "url": "https://www.polygon.com/subnautica-2-resource-crusher-blueprint-how-to-get/",
-      "image": "/images/feed/feed-93d60e04ebd9.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -204,7 +622,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 51,
+      "xpReward": 30,
       "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
       "source": "TechCrunch",
@@ -223,7 +641,7 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 48,
       "url": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/",
       "image": "/images/feed/feed-a2f5593d6b43.jpg",
       "source": "Engadget",
@@ -242,48 +660,29 @@
         "Security"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 49,
       "url": "https://www.cnet.com/tech/services-and-software/whatsapps-username-key-feature-security-boost/",
       "image": "/images/feed/feed-5614dfd15bd6.jpg",
       "source": "CNET",
       "isLive": true
     },
     {
-      "id": "feed-c57048ac52d7",
-      "title": "The Rise of Cozy Driving",
-      "excerpt": "Games like Over the Hill and Slow Roads change the context of driving games from racing to something more chill",
-      "body": "There was one noble exception to this rule: For years, bus and truck simulators have celebrated the workaday pleasure of calmly cruising around vast maps at the legal speed limit. SCS Software's mighty Euro Truck Simulator 2 and American Truck Simulator feature vast, ever-expanding maps of amazing realism to haul goods around. But their vibe is nerdy and hobbyist rather than cozy or aspirational.",
-      "author": "Oli Welsh",
+      "id": "feed-13c4e0f33f85",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "excerpt": "https://archive.ph/vNsW4",
+      "body": "https://archive.ph/vNsW4\n\nThis report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "shinryuu",
       "date": "2026-12-04",
       "readTime": "2 min",
-      "section": "gaming",
+      "section": "ai",
       "tags": [
-        "Gaming"
+        "Openai"
       ],
       "featured": false,
-      "xpReward": 42,
-      "url": "https://www.polygon.com/cozy-driving-games-over-the-hill/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/over-the-hill-01.png",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-401b74fecc54",
-      "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 4-6)",
-      "excerpt": "In this week's streaming column, there are two major blockbusters available to rent, a Netflix awards contender, and more.",
-      "body": "Happy weekend! There are movies for everyone this weekend, from The Hunger Games: Sunrise on the Reaping , which is doing great at the box office, to a holiday treat for genre lovers with Violent Night 2 . There's also Tony Gilroy’s Behemoth , which might be a contender this upcoming awards season.",
-      "author": "Maria Loreto",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-4-6/",
-      "image": "/images/feed/feed-401b74fecc54.jpg",
-      "source": "Polygon",
+      "xpReward": 49,
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "image": "/images/feed/feed-13c4e0f33f85.jpg",
+      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -299,67 +698,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 54,
+      "xpReward": 33,
       "url": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview",
       "image": "/images/feed/feed-9f56b42be581.png",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-79ec28e852da",
-      "title": "Fortnite Officially Announces New Boosted Treasure Hours Ahead of Season Finale",
-      "excerpt": "Fortnite gets new boosted Treasure Hours on Friday, Dec. 4 ahead of Treasure Hunters and Captain X Out of Time event.",
-      "body": "Fortnite players who've been on the Treasure Hunters grind for the last month have just one more day to snag a Pirate Shop Access token , granting them unfettered free access to the battle royale game's in-game shop. On Saturday, prior to the end of Chapter 7 and the Out of Time event, players will get their best odds yet with a Treasure Hour that runs from 11:20 a.m. ET to 1:20 p.m. ET.",
-      "author": "Michael McWhertor",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Fortnite"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
-      "image": "/images/feed/feed-79ec28e852da.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-1ecab99ea555",
-      "title": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
-      "excerpt": "The $7,500 US tax credit is gone, but some electric vehicles are thousands of dollars cheaper than they were a year ago. Hyundai’s IONIQ 5 leads the pack with a $7,350 drop, nearly matching the credit…",
-      "body": "The $7,500 US tax credit is gone, but some electric vehicles are thousands of dollars cheaper than they were a year ago. Hyundai’s IONIQ 5 leads the pack with a $7,350 drop, nearly matching the credit — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ev. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Peter Johnson",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Ev"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
-      "image": "/images/feed/feed-1ecab99ea555.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-2fedfd13c480",
-      "title": "Musk Hints At CarPlay-Like Phone Projection For Teslas",
-      "excerpt": "A custom in-car app store isn't in the works, but Elon Musk says that Tesla is working on screen mirroring for its cars.",
-      "body": "A custom in-car app store isn't in the works, but Elon Musk says that Tesla is working on screen mirroring for its cars.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Tesla. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "InsideEVs",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Tesla"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://insideevs.com/news/817848/tesla-carplay-screen-mirroring-feature/",
-      "image": "/images/feed/feed-2fedfd13c480.jpg",
-      "source": "InsideEVs",
       "isLive": true
     },
     {
@@ -375,29 +717,10 @@
         "Malware"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 48,
       "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
       "image": "/images/feed/feed-8a35a55992e6.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-3b6e0dabbfa3",
-      "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion",
-      "excerpt": "Tim Cook attended the groundbreaking ceremony for TSMC’s latest expansion in Arizona today and highlighted Apple’s growing use of US-made chips as part of the company’s American Manufacturing Program.…",
-      "body": "Tim Cook attended the groundbreaking ceremony for TSMC’s latest expansion in Arizona today and highlighted Apple’s growing use of US-made chips as part of the company’s American Manufacturing Program — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Marcus Mendes",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/",
-      "image": "/images/feed/feed-3b6e0dabbfa3.jpg",
-      "source": "9to5Mac",
       "isLive": true
     },
     {
@@ -415,7 +738,7 @@
         "Orbit"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 40,
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
       "image": "/images/feed/feed-685ad2fe250b.jpg",
       "source": "Space.com",
@@ -434,144 +757,10 @@
         "Nasa"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 33,
       "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
       "image": "/images/feed/feed-7798172f54e5.jpg",
       "source": "The Verge",
-      "isLive": true
-    },
-    {
-      "id": "feed-66d3e7630164",
-      "title": "Three new Apple Home Collection accessories now available to order",
-      "excerpt": "In October, Apple announced the Apple Home Collection curated set of smart home accessories developed in partnership with LG and Schneider. The first of those products went up for order last month, an…",
-      "body": "In October, Apple announced the Apple Home Collection curated set of smart home accessories developed in partnership with LG and Schneider. The first of those products went up for order last month, an — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Chance Miller",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://9to5mac.com/2026/12/04/three-new-apple-home-collection-accessories-now-available-to-order/",
-      "image": "/images/feed/feed-66d3e7630164.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-9dbebc06b1fb",
-      "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
-      "excerpt": "A report from Bloomberg suggests the debut trailer for EA’s Iron Man was originally intended to air at The Game Awards next week but was removed from the event’s programming after a gameplay leak surf…",
-      "body": "A report from Bloomberg suggests the debut trailer for EA’s Iron Man was originally intended to air at The Game Awards next week but was removed from the event’s programming after a gameplay leak surfaced in August. Yesterday, the trio of Marvel Games, EA, and Motive Studios finally revealed the first trailer for their highly anticipated Iron Man game. Needless to say, fans were hype — but the announcement came at a strange time, given that The Game Awards are right around the corner. Geoff Keighley’s annual The Game Awards presentation is the number one place for game publishers and studios to show off their upcoming projects. World premieres of forthcoming games are the big draw of the event, and a grand reveal for Marvel’s Iron Man on the main stage seemed like a no-brainer.",
-      "author": "Virginia Glaze",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gameplay",
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
-      "image": "/images/feed/feed-9dbebc06b1fb.jpg",
-      "source": "IGN",
-      "isLive": true
-    },
-    {
-      "id": "feed-4781828f0de8",
-      "title": "First Trailer for Spider-Man: Beyond the Spider-Verse Showing in Certain Spider-Man: Brand New Day Screenings",
-      "excerpt": "The first official trailer for Spider-Man: Beyond the Spider-Verse is set to show in select theaters and IMAX screenings of Spider-Man: Brand New Day’s theatrical re-release.",
-      "body": "The first official trailer for Spider-Man: Beyond the Spider-Verse is set to show in select theaters and IMAX screenings of Spider-Man: Brand New Day’s theatrical re-release. Spider-Man: Brand New Day is coming back to theaters with some deleted scenes and moments reportedly cut from Avengers: Doomsday in the leadup to the latter film’s release later this month. Certain screenings of Brand New Day will include the very first trailer for Sony’s animated Spider-Man: Beyond the Spider-Verse . These screenings are listed as select theaters and IMAX showings of the movie.",
-      "author": "Virginia Glaze",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://www.ign.com/articles/first-trailer-for-spider-man-beyond-the-spider-verse-showing-in-certain-spider-man-brand-new-day-screenings",
-      "image": "/images/feed/feed-4781828f0de8.jpg",
-      "source": "IGN",
-      "isLive": true
-    },
-    {
-      "id": "feed-099aaf54b313",
-      "title": "Final treasure hours schedule in the Fortnite Chapter 7 mini season",
-      "excerpt": "Here's what time you can expect the last batch of Fortnite treasure hours, as well as what bonuses are coming with them.",
-      "body": "Fortnite is continuing the tradition of special Saturday hourly events during the Chapter 7 mini season , though this time they're treasure hours , centered around the pirate-themed \"Treasure Hunters\" season. During these hours, certain sprites will get increased drop rates, and you'll drop into the game with special items.",
-      "author": "Julia Lee",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Fortnite"
-      ],
-      "featured": false,
-      "xpReward": 37,
-      "url": "https://www.polygon.com/fornite-treasure-hours-chapter-7-mini-season-c7ms/",
-      "image": "/images/feed/feed-099aaf54b313.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-8053dc3c2ea4",
-      "title": "T-Mobile Pixel users are getting their November and December updates at once",
-      "excerpt": "Better late than never.",
-      "body": "TL;DR T-Mobile Pixel users are finally receiving their overdue software updates after waiting roughly a month for the November Pixel Drop. Some users are receiving the November and December updates back-to-back, while others are jumping straight to the December security patch. Certain November Pixel Drop features, including the Gemini-powered Create My Widget, remain unavailable to some users even after updating. T-Mobile Pixel users’ patience is finally paying off — roughly a month after Google began rolling out the November Pixel Drop , users on T-Mobile’s network are finally receiving their long-overdue software update. As recently as November 24, we reported that several Pixel users on T-Mobile’s network were still stuck on the October update .",
-      "author": "Karandeep Singh Oberoi",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.androidauthority.com/t-mobile-pixel-november-december-update-rollout-3743139/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2025/07/google-pixel-update-screen-android-16-scaled.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-e435f1c8d743",
-      "title": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
-      "excerpt": "Apple TV has an exciting lineup of new and returning shows set for 2027, including many that are just a few weeks away. Here’s an overview of Apple TV’s lineup of 2027 shows so far. more…",
-      "body": "Apple TV has an exciting lineup of new and returning shows set for 2027, including many that are just a few weeks away. Here’s an overview of Apple TV’s lineup of 2027 shows so far. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ryan Christoffel",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://9to5mac.com/2026/12/04/apple-tv-has-strong-lineup-of-tv-shows-for-2027-heres-whats-coming/",
-      "image": "/images/feed/feed-e435f1c8d743.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-6297ab8127c2",
-      "title": "XPENG Improves Driver Efficiency With Turing AI Co-Driving & VLA Adaptive Deceleration",
-      "excerpt": "By applying a level of intelligence, XPENG is improving the efficiency of human drivers. The combination of Turing AI Co-driving and VLA Adaptive Deceleration promises real world efficiency gains that…",
-      "body": "By applying a level of intelligence, XPENG is improving the efficiency of human drivers. The combination of Turing AI Co-driving and VLA Adaptive Deceleration promises real world efficiency gains that can potentially live up to or even exceed official range ratings. As many hyper milers know, the most significant upgrade ... [continued] The post XPENG Improves Driver Efficiency With Turing AI Co-Driving &amp; VLA Adaptive Deceleration appeared first on CleanTechnica .",
-      "author": "Larry Evans",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://cleantechnica.com/2026/12/04/xpeng-improves-driver-efficiency-with-turing-ai-co-driving-vla-adaptive-deceleration/",
-      "image": "/images/feed/feed-6297ab8127c2.jpg",
-      "source": "CleanTechnica",
       "isLive": true
     },
     {
@@ -587,7 +776,7 @@
         "Openai"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 50,
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
       "source": "TechCrunch",
@@ -606,48 +795,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 42,
       "url": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video",
       "image": "/images/feed/feed-9ebd6cb2a29c.png",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-6d819ffdd7c0",
-      "title": "Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting",
-      "excerpt": "In the Electrek Podcast, we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss important new comments made by Elon Musk at Tesla’s sh…",
-      "body": "In the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss important new comments made by Elon Musk at Tesla’s shareholder meeting, Ford’s ADAS plans for Fathom, the second end to the Chevy Bolt EV, and more. more…",
-      "author": "Fred Lambert",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Tesla"
-      ],
-      "featured": false,
-      "xpReward": 37,
-      "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
-      "image": "/images/feed/feed-6d819ffdd7c0.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-9331b74f291c",
-      "title": "Grok Bot adding Apple Health integration in latest update",
-      "excerpt": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read. more…",
-      "body": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zac Hall",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
-      "image": "/images/feed/feed-9331b74f291c.jpg",
-      "source": "9to5Mac",
       "isLive": true
     },
     {
@@ -663,7 +814,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 51,
+      "xpReward": 53,
       "url": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole",
       "image": "/images/feed/feed-6c769783cd87.webp",
       "source": "Space.com",
@@ -683,7 +834,7 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 46,
+      "xpReward": 50,
       "url": "https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/",
       "image": "/images/feed/feed-00ae109d4ff6.png",
       "source": "CNET",
@@ -702,7 +853,7 @@
         "Llm"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 33,
       "url": "https://github.com/needlestack/lest-c64",
       "image": "/images/feed/feed-f2a7e497306f.png",
       "source": "Hacker News",
@@ -721,7 +872,7 @@
         "Exploit"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 53,
       "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
       "image": "/images/feed/feed-cee23c9df564.jpg",
       "source": "BleepingComputer",
@@ -740,48 +891,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 52,
       "url": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
       "image": "/images/feed/feed-48b2d863d641.jpg",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-bf87c8e9a9e2",
-      "title": "MOD Christmas e-bike Sale drops Easy 3 cruiser to $2,159 low, EcoFlow PowerPulse EV charger new $549 low in flash sale, more",
-      "excerpt": "Closing out this week’s Green Deals is MOD Bike’s newly launch Christmas e-bike Sale with increased savings, like the Easy 3 Cruiser e-bike at its $2,159 low, and others from $1,799. We also spotted E…",
-      "body": "Closing out this week’s Green Deals is MOD Bike’s newly launch Christmas e-bike Sale with increased savings, like the Easy 3 Cruiser e-bike at its $2,159 low , and others from $1,799. We also spotted EcoFlow’s final Cyber Week flash sale lineup, which includes a rare discount on the PowerPulse 40A Level 2 EV Charger at a new $549 low , among others. There’s plenty more to get excited about, like the Anker SoloCam S220 solar multi-cam packs starting from $180 for the best prices since March, as well as EGO’s 21-inch Cordless Select Cut and Touch Drive Mower Kit at $550 , while the Nexus Escape 400W Portable Inverter with a 4.0Ah battery is down at $250 .",
-      "author": "Reinette LeJeune",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Ev"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://electrek.co/2026/12/04/mod-christmas-e-bike-sale-easy-3-cruiser-ecoflow-flash-sale-more/",
-      "image": "/images/feed/feed-bf87c8e9a9e2.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-853dd078f5ed",
-      "title": "5 long-range EVs, one charge — Which goes the farthest? [Video]",
-      "excerpt": "The BMW i3, Tesla Model 3, Mercedes-Benz C-Class, Volkswagen ID.7, or BYD Seal. Which EV can drive the farthest on a single charge? more…",
-      "body": "The BMW i3, Tesla Model 3, Mercedes-Benz C-Class, Volkswagen ID.7, or BYD Seal. Which EV can drive the farthest on a single charge? more — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Peter Johnson",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://electrek.co/2026/12/04/5-long-range-evs-one-charge-which-goes-farthest-video/",
-      "image": "/images/feed/feed-853dd078f5ed.jpg",
-      "source": "Electrek",
       "isLive": true
     },
     {
@@ -797,48 +910,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 47,
       "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
       "image": "/images/feed/feed-9f346c40ba0d.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-b4b8031ba62b",
-      "title": "Claude still falls for old jailbreak exploits",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Claude. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "speckx",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Claude"
-      ],
-      "featured": false,
-      "xpReward": 54,
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "image": "/images/feed/feed-b4b8031ba62b.jpg",
-      "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-5843864e8e35",
-      "title": "Artemis III Crew Inspects Orion",
-      "excerpt": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas…",
-      "body": "NASA/Kim Shiflett In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests with lunar lander systems in low Earth orbit, advancing the capabilities needed before astronauts return to the lunar surface on Artemis IV. Image credit: NASA/Kim Shiflett",
-      "author": "HQ Web Team",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Artemis"
-      ],
-      "featured": false,
-      "xpReward": 54,
-      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
-      "source": "NASA Breaking News",
       "isLive": true
     },
     {
@@ -854,100 +929,24 @@
         "Hacker"
       ],
       "featured": false,
-      "xpReward": 44,
+      "xpReward": 42,
       "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
       "image": "/images/feed/feed-ac906b9be65d.png",
       "source": "The Hacker News",
       "isLive": true
-    },
-    {
-      "id": "feed-36c9e1ec4903",
-      "title": "Expanding AI access for California’s public servants",
-      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "body": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.\n\nThis report, published by OpenAI Blog, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to OpenAI Blog using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "OpenAI Blog",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Ai"
-      ],
-      "featured": false,
-      "xpReward": 37,
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "image": "/images/feed/feed-36c9e1ec4903.png",
-      "source": "OpenAI Blog",
-      "isLive": true
-    },
-    {
-      "id": "feed-64255b3fe4d2",
-      "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
-      "excerpt": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
-      "body": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ritsuko Kawai",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Gemini"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
-      "image": "/images/feed/feed-64255b3fe4d2.jpg",
-      "source": "Wired",
-      "isLive": true
-    },
-    {
-      "id": "feed-f4c0202f860a",
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "excerpt": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab…",
-      "body": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario Amodei, has been hiring biologists, buying biotech companies, and claiming that artificial intelligence will turn Alzheimer’s disease, heart attacks, and mental illness into “relics of the past” in “ less than a decade. ” In other words, AI is going to deliver better and cheaper cures so quickly that today’s pharmaceutical industry could become obsolescent. On their face, these claims are doubtful.",
-      "author": "Antonio Regalado",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Ai"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "image": "/images/feed/feed-f4c0202f860a.jpg",
-      "source": "MIT Tech Review",
-      "isLive": true
-    },
-    {
-      "id": "feed-6382ff519401",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "excerpt": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "body": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Connie Loizos",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Ai"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
-      "source": "TechCrunch",
-      "isLive": true
     }
   ],
   "breakingNews": [
-    "DEV.TO: 2FA Login SMS OTP API — Bounding Resend Work During Media Signup",
-    "DEV.TO: When Your Network Changes, Reconnect to SSH Without Reopening Every Terminal",
-    "DEV.TO: SSH Says “Too Many Authentication Failures”? Make It Use the Right Key",
-    "DEV.TO: SQLite Basics: Why Do Local Apps Choose a \"Single-File Database\"?",
-    "DEV.TO: What Could Possibly Have Gone Wrong? 10 Hands-On Kubernetes Debugging Labs",
-    "DEV.TO: Building Data Review APIs for Autonomous AI Agents with x402",
-    "DEV.TO: Rookery v0.3.0-alpha: mTLS, TOTP 2FA, Overlay Mesh Discovery, Subdirectory Quadlets, and a New Logo",
-    "ANDROID AUTHORITY: Google AI Ultra users cry foul over 40% cut to usage limits",
-    "ELECTREK: Colorado’s largest solar farm is now online",
-    "POLYGON: How to get the resource crusher in Subnautica 2"
+    "DEV.TO: Lakeflow Pipelines 深入剖析",
+    "DEV.TO: How to save a resume PDF that software can actually read",
+    "DEV.TO: How to Record Your First Product Demo with tday in 15 Minutes (MCP Setup + First Recording)",
+    "DEV.TO: One firmware binary for the emulator and the real machine: HIL, PIO and deterministic scoring for a kart engine dyno",
+    "DEV.TO: A Valid Port Pass Isn't Permission to Collect a Container",
+    "DEV.TO: Richer Docstrings Didn't Change Which Tool My Agent Picked",
+    "DEV.TO: Your Car Can Now Do the Work. The Real Divide Is What You Do After You Hand It Off.",
+    "POLYGON: Marvel's Digital App is Officially Shutting Down in 2026",
+    "CLEANTECHNICA: NIO Sales Down 5%",
+    "CLEANTECHNICA: XPENG Sales Soar 63%, Shattering Previous Monthly Best!"
   ],
   "sectionVideos": {}
 }
