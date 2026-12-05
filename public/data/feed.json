@@ -1,31 +1,31 @@
 {
-  "fetchedAt": "2026-12-05T12:49:52.807Z",
+  "fetchedAt": "2026-12-05T21:00:14.715Z",
   "articles": [
     {
-      "id": "feed-b3470e77d61a",
-      "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
-      "excerpt": "This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 price drop on the brand new Silver (RED) AirPo…",
-      "body": "This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 price drop on the brand new Silver (RED) AirPods Max 2 at $100 off . You still have a fleeting chance to land 1TB at $300 off, and the return of Amazon all-time low pricing on the Apple Watch Series 12 in Ceramic Pearl White . All of that and more awaits below in today’s best Apple deals. more…",
-      "author": "Justin Kahn",
+      "id": "feed-302ab47b3db0",
+      "title": "Building a Lightweight Circuit Breaker in Python with Pydantic and Orjson",
+      "excerpt": "The Hidden Risk of External API Dependencies One day, the response time of a user profile API we depended on degraded from hundreds of milliseconds to several seconds due to a sudden spike in load. On…",
+      "body": "The Hidden Risk of External API Dependencies One day, the response time of a user profile API we depended on degraded from hundreds of milliseconds to several seconds due to a sudden spike in load. On our backend, each request had a strict one-second timeout configured. We were optimistic, assuming that if a request timed out, it would be safely caught by our error handling and the system would continue processing smoothly. Reality was far less forgiving. As the external API began to stall under heavy traffic, our thread and connection pools became completely exhausted, stuck in a state of waiting for responses. When new requests arrived, the pools had no available connections, blocking the backend entirely.",
+      "author": "PhenoX",
       "date": "2026-12-05",
       "readTime": "2 min",
-      "section": "gadgets",
+      "section": "software",
       "tags": [
-        "Macbook"
+        "Python"
       ],
       "featured": true,
-      "xpReward": 31,
-      "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
-      "image": "/images/feed/feed-b3470e77d61a.jpg",
-      "source": "9to5Mac",
+      "xpReward": 35,
+      "url": "https://dev.to/toai/building-a-lightweight-circuit-breaker-in-python-with-pydantic-and-orjson-23d3",
+      "image": "/images/feed/feed-302ab47b3db0.webp",
+      "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-fea34271b67b",
-      "title": "8 free-tier limits that bite right after launch (with the numbers)",
-      "excerpt": "Free plans are generous until launch day. The headline number on the pricing page is rarely the one that stops you: it's a daily cap, a line in the terms, or a quota you didn't know was shared. Here a…",
-      "body": "Free plans are generous until launch day. The headline number on the pricing page is rarely the one that stops you: it's a daily cap, a line in the terms, or a quota you didn't know was shared. Here are eight I keep running into, each checked on the official pricing or docs page in December 2026. Free plans change often, so check the date on anything you read about them, including this. 1. Resend: 3,000 emails a month, but only 100 a day The monthly number is the one everyone quotes. The daily cap is the one that bites: 100 emails a day, reset at midnight UTC . Signup confirmations, password resets and notifications all count, and so do emails you receive through Resend. A launch day with a few hundred signups breaks it in the afternoon.",
-      "author": "Cesare Davide Pace",
+      "id": "feed-f0a6c9a510f3",
+      "title": "Why You Shouldn't Upload Internal X.509 SSL Certs to Online Decoders (And How RFC 6125 Wildcard SAN Matching Works in Browser RAM)",
+      "excerpt": "When an internal Kubernetes ingress, staging API, or private PKI certificate fails a TLS handshake, the fastest reflex is often to copy the .pem or .crt file and paste it into the first online SSL dec…",
+      "body": "When an internal Kubernetes ingress, staging API, or private PKI certificate fails a TLS handshake, the fastest reflex is often to copy the .pem or .crt file and paste it into the first online SSL decoder on Google. For public edge certificates, that's harmless. For internal, pre-production, or corporate CA certificates , it's an unnecessary information leak: Internal Topology Exposure: Subject Alternative Names ( SANs ) reveal private hostnames ( payments-internal.prod.local , vault.corp.lan , staging subdomains, and internal IPv4/IPv6 ranges). Private CA Fingerprints &amp; Issuing Chains: Exposing internal intermediate CAs and serial structures maps your PKI architecture for reconnaissance.",
+      "author": "kitwharf",
       "date": "2026-12-05",
       "readTime": "2 min",
       "section": "software",
@@ -34,17 +34,17 @@
       ],
       "featured": true,
       "xpReward": 36,
-      "url": "https://dev.to/cesaredavidepace/8-free-tier-limits-that-bite-right-after-launch-with-the-numbers-2b",
-      "image": "/images/feed/feed-fea34271b67b.webp",
+      "url": "https://dev.to/kitwharf/why-you-shouldnt-upload-internal-x509-ssl-certs-to-online-decoders-and-how-rfc-6125-wildcard-san-ne1",
+      "image": "/images/feed/feed-f0a6c9a510f3.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-65192348c5ad",
-      "title": "Failed Renewals in Your Analytics: One Simulated SaaS Year of past_due, Retries and Revenue That Quietly Stops",
-      "excerpt": "A few weeks ago I wrote about the revenue events most SaaS setups forget to send: renewals, refunds and the purchases that only the server sees. A reader replied with the obvious gap: what about the r…",
-      "body": "A few weeks ago I wrote about the revenue events most SaaS setups forget to send : renewals, refunds and the purchases that only the server sees. A reader replied with the obvious gap: what about the renewal that fails ? A card expires, the charge is declined, and the subscription goes past_due . No purchase event fires, because there was no purchase. The account can stay active in your app while the money has stopped. That's a hole you can't see on a chart, because a missing event looks exactly like a quiet day. So I simulated it. The short version: In the simulation, about 8% of renewals failed on the first try, and retries won back 59 to 69% of them. The rest were lost, and in this model they were 35 to 49% of all churn.",
-      "author": "FindUtils",
+      "id": "feed-06305a18e30d",
+      "title": "AI That Can Blink‑Read a 12‑Hour Courtroom Drama in Seconds!",
+      "excerpt": "Programmatic Multimodal Memory Lets AI “Read” Hours‑Long Videos on the Fly Lead – What if an AI could pluck a three‑second courtroom clip from a twelve‑hour video in the time it takes you to blink? At…",
+      "body": "Programmatic Multimodal Memory Lets AI “Read” Hours‑Long Videos on the Fly Lead – What if an AI could pluck a three‑second courtroom clip from a twelve‑hour video in the time it takes you to blink? At the International Conference on Machine Vision (ICMV) 2026, ChronoVision Labs demonstrated exactly that. Their system streamed the raw footage into a Programmatic Multimodal Memory (PMM) , indexed every caption, visual feature, and audio cue, and waited until a user asked a question before deciding what matters . The live demo sparked a $45 M Series A round, ignited a wave of industry pilots, and forced researchers to rethink the “write‑once‑compress‑later” paradigm that dominates long‑video AI.",
+      "author": "amrit",
       "date": "2026-12-05",
       "readTime": "2 min",
       "section": "software",
@@ -52,37 +52,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 40,
-      "url": "https://dev.to/findutils/failed-renewals-in-your-analytics-one-simulated-saas-year-of-pastdue-retries-and-revenue-that-49io",
-      "image": "/images/feed/feed-65192348c5ad.webp",
+      "xpReward": 44,
+      "url": "https://dev.to/amrithesh_dev/ai-that-can-blink-read-a-12-hour-courtroom-drama-in-seconds-377l",
+      "image": "/images/feed/feed-06305a18e30d.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-1b5d03cb5cae",
-      "title": "Engineering AI Agents & Web Apps for EU EAA (WCAG 2.2 AA), NIS2 Supply-Chain Integrity & GDPR Zero-PII in 2026",
-      "excerpt": "For engineering teams shipping web applications and AI agent infrastructure into European Union markets in late 2026, three regulatory mandates now intersect directly inside pull requests and CI pipel…",
-      "body": "For engineering teams shipping web applications and AI agent infrastructure into European Union markets in late 2026, three regulatory mandates now intersect directly inside pull requests and CI pipelines rather than compliance checklists: European Accessibility Act ( EAA , Directive (EU) 2019/882 / EN 301 549 / WCAG 2.2 Level AA ): Actively enforced across e-commerce, banking, SaaS portals, and embedded AI assistant widgets—where streaming DOM mutations and compact toolbars routinely break keyboard focus and pointer geometry.",
-      "author": "Khoa Phan",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 34,
-      "url": "https://dev.to/khoap1220hue/engineering-ai-agents-web-apps-for-eu-eaa-wcag-22-aa-nis2-supply-chain-integrity-gdpr-3dkk",
-      "image": "/images/feed/feed-1b5d03cb5cae.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-cbee4f1daef0",
-      "title": "Parsing AutoCAD ASCII .DXF Floor Plans in Pure TypeScript (Double-Line Walls, AIA Layers & Zero WASM)",
-      "excerpt": "Importing an AutoCAD .DXF floor plan into a web app sounds easy until you open a real architectural drawing from a surveyor, contractor, or builder. In a real CAD drawing, a 6-inch exterior wall is al…",
-      "body": "Importing an AutoCAD .DXF floor plan into a web app sounds easy until you open a real architectural drawing from a surveyor, contractor, or builder. In a real CAD drawing, a 6-inch exterior wall is almost never a single line. It is drawn as two parallel lines separated by 0.1524 meters (or 6 inches, or 150 mm), scattered across layers like A-WALL-EXTR , A-WALL-INTR , A-FURN , A-ANNO-DIMS , and DEFPOINTS , often with a missing or wrong $INSUNITS header and micro-gaps at wall corners. If you naively extrude every DXF LINE in Three.js, you get hollow paper-thin double sheets, flickering Z-fighting corners, zero closed room polygons, and broken square-footage takeoffs.",
-      "author": "Anders Kessler",
+      "id": "feed-20157410bbfd",
+      "title": "Why Browser HAR Files Leak Production Secrets (and Cleaning Them Client-Side in TypeScript)",
+      "excerpt": "A support engineer asks for a network trace to reproduce a flaky API bug. You open Chrome DevTools, check Preserve log, reproduce the error, right-click, and hit Save all as HAR with content. Two minu…",
+      "body": "A support engineer asks for a network trace to reproduce a flaky API bug. You open Chrome DevTools, check Preserve log , reproduce the error, right-click, and hit Save all as HAR with content . Two minutes later that .har file is attached to a Jira ticket, a Zendesk thread, or a public GitHub issue. What just left your machine is not a harmless timing waterfall. A single HAR 1.2 archive from a logged-in session typically contains: Active Cookie headers (session IDs, SSO tokens, CSRF cookies) Set-Cookie responses that let anyone replay your authenticated session Authorization: Bearer ...",
+      "author": "Bastien Sulyan",
       "date": "2026-12-05",
       "readTime": "2 min",
       "section": "software",
@@ -90,18 +71,18 @@
         "Typescript"
       ],
       "featured": true,
-      "xpReward": 36,
-      "url": "https://dev.to/truedraftcad/parsing-autocad-ascii-dxf-floor-plans-in-pure-typescript-double-line-walls-aia-layers-zero-db4",
-      "image": "/images/feed/feed-cbee4f1daef0.webp",
+      "xpReward": 53,
+      "url": "https://dev.to/sunasty/why-browser-har-files-leak-production-secrets-and-cleaning-them-client-side-in-typescript-1e8h",
+      "image": "/images/feed/feed-20157410bbfd.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-0cebc4873390",
-      "title": "Rust compiler errors by family: ownership, borrowing, types (and what to do about each)",
-      "excerpt": "Rust's compiler errors have codes (E0382, E0499...), and rustc --explain E0382 prints a full explanation. Most beginner errors come from just a few families. Once you recognize the family, the fix is…",
-      "body": "Rust's compiler errors have codes ( E0382 , E0499 ...), and rustc --explain E0382 prints a full explanation. Most beginner errors come from just a few families. Once you recognize the family, the fix is usually mechanical. Ownership: \"this value was moved\" E0382: borrow of moved value Assigning or passing a String , Vec or other non- Copy value moves it. The old name can't be used anymore. let s = String :: from ( \"hi\" ) ; takes ( s ) ; // moved here println! ( \"{s}\" ) ; // E0382 Fixes, in order of preference: pass a reference ( takes(&amp;s) with fn takes(s: &amp;str) ), clone if you really need two copies ( s.clone() ), or restructure so the value is used last.",
-      "author": "Hollis",
+      "id": "feed-52da2e7306d5",
+      "title": "Building Telentir Call Event Monitor with Telentir",
+      "excerpt": "Validation failed: This project did not pass its latest build, test, or lint checks after automated repairs. It may not work as described and should be treated as a work in progress. The problem I wan…",
+      "body": "Validation failed: This project did not pass its latest build, test, or lint checks after automated repairs. It may not work as described and should be treated as a work in progress. The problem I wanted to explore is a small but important one: call lifecycle events are useful only if another system can consume them consistently. This project’s goal is to take events from the Telentir voice AI platform and normalize them for downstream systems. There’s an important caveat before getting into the design: this is a work in progress, not a verified service. The latest automated build, test, or lint validation remained unsuccessful after repair attempts. The repository evidence does not identify the failing check or its cause, so I won’t guess at either.",
+      "author": "Miheve",
       "date": "2026-12-05",
       "readTime": "2 min",
       "section": "software",
@@ -109,37 +90,37 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 41,
-      "url": "https://dev.to/hollisweb/rust-compiler-errors-by-family-ownership-borrowing-types-and-what-to-do-about-each-2jc",
-      "image": "/images/feed/feed-0cebc4873390.webp",
+      "xpReward": 50,
+      "url": "https://dev.to/mihailove123/building-telentir-call-event-monitor-with-telentir-1klc",
+      "image": "/images/feed/feed-52da2e7306d5.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-0739278a8c8c",
-      "title": "Data-Driven Fundraising Decisions in Climate Tech Startups",
-      "excerpt": "Data-Driven Fundraising Decisions in Climate Tech Startups Fundraising is one of the hardest parts of building a climate tech startup. You are not just selling a product, you are selling a future - a…",
-      "body": "Data-Driven Fundraising Decisions in Climate Tech Startups Fundraising is one of the hardest parts of building a climate tech startup. You are not just selling a product, you are selling a future - a cleaner planet, lower emissions, and a business that can survive. Investors love the mission, but they fund the numbers. That is why data driven fundraising is becoming the new standard for climate tech startups. Smart decisions in fundraising do not come from gut feeling. They come from data - about your market, your customers, your unit economics, your impact, and your timing. In this article, let's break down how climate tech founders can use data to raise smarter, faster, and with better terms. Why Climate Tech Fundraising Is Different Most startups raise on growth.",
-      "author": "Dipak",
+      "id": "feed-449f9683b4d6",
+      "title": "Why the Raspberry Pi 5 now costs three times its launch price",
+      "excerpt": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.",
+      "body": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Luke James)",
       "date": "2026-12-05",
       "readTime": "2 min",
-      "section": "software",
+      "section": "gadgets",
       "tags": [
-        "Startup"
+        "Gadgets"
       ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://dev.to/dipak_9dc0dea19f58f4d5794/data-driven-fundraising-decisions-in-climate-tech-startups-4jg5",
-      "image": "/images/feed/feed-0739278a8c8c.webp",
-      "source": "Dev.to",
+      "featured": true,
+      "xpReward": 49,
+      "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+      "image": "/images/feed/feed-449f9683b4d6.jpg",
+      "source": "Engadget",
       "isLive": true
     },
     {
-      "id": "feed-4183c3233c49",
-      "title": "2026年版 A2A v1.0.1 と MCP (.mcpb v0.3) セキュリティ実践ガイド：RFC 8785 JCS・Ed25519署名検証とツール汚染対策",
-      "excerpt": "2026年後半、Claude Desktop・Cursor・Windsurf をはじめとする開発環境で MCP（Model Context Protocol） の .mcpb（Manifest v0.3）デスクトップバンドルが標準化され、さらに組織・ベンダーを跨ぐ自律エージェント連携プロトコルとして A2A（Agent2Agent Protocol）v1.0.1 の本番導入が進んでいます。 しかし…",
-      "body": "2026年後半、Claude Desktop・Cursor・Windsurf をはじめとする開発環境で MCP（Model Context Protocol） の .mcpb （Manifest v0.3 ）デスクトップバンドルが標準化され、さらに組織・ベンダーを跨ぐ自律エージェント連携プロトコルとして A2A（Agent2Agent Protocol） v1.0.1 の本番導入が進んでいます。 しかし実際のプロダクション監査では、以下の 2つの重大な設計ギャップ が繰り返し発生しています。 MCP ツール定義の部分ハッシュによる Rug-Pull（事後改ざん）の見逃し: (name, description, inputSchema) だけを SHA-256 固定し、 annotations ・ outputSchema ・ .mcpb v0.3 マニフェストの実行時設定を検証していない。 A2A v0.3 → v1.0.1 の破壊的変更と署名検証のパーサー差分: LLM が旧 v0.3 仕様の JSON-RPC メソッドや小文字 Enum を出力して通信に失敗する問題に加え、ProtoJSON と RFC 8785 JCS の解釈差（ S4-REJECT-005 ）によって AgentCard の Ed25519 署名がバイパス・破損する問題。 本稿では、ゼロ依存（ dependencies = [] 、Python 3.10+ 標準ライブラリのみ）の MIT オープンソース実装 mcp-tool-guard と稼働中の公開検証ノードを用い、現場ですぐに再現・導入できる防御手法を解説します。 1.",
-      "author": "Khoa Phan",
+      "id": "feed-a75b11c00c5c",
+      "title": "Searching Arabic film titles: the normalization rules I had to get right",
+      "excerpt": "I'm Ashraf Magdy ghs, and I build AshMovis, an Arabic index of films, series and actors. The hardest part of the project was never importing the data. It was the search box. Type a film title into a d…",
+      "body": "I'm Ashraf Magdy ghs, and I build AshMovis , an Arabic index of films, series and actors. The hardest part of the project was never importing the data. It was the search box. Type a film title into a database that already holds that exact title and you can get nothing back. The two strings look identical on screen and compare as different bytes, because Arabic text arrives with variants that are invisible. These are the rules I ended up with, in the order they mattered. 1. Strip what nobody types Tashkeel (fatha, damma, kasra, shadda, sukun), tatweel, and the small marks around letters. import re , unicodedata MARKS = re . compile ( r '[\\u0610-\\u061A\\u064B-\\u065F\\u0670\\u06D6-\\u06ED\\u0640]' ) def normalize_ar ( text : str ) -&gt; str : text = unicodedata .",
+      "author": "AshMovis",
       "date": "2026-12-05",
       "readTime": "2 min",
       "section": "software",
@@ -147,55 +128,324 @@
         "Software"
       ],
       "featured": false,
-      "xpReward": 40,
-      "url": "https://dev.to/khoap1220hue/2026nian-ban-a2a-v101-to-mcp-mcpb-v03-sekiyuriteishi-jian-gaidorfc-8785-jcsed25519shu-ming-jian-zheng-toturuwu-ran-dui-ce-lcc",
-      "image": "/images/feed/feed-4183c3233c49.webp",
+      "xpReward": 33,
+      "url": "https://dev.to/ahmed_magdy_2e6e5e00cc694/searching-arabic-film-titles-the-normalization-rules-i-had-to-get-right-29lc",
+      "image": "/images/feed/feed-a75b11c00c5c.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-8df718288b05",
-      "title": "Why ChatGPT doesn't recommend your app: I checked 5 indie apps across 4 AIs",
-      "excerpt": "On December 4 I took five iPhone apps made by indie developers. For each one I wrote six questions a person might type before downloading an app like it, and asked them to ChatGPT, Gemini, Claude and…",
-      "body": "On December 4 I took five iPhone apps made by indie developers. For each one I wrote six questions a person might type before downloading an app like it, and asked them to ChatGPT, Gemini, Claude and Grok with web search on. That's 24 answers per app, 120 in total. The five apps were named once. Gemini mentioned a UK price checker when asked for the best app to check eBay sold prices. In the other 119 answers, none of the five came up. Who the AI named instead I describe the five apps by category, because their developers didn't ask to be in an article. Next to each, the apps named instead and in how many of the 24 answers.",
-      "author": "Gabriele Carieri",
+      "id": "feed-5d6a8932dbd0",
+      "title": "Python Webhook Replay: Budget Reservations for Missed Platform Events and Queue Redrive",
+      "excerpt": "A property-management workload needs its missed webhooks recovered, but allowing a recovery worker to launch unbounded paid processing would defeat its spending cap before the invoice arrives. Resolve…",
+      "body": "A property-management workload needs its missed webhooks recovered, but allowing a recovery worker to launch unbounded paid processing would defeat its spending cap before the invoice arrives. Resolve that tension by making replay an authorized, budget-reserving operation against a durable event ledger. TL;DR: read delivery history to establish what is missing, redrive your own dead-letter queue for events you already hold, and reserve a defensible upper bound on downstream spending before admitting either path. Keep the authorization and reservation attached to the event throughout recovery. Delivery is evidence. Processing is another claim.",
+      "author": "JerichoRhodes5847",
       "date": "2026-12-05",
       "readTime": "2 min",
-      "section": "ai",
+      "section": "software",
       "tags": [
-        "Chatgpt"
+        "Python"
       ],
       "featured": false,
-      "xpReward": 45,
-      "url": "https://dev.to/gcarieri49jpg/why-chatgpt-doesnt-recommend-your-app-i-checked-5-indie-apps-across-4-ais-3274",
-      "image": "/images/feed/feed-8df718288b05.webp",
+      "xpReward": 37,
+      "url": "https://dev.to/jerichorhodes5847/python-webhook-replay-budget-reservations-for-missed-platform-events-and-queue-redrive-399g",
+      "image": "/images/feed/feed-5d6a8932dbd0.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-45714ccf5659",
-      "title": "Engadget review recap: Motorola Signature 27, Snap Specs and more",
-      "excerpt": "A roundup of recent reviews from Engadget.",
-      "body": "A roundup of recent reviews from Engadget.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadget. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Billy Steele)",
+      "id": "feed-bfdc01f9d94c",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "excerpt": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "body": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Breach, Security. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Lawrence Abrams",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Breach",
+        "Security"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "image": "/images/topics/topic-cybersecurity.png",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-e1fa4dc8e9d0",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "excerpt": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with…",
+      "body": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite , comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a shockwave announcing your presence, and powerful new weapons will become available. It's a significant shakeup to Epic's battle royale hit, which Epic is trying to keep fresh as the game approaches its 10-year anniversary in 2027. Epic isn't afraid to drastically change Fortnite , which is part of why it has remained popular after nearly a decade. But … Read the full story at The Verge.",
+      "author": "Jay Peters",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Fortnite"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "image": "/images/feed/feed-e1fa4dc8e9d0.png",
+      "source": "The Verge",
+      "isLive": true
+    },
+    {
+      "id": "feed-34c7b0e83881",
+      "title": "5 iPhone 18 Pro Max features that can come in handy while traveling",
+      "excerpt": "There's more here than just a bigger battery.",
+      "body": "There's more here than just a bigger battery.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Adnan Ahmed)",
       "date": "2026-12-05",
       "readTime": "2 min",
       "section": "gadgets",
       "tags": [
-        "Gadget"
+        "Iphone"
       ],
       "featured": false,
-      "xpReward": 46,
-      "url": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/",
-      "image": "/images/feed/feed-45714ccf5659.jpg",
+      "xpReward": 47,
+      "url": "https://www.engadget.com/2331687/travel-handy-features-iphone-18-pro-max/",
+      "image": "/images/feed/feed-34c7b0e83881.jpg",
       "source": "Engadget",
       "isLive": true
     },
     {
-      "id": "feed-99418bc4d254",
-      "title": "Joey Pants Reveals Why He Originally Turned Down 'Violent Night 2'",
-      "excerpt": "An interview with actor Joe Pantoliano about his role in Violent Night 2, including why he initially turned the movie down.",
-      "body": "Violent Night 2 is out in theaters now, featuring the return of David Harbour as the most ruthless Santa in cinema history. For the sequel, Harbour is joined by a trio of stellar supporting players. Most notable is Kristen Bell as Mrs. Claus, a fiercely protective warrior (just like her husband) who joins the fight at just the right moment. Opposite Harbour is Jared Harris as a ruthless gangster named Mason. Finally, there’s Joe Pantoliano as Hartman, a kindly old toymaker who works in the mall where Harbour's now-depowered Santa is trapped after winding up on his own Naughty List .",
+      "id": "feed-00333832e983",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "body": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai, Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Anthony Ha",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai",
+        "Anthropic"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+      "source": "TechCrunch",
+      "isLive": true
+    },
+    {
+      "id": "feed-bb6167f00658",
+      "title": "YouTube Reportedly Planning To Demonetize AI-Generated Music",
+      "excerpt": "A week after Tidal's hardline ban, the video platform aims to introduce new tools to flag and discourage AI-made music, despite Google's investments elsewhere",
+      "body": "A week after Tidal's hardline ban, the video platform aims to introduce new tools to flag and discourage AI-made music, despite Google's investments elsewhere\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Zack Kotzer",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247",
+      "image": "/images/feed/feed-bb6167f00658.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-6ee480708540",
+      "title": "Game of Thrones Officially Returns in 2029 With Aegon's Conquest",
+      "excerpt": "George R.R. Martin's Game of Thrones franchise is getting its first official film adaptation with Aegon's Conquest coming to movie theaters in 2029.",
+      "body": "Ten years after the fantasy series' finale, HBO's Game of Thrones is officially coming to movie theaters. Warner Bros. has confirmed that the first feature film in the George R.R. Martin-created franchise, Game of Thrones: Aegon's Conquest , will hit cinemas in spring 2029.",
+      "author": "Michael McWhertor",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Game"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://www.polygon.com/game-of-thrones-aegons-conquest-movie-release-date-2029/",
+      "image": "/images/feed/feed-6ee480708540.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-657a4850aae3",
+      "title": "VRM is not VRAM, but both are crucial for your computer",
+      "excerpt": "Computing is full of acronyms, some of which are close enough to cause confusion. But VRM and VRAM, despite their similar names, are very different.",
+      "body": "Computing is full of acronyms, some of which are close enough to cause confusion. But VRM and VRAM, despite their similar names, are very different.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Maddie Fisher)",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts/",
+      "image": "/images/feed/feed-657a4850aae3.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-530a4c802f87",
+      "title": "HomeView is great, but its widgets have room for improvement",
+      "excerpt": "Apple released the HomeView last month, its first smart home display. I’ve been using mine for a handful of weeks, though admittedly I’m not an avid smart home user. For that reason, I’ve been moreso…",
+      "body": "Apple released the HomeView last month, its first smart home display. I’ve been using mine for a handful of weeks, though admittedly I’m not an avid smart home user. For that reason, I’ve been moreso using it as a ambient display, digital photo frame, occasional FaceTime machine, and smart speaker. It works well, even if you don’t use it as a smart home hub, but it certainly doesn’t feel fully thought out at times. more…",
+      "author": "Michael Burkhardt",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/",
+      "image": "/images/feed/feed-530a4c802f87.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-2001c906be0b",
+      "title": "How is the Amazon Echo Time different from the rest of the lineup?",
+      "excerpt": "Amazon's Echo Time wants to wake you up at the right moment. Here's what sets it apart from other Echo devices and who should think about buying one.",
+      "body": "Amazon's Echo Time wants to wake you up at the right moment. Here's what sets it apart from other Echo devices and who should think about buying one.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Thomas Godwin)",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.engadget.com/2332037/what-makes-amazon-echo-time-different/",
+      "image": "/images/feed/feed-2001c906be0b.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-e4bb45878045",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "excerpt": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our…",
+      "body": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards. Their joint statement begins: In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes … Read the full story at The Verge.",
+      "author": "Terrence O’Brien",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai",
+        "Anthropic"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "image": "/images/feed/feed-e4bb45878045.jpg",
+      "source": "The Verge",
+      "isLive": true
+    },
+    {
+      "id": "feed-4fb91c5a1932",
+      "title": "4 easy ways to reduce your daily screen time",
+      "excerpt": "Your devices have a lot of ways to waste your time, but there are settings and practical changes you can use to get this under control.",
+      "body": "Your devices have a lot of ways to waste your time, but there are settings and practical changes you can use to get this under control.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Antony Terence)",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://www.engadget.com/2332017/easy-ways-reduce-daily-screen-time/",
+      "image": "/images/feed/feed-4fb91c5a1932.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-e683606649e2",
+      "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+      "excerpt": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
+      "body": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Cheyenne MacDonald)",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 41,
+      "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+      "image": "/images/feed/feed-e683606649e2.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-6a53af0a4d3e",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "excerpt": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "body": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cybersecurity. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Lawrence Abrams",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "image": "/images/topics/topic-cybersecurity.png",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-80152d95ed5f",
+      "title": "Prime Video's Spider-Noir Replacement Will Officially Adapt a Controversial Spider-Man Saga",
+      "excerpt": "Amazon MGM is bringing a classic and controversial Spider-Man story to streaming with an adaptation of the Ben Reilly Clone Saga.",
+      "body": "Despite positive reviews, Amazon MGM canceled the Nic Cage-led Spider-Noir Prime Video series earlier this year. However, at the time, Deadline reported that Amazon and Sony — which holds the screen rights to Spider-Man characters — were still ideating and developing additional Spider-verse projects. Now, we know which one is on deck next.",
+      "author": "Austin Manchester",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://www.polygon.com/spider-man-clone-saga-amazon-prime-video-tv-show/",
+      "image": "/images/feed/feed-80152d95ed5f.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-ec4f66827305",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cve-. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "robinpie",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cve-"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "image": "/images/topics/topic-cybersecurity.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-763ed10b5762",
+      "title": "Netflix's 5-Part Crime Thriller Series Is So Good, Even Its Weakest Episode Is a Masterpiece",
+      "excerpt": "Breaking Bad’s season 3 episode “Fly” is controversial among fans, but it’s actually a masterful look at Walter White’s character",
+      "body": "Even the very best TV shows have their weak episodes and plotlines. I love The Sopranos , but I’ll admit that some stories can drag on a bit more than others (like, for example, anything with Carmela and that insufferable preacher character). For The Wire , while incredible overall, pretty much all of Season 2 is a drag.",
       "author": "Brian VanHooker",
       "date": "2026-12-05",
       "readTime": "2 min",
@@ -204,29 +454,336 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 49,
-      "url": "https://www.polygon.com/violent-night-2-joey-pants-interview/",
-      "image": "/images/feed/feed-99418bc4d254.jpg",
+      "xpReward": 48,
+      "url": "https://www.polygon.com/even-the-worst-episode-of-breaking-bad-was-still-a-masterpiece/",
+      "image": "/images/feed/feed-763ed10b5762.jpg",
       "source": "Polygon",
       "isLive": true
     },
     {
-      "id": "feed-ef493214514e",
-      "title": "This is (literally) the coolest Galaxy Z Fold 8 case I’ve tested",
-      "excerpt": "The AULUMU Aramid Fiber case uses simple thermodynamics to keep Fold 8 cooler.",
-      "body": "Credit: Tushar Mehta / Android Authority I’ve spent more than three months with the Galaxy Z Fold 8 and cherished it for the most part . A few times I’ve felt dissatisfied when the phone heats up after almost an hour of demanding tasks, and the jitters become evident. That’s bound to happen , considering a prone-to-heating Snapdragon 8 Elite Gen 5 is sandwiched in a tight space less than 5mm thick. Adding a case on top contributes to the Fold 8 heating up more quickly, essentially because a case adds an insulating layer between the phone and the outside air — much like a blanket or a thick jacket. Even with ambient temperature around 25ºC, I’ve had the Fold 8 getting noticeably warm just minutes after I game on it, and significantly hotter after just 30 minutes of wireless charging.",
-      "author": "Tushar Mehta",
+      "id": "feed-d1bf850d5be1",
+      "title": "7 Sports Video Games With Perfect Chill Vibes",
+      "excerpt": "Take some of the high-stakes competition out of a sports game and sometimes you're left with something pretty special.",
+      "body": "Cozy video games offer a variety of experiences, all coupled with gentle vibes that encourage you to relax. For some players, a large part of the appeal is that a proper cozy game is just about as far as you can get from something tense like Grand Theft Auto 6 or Call of Duty: Modern Warfare 4 . Not every game needs a ball or gun.",
+      "author": "Jason Venter",
       "date": "2026-12-05",
       "readTime": "2 min",
-      "section": "gadgets",
+      "section": "gaming",
       "tags": [
-        "Gadgets"
+        "Video Game"
       ],
       "featured": false,
-      "xpReward": 44,
-      "url": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
-      "image": "/images/feed/feed-ef493214514e.jpg",
-      "source": "Android Authority",
+      "xpReward": 45,
+      "url": "https://www.polygon.com/best-cozy-sports-games/",
+      "image": "/images/feed/feed-d1bf850d5be1.png",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-77560d9f2e79",
+      "title": "15 RPG Masterpieces You Need To Play At Least Once Before You Die",
+      "excerpt": "The best RPGs of all time are essential for well-rounded gaming knowledge. Here are the 15 RPGs you need to play at least once.",
+      "body": "Trying to narrow down the best RPGs of all time is a nearly impossible task. Role-playing games encompass everything from dice-driven fantasy adventures and turn-based Japanese classics to sprawling open worlds, interstellar soap operas, as well as whatever Disco Elysium is doing. And while everyone has their personal favorites, certain games have earned their place among the genre's essential experiences.",
+      "author": "Chris Guest",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.polygon.com/best-must-play-rpgs-ever/",
+      "image": "/images/feed/feed-77560d9f2e79.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-07098a9ee164",
+      "title": "Why NYC is trying to ban street-legal e-bikes",
+      "excerpt": "New York City is moving to ban an entire class of electric bicycles that, until now, have been perfectly street legal. more…",
+      "body": "New York City is moving to ban an entire class of electric bicycles that, until now, have been perfectly street legal. more — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Micah Toll",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 41,
+      "url": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/",
+      "image": "/images/feed/feed-07098a9ee164.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-4344bed04501",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "excerpt": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during…",
+      "body": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 41,
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "image": "/images/feed/feed-4344bed04501.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-25afddad7a32",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "excerpt": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Inves…",
+      "body": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Hacker"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "image": "/images/feed/feed-25afddad7a32.png",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-5a7dfd93e380",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "excerpt": "https://openai.com/index/joint-statement-recent-advances-cry...",
+      "body": "https://openai.com/index/joint-statement-recent-advances-cry — a development drawing significant attention in the artificial intelligence and machine learning space.\n\nThis report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai, Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "aghuang",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai",
+        "Anthropic"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "image": "/images/feed/feed-5a7dfd93e380.jpg",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-46af4e3f89d5",
+      "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+      "excerpt": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
+      "body": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. This spacecraft is designed to take astronauts to the moon and even Mars. No one was on board for this test launch , as a rocket powerful enough to carry Orion and a crew to anywhere but Earth orbit was not yet available. For this first test launch, Orion lifted off on a United Launch Alliance (ULA) Delta IV Heavy rocket from Cape Canaveral. Four and a half hours later, it splashed down in the Pacific Ocean. This mission allowed NASA to check out Orion's key components, like the heat shield, parachutes and on-board computers. NASA's first Orion space capsule launches on Exploration Flight Test-1 (EFT-1) from Cape Canaveral, Florida, on Dec. 5, 2014.",
+      "author": " Hanneke Weitering ",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Nasa",
+        "Spacecraft",
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+      "image": "/images/feed/feed-46af4e3f89d5.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-4949cbbdfa9b",
+      "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
+      "excerpt": "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybr…",
+      "body": "Railroad giant Union Pacific are putting batteries to work on multiple fronts in 2027, testing electric freight locomotives in Southern California while preparing to deploy a mew. battery-powered hybrid switcher concept across its rail yards in a bid to cut costs and carbon emissions. more…",
+      "author": "Jo Borrás",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/",
+      "image": "/images/feed/feed-4949cbbdfa9b.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-809ff6d0d73a",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "excerpt": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as susp…",
+      "body": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as susp — a development drawing significant attention in the cybersecurity and digital privacy space.\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Breach. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Lawrence Abrams",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Breach"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "image": "/images/topics/topic-cybersecurity.png",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-d2cf89a93adc",
+      "title": "Where do fast radio bursts come from?",
+      "excerpt": "Fast radio bursts are rapid blasts of radio waves that come from somewhere deep in the universe and are so powerful that they almost defy belief – and explanation.",
+      "body": "Fast radio bursts , or FRBs for short, are one of the biggest astrophysical mysteries of our time, but astronomers almost never found them. The average FRB puts out as much energy in a millisecond as our sun does over three days. While there are far more powerful phenomena in the universe – supernova explosions and gamma-ray bursts from dying stars and neutron-star mergers to name but two, we've never seen anything quite like FRBs before. The mystery is, what could possibly produce so much energy in such a short burst? What do we know? It was 2007 and radio astronomer Duncan Lorimer and his student David Narkevic were searching through archive data from the Parkes radio telescope in Australia for signals from pulsars , which are rapidly rotating, radio-emitting neutron stars .",
+      "author": " Keith Cooper ",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from",
+      "image": "/images/feed/feed-d2cf89a93adc.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-ebbf59072fe8",
+      "title": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders",
+      "excerpt": "The total addressable market for electrification of Africa’s motorcycle sector is massive. With over 30 million internal combustion engine motorcycles operating across the major motorcycle markets str…",
+      "body": "The total addressable market for electrification of Africa’s motorcycle sector is massive. With over 30 million internal combustion engine motorcycles operating across the major motorcycle markets stretching from East Africa to West Africa, the motorcycle sector naturally became the first port of call for startups looking to electrify mobility across ... [continued] The post Africa&#8217;s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders appeared first on CleanTechnica .",
+      "author": "Remeredzai Joseph Kuhudzai",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Electric Motor"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://cleantechnica.com/2026/12/05/africas-growing-electric-motorcycle-manufacturing-sector-is-driving-increased-local-component-contribution-creating-much-needed-jobs-and-lowering-costs-for-riders/",
+      "image": "/images/feed/feed-ebbf59072fe8.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-c183b01d6c7a",
+      "title": "Europe’s €28 Million Hydrogen Truck Trial Was Late, Underused, and Failed Its Commercial Test",
+      "excerpt": "Europe’s H2Haul project failed to demonstrate commercially viable hydrogen trucking. It had a €28.1 million budget, took 95 months instead of the planned 60, and reported barely one-fifth of the drivi…",
+      "body": "Europe&#8217;s H2Haul project failed to demonstrate commercially viable hydrogen trucking. It had a €28.1 million budget, took 95 months instead of the planned 60, and reported barely one-fifth of the driving target its own coordinator had identified as evidence of viability. The weak result persisted into its final year, after ... [continued] The post Europe&#8217;s €28 Million Hydrogen Truck Trial Was Late, Underused, and Failed Its Commercial Test appeared first on CleanTechnica .",
+      "author": "Michael Barnard",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://cleantechnica.com/2026/12/05/h2haul-hydrogen-truck-trial-commercial-failure/",
+      "image": "/images/feed/feed-c183b01d6c7a.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-794f15333394",
+      "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
+      "excerpt": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It’s going to be a busy one, too – because the Port u…",
+      "body": "WattEV celebrated the grand opening of its eighth heavy-duty electric truck charging depot with a ribbon cutting this week at the Port of Oakland. It’s going to be a busy one, too – because the Port u — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Tesla. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Jo Borrás",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Tesla"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+      "image": "/images/feed/feed-794f15333394.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-37ea89831644",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Vulnerability. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "rbanffy",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Vulnerability"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "image": "/images/topics/topic-cybersecurity.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-53647dccd636",
+      "title": "Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+      "excerpt": "Hyundai Motor Group-backed Motional now serves Uber customers with driverless vehicles. Uber customers can ride between hundreds of destinations, including designated pick-up points on the Las Vegas S…",
+      "body": "Hyundai Motor Group-backed Motional now serves Uber customers with driverless vehicles. Uber customers can ride between hundreds of destinations, including designated pick-up points on the Las Vegas Strip and curbside service in the city’s thriving Downtown district, as well as other popular shopping, entertainment, and dining areas Riders enjoy control ... [continued] The post Motional Robotaxis Now Fully Driverless on Uber in Las Vegas appeared first on CleanTechnica .",
+      "author": "Press Release",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://cleantechnica.com/2026/12/05/motional-robotaxis-now-fully-driverless-on-uber-in-las-vegas/",
+      "image": "/images/feed/feed-53647dccd636.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-b4e143c50c82",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Machine Learning. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "learner_yearner",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Machine Learning"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "image": "/images/feed/feed-b4e143c50c82.jpg",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-b9c075d60374",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "tosh",
+      "date": "2026-12-05",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://github.com/openai/mcpfs",
+      "image": "/images/feed/feed-b9c075d60374.png",
+      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -242,125 +799,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 47,
       "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
       "image": "/images/feed/feed-1dd29a93c9b2.jpg",
       "source": "Wired",
-      "isLive": true
-    },
-    {
-      "id": "feed-d316b53bdc3a",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "excerpt": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2…",
-      "body": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "image": "/images/feed/feed-d316b53bdc3a.jpg",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-0f0dd34bd11e",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "excerpt": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and…",
-      "body": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "image": "/images/feed/feed-0f0dd34bd11e.png",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-0dc97df9650a",
-      "title": "One of the Best Cartoons Ever Made Is Now Streaming for Free on Pluto TV",
-      "excerpt": "All five seasons of Samurai Jack are on Pluto TV, including the finale fans waited 13 years to see.",
-      "body": "There are plenty of animated shows where casual viewing is totally acceptable. If you’ve seen every episode of Futurama a dozen times and just want to half-watch it while you’re getting stuff done around the house, that’s fine. Sure, you’ll miss some of the visual gags, but you’re still going to laugh. Then there are shows that demand much more of your attention. Even upon repeat viewing, some shows demand that you put your phone down and commit to the full experience. Samurai Jack is one of those shows and, thankfully, after HBO Max removed it from its catalog over the summer , it's found a new home on Pluto TV for free .",
-      "author": "Brian VanHooker",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://www.polygon.com/samurai-jack-where-to-stream-pluto-tv-free/",
-      "image": "/images/feed/feed-0dc97df9650a.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-e1679672df83",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "excerpt": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which…",
-      "body": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Exploit",
-        "Hacker"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "image": "/images/feed/feed-e1679672df83.jpg",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-0eeb2b0161f4",
-      "title": "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
-      "excerpt": "The puzzling Monomoon combines Animal Well and Tunic into the year's best Metroidvania.",
-      "body": "Monomoon is a classic example of a video game that’s nearly impossible to talk about without giving away what makes it special. Like Animal Well and Tunic , two influential games that have their paw prints all over Monomoon , the magic of developer Gentle Giant’s big-brained puzzle platformer is in discovering secrets that are hidden in plain sight from the moment you begin your adventure.",
-      "author": "Giovanni Colantonio",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://www.polygon.com/monomoon-pc-recommendation/",
-      "image": "/images/feed/feed-0eeb2b0161f4.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-7edda71e0346",
-      "title": "I tested the vivo X500 Pro Max on safari, and it beat my $5,000 camera",
-      "excerpt": "I expected my Sony camera to be my go-to for safari photography. Instead, the vivo X500 Pro Max captured my favorite shots.",
-      "body": "Credit: Dhruv Bhutani / Android Authority A wildlife safari is perhaps the best excuse for lugging around a high-end full-frame camera and telephoto lens. That is, until you’re sitting in a bouncing safari vehicle, trying to keep a camera setup weighing well over 2kg steady as a giraffe casually walks out of the bushes. I’m no lightweight, and I put in my time at the gym, but after a couple of hours on dusty trails, let me tell you that camera starts feeling considerably heavier and unwieldy than it did when I packed it. That’s where a phone like the vivo X500 Pro Max steps in. At 229 grams, it weighs considerably less than my Sony setup.",
-      "author": "Dhruv Bhutani",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://www.androidauthority.com/vivo-x500-pro-max-vs-sony-full-frame-camera-3741291/",
-      "image": "/images/feed/feed-7edda71e0346.jpg",
-      "source": "Android Authority",
       "isLive": true
     },
     {
@@ -376,200 +818,30 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 37,
       "url": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say",
       "image": "/images/feed/feed-cf1d11ba163e.jpg",
       "source": "Space.com",
       "isLive": true
     },
     {
-      "id": "feed-6e54cd473816",
-      "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Encryption. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "hellcow",
+      "id": "feed-870ba9272c2f",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "body": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.\n\nThis report, published by OpenAI Blog, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai, Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to OpenAI Blog using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "OpenAI Blog",
       "date": "2026-12-05",
       "readTime": "2 min",
-      "section": "cybersecurity",
+      "section": "ai",
       "tags": [
-        "Encryption"
+        "Openai",
+        "Anthropic"
       ],
       "featured": false,
-      "xpReward": 36,
-      "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
-      "image": "/images/topics/topic-cybersecurity.png",
-      "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-836ffeb1103d",
-      "title": "Forget Blade Runner 2099, Ridley Scott’s Canceled Sci-Fi Series Is Westworld Meets Blade Runner",
-      "excerpt": "With Blade Runner 2099 out, revisit Raised by Wolves, the canceled HBO Max sci-fi series about two androids raising human children on an alien planet.",
-      "body": "The premise of Blade Runner 2099 is an easy sell. Give us more time in the world where Ridley Scott made the question of what it means to be human feel like a matter of life and death. But my favorite version of that question in Scott’s science fiction comes from a different show altogether. What happens when you leave the future of humanity in the hands of two androids who have to figure out how to be parents?",
-      "author": "Corey Plante",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://www.polygon.com/ridley-scott-raised-by-wolves-hbo-peak-scifi/",
-      "image": "/images/feed/feed-836ffeb1103d.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-fb03411aef8b",
-      "title": "I connected multiple Gmail accounts to ChatGPT — here’s how you can too",
-      "excerpt": "ChatGPT lets me manage four Gmail accounts in one place, something Gemini still can't do.",
-      "body": "A lot of us use multiple Gmail accounts to manage different parts of our lives — one personal, one for work, and a few project-specific ones. Each comes with its separate emails, calendar entries, and Drive files, which sometimes get impossible to keep track of. I’ve been in the same boat and always felt the need for a universal dashboard where I could bring them all together instead of checking each one separately every morning. ChatGPT added the ability to connect multiple Google accounts recently. And I think it’s one of those sleeper features that nobody is talking about but everyone should, considering the kind of productivity advantage it unlocks — something Google’s own Gemini has still not been able to do.",
-      "author": "Karandeep Singh",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://www.androidauthority.com/chatgpt-multiple-gmail-accounts-3742712/",
-      "image": "/images/feed/feed-fb03411aef8b.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-e9fec95da3d5",
-      "title": "A Definitive List of Every 'Doctor Who' Christmas Episode, Ranked From Worst to Best",
-      "excerpt": "'Doctor Who' has had Christmas specials since 2005, but which one of them stands out as the best? Let our definitive ranking tell you.",
-      "body": "As a Brit, I’ve always loved a good televised Christmas special. There’s nothing better than settling down on Christmas Eve, Christmas Day, or even Boxing Day to enjoy a standalone or extended episode of your favorite series. While U.S. series also feature holiday episodes, Christmas specials in the UK are, well, special: they’re timed to fit your Christmas holiday schedule.",
-      "author": "Aimee Hart",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://www.polygon.com/the-best-doctor-who-christmas-specials-ranked/",
-      "image": "/images/feed/feed-e9fec95da3d5.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-b1f0bc23ed56",
-      "title": "26 Years Later, Peppermint Patty's Final 'Peanuts' Strip Is Still Her Most Memorable Quote",
-      "excerpt": "Even the best games in the world have to end sooner or later",
-      "body": "Here's an interesting fact about Peanuts : Peppermint Patty has a full canonical name, which was mentioned only once . It’s Patricia Reichardt, as revealed in the Jan. 15, 1972, comic strip . She was named after Peanuts creator Charles Schulz's secretary Susan Reichardt , although six years passed in real time between Patty's introduction and the sole strip in which she gave her surname .",
-      "author": "Thomas Hindmarch",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://www.polygon.com/peanuts-best-peppermint-patty-quote/",
-      "image": "/images/feed/feed-b1f0bc23ed56.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-164c4207ebc2",
-      "title": "33 Years Later, the Best 'Calvin and Hobbes' Quote About Love Is Still an All-Time Classic",
-      "excerpt": "The stuff of poetry, or a simple chemical reaction to keep your parents from throttling you?",
-      "body": "\"What did Calvin and Hobbes have to say on the subject of love?\" my editor asked, because he enjoys giving me strange challenges. (Send help.) My first reaction, as someone who's read the entire run a couple of times now, was to point at the comic's deliberate ambivalence on almost every major topic that you could care to name.",
-      "author": "Thomas Hindmarch",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://www.polygon.com/calvin-hobbes-love/",
-      "image": "/images/feed/feed-164c4207ebc2.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-e252350fcd07",
-      "title": "Android 18’s dessert codename is a Japanese treat you’ve probably never tried",
-      "excerpt": "The alphabetical dessert tradition lives on behind the scenes.",
-      "body": "TL;DR Android 18’s internal codename is “Daifuku,” named after a Japanese mochi dessert. The name appears in Google’s own Android Flash Tool URL for Android 18 Beta 1. It continues Google’s alphabetical run of dessert codenames, following Android 16 “Baklava” and Android 17 “Cinnamon Bun.” Google may have stopped putting dessert names on Android releases years ago, but the tradition is alive and well behind the scenes. Android 18, which landed as a surprise Beta 1 release for Pixel phones this week, goes by the internal codename “Daifuku.”",
-      "author": "Adamya Sharma",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://www.androidauthority.com/android-18-dessert-codename-daifuku-3743212/",
-      "image": "/images/feed/feed-e252350fcd07.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-7c2dbfbf68ec",
-      "title": "Google just changed how Android 18 will be released, and here’s the full timeline",
-      "excerpt": "Biweekly Betas, Platform Stability in February, and a stable release in Q2 2027.",
-      "body": "TL;DR Google has detailed the Android 18 release schedule, with Beta builds now arriving every two weeks instead of in monthly milestones. Android 18 (API 38) is set to hit Platform Stability in February 2027, with the stable release planned for Q2 2027. The schedule is noticeably earlier than Android 17’s, which only entered Beta in February 2026. Google surprised Pixel testers yesterday by dropping Android 18 Beta 1 weeks before the end of 2026. Now we have a much clearer picture of what the road to the stable release looks like, and it’s quite different from what we saw this year. Google’s Mishaal Rahman laid out the Android 18 release schedule, and the company has confirmed the details in its Android Developers blog post . The biggest change is the pace.",
-      "author": "Adamya Sharma",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/",
-      "image": "/images/feed/feed-7c2dbfbf68ec.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-32abeccd9cd6",
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "excerpt": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from…",
-      "body": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 43,
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "image": "/images/feed/feed-32abeccd9cd6.png",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-4a597a9aac73",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management…",
-      "body": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Exploit"
-      ],
-      "featured": false,
-      "xpReward": 37,
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "image": "/images/feed/feed-4a597a9aac73.png",
-      "source": "The Hacker News",
+      "xpReward": 52,
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "image": "/images/feed/feed-870ba9272c2f.png",
+      "source": "OpenAI Blog",
       "isLive": true
     },
     {
@@ -585,7 +857,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 41,
+      "xpReward": 40,
       "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
       "image": "/images/feed/feed-a3f5fb01cfe7.jpg",
       "source": "NASA Breaking News",
@@ -604,104 +876,9 @@
         "Ev"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 49,
       "url": "https://cleantechnica.com/2026/12/04/hyundai-motor-completes-ulsan-ev-plant-leading-future-mobility-manufacturing-innovation/",
       "image": "/images/feed/feed-185592cb6272.jpg",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-69d0ab42827e",
-      "title": "NIO Sales Down 5%",
-      "excerpt": "In stark contrast to what we just saw from XPENG, NIO did not have a good month last month. Its deliveries were down 5% year over year. The good news, I guess, is that sales were up (by the slightest…",
-      "body": "In stark contrast to what we just saw from XPENG, NIO did not have a good month last month. Its deliveries were down 5% year over year. The good news, I guess, is that sales were up (by the slightest amount) month over month, rising from 34,246 to 34,323. (Deliveries ... [continued] The post NIO Sales Down 5% appeared first on CleanTechnica .",
-      "author": "Z. S.",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://cleantechnica.com/2026/12/04/nio-sales-down-5/",
-      "image": "/images/feed/feed-69d0ab42827e.png",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-72946c6ed0ce",
-      "title": "XPENG Sales Soar 63%, Shattering Previous Monthly Best!",
-      "excerpt": "XPENG has had a good year, with sales quite strong after a huge rise in 2025. However, November absolutely took that to another level. Sales rose 63% year over year and rose 20% month over month. Oh,…",
-      "body": "XPENG has had a good year, with sales quite strong after a huge rise in 2025. However, November absolutely took that to another level. Sales rose 63% year over year and rose 20% month over month. Oh, and by the way, October&#8217;s sales were far and away a monthly best ... [continued] The post XPENG Sales Soar 63%, Shattering Previous Monthly Best! appeared first on CleanTechnica .",
-      "author": "Z. S.",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://cleantechnica.com/2026/12/04/xpeng-sales-soar-63-shattering-previous-monthly-best/",
-      "image": "/images/feed/feed-72946c6ed0ce.png",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-ce6fc59dac17",
-      "title": "The Future of Driving Down Under — Will It Be Just Like GTA 6?",
-      "excerpt": "According to my two grandsons playing GTA 6, EVs are just normal cars. Is that where Australia is heading? As readers of my missives from Australia, you will have noticed that I mainly associate with…",
-      "body": "According to my two grandsons playing GTA 6, EVs are just normal cars. Is that where Australia is heading? As readers of my missives from Australia, you will have noticed that I mainly associate with and interview older people. The coffee group I convene is composed mainly of people over ... [continued] The post The Future of Driving Down Under — Will It Be Just Like GTA 6? appeared first on CleanTechnica .",
-      "author": "David Waterworth",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://cleantechnica.com/2026/12/04/the-future-of-driving-down-under-will-it-be-just-like-gta-6/",
-      "image": "/images/feed/feed-ce6fc59dac17.jpg",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-71f10941abb6",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "maplet",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Openai"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://echo.ls/dots-cwc/",
-      "image": "/images/topics/topic-ai-ml.png",
-      "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-8b8af9f57808",
-      "title": "“Groundhog Day” Climate Talks Leave Shipping Industry Adrift",
-      "excerpt": "T&E calls on progressive states to step into the vacuum and build a coalition of the willing, as talks break down at the International Maritime Organization under US pressure. LONDON — Shipping decarb…",
-      "body": "T&#38;E calls on progressive states to step into the vacuum and build a coalition of the willing, as talks break down at the International Maritime Organization under US pressure. LONDON — Shipping decarbonisation cannot wait for the IMO, says T&#38;E as efforts to adopt a binding global net-zero framework for ... [continued] The post &#8220;Groundhog Day&#8221; Climate Talks Leave Shipping Industry Adrift appeared first on CleanTechnica .",
-      "author": "Transport &#38; Environment (T&#38;E)",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://cleantechnica.com/2026/12/04/groundhog-day-climate-talks-leave-shipping-industry-adrift/",
-      "image": "/images/feed/feed-8b8af9f57808.png",
       "source": "CleanTechnica",
       "isLive": true
     },
@@ -718,29 +895,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 34,
       "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
       "image": "/images/feed/feed-3421035f7326.jpg",
       "source": "NASA Breaking News",
-      "isLive": true
-    },
-    {
-      "id": "feed-9650ffb4bf6d",
-      "title": "EU-UK TCA: The Failed Litmus Test for “Made in Europe”",
-      "excerpt": "The EU Commission has officially proposed to once again delay the EU-UK Trade and Cooperation Agreement (TCA) Rules of Origin for electric vehicles. The European Commission has officially proposed to…",
-      "body": "The EU Commission has officially proposed to once again delay the EU-UK Trade and Cooperation Agreement (TCA) Rules of Origin for electric vehicles. The European Commission has officially proposed to once again delay the EU-UK Trade and Cooperation Agreement (TCA) Rules of Origin for electric vehicles despite in 2023 EU ... [continued] The post EU-UK TCA: The Failed Litmus Test for &#8220;Made in Europe&#8221; appeared first on CleanTechnica .",
-      "author": "Transport &#38; Environment (T&#38;E)",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://cleantechnica.com/2026/12/04/eu-uk-tca-the-failed-litmus-test-for-made-in-europe/",
-      "image": "/images/feed/feed-9650ffb4bf6d.jpg",
-      "source": "CleanTechnica",
       "isLive": true
     },
     {
@@ -756,67 +914,10 @@
         "Openai"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 44,
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
       "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-bb5baa0bbc05",
-      "title": "Trump Pardons 9 More Diesel Mechanics Convicted of Tampering with Truck Pollution Controls",
-      "excerpt": "WASHINGTON, D.C. — President Trump has pardoned nine more diesel mechanics convicted of tampering with pollution controls on heavy-duty trucks, adding to a growing list of individuals he has granted c…",
-      "body": "WASHINGTON, D.C. — President Trump has pardoned nine more diesel mechanics convicted of tampering with pollution controls on heavy-duty trucks, adding to a growing list of individuals he has granted clemency for undermining clean air protections. Among the latest recipients is a developer whose emissions-cheating software was used on more than ... [continued] The post Trump Pardons 9 More Diesel Mechanics Convicted of Tampering with Truck Pollution Controls appeared first on CleanTechnica .",
-      "author": "Sierra Club",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://cleantechnica.com/2026/12/04/trump-pardons-9-more-diesel-mechanics-convicted-of-tampering-with-truck-pollution-controls/",
-      "image": "/images/feed/feed-bb5baa0bbc05.webp",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-d819e23b5d9c",
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "excerpt": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-      "body": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cybersecurity. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Sarah Perez",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
-      "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-13c4e0f33f85",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "excerpt": "https://archive.ph/vNsW4",
-      "body": "https://archive.ph/vNsW4\n\nThis report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "shinryuu",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Openai"
-      ],
-      "featured": false,
-      "xpReward": 37,
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "image": "/images/feed/feed-13c4e0f33f85.jpg",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -837,116 +938,19 @@
       "image": "/images/feed/feed-9f56b42be581.png",
       "source": "Space.com",
       "isLive": true
-    },
-    {
-      "id": "feed-685ad2fe250b",
-      "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
-      "excerpt": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
-      "body": "On Dec. 4, 1965, NASA launched the crewed Gemini 7 spacecraft on a two-week mission in low-Earth orbit. This was the fourth crewed flight of NASA's Gemini program and the 12th crewed mission for the United States. NASA astronauts Jim Lovell and Frank Borman were aboard the Gemini 7 spacecraft. While they were in orbit, the Gemini 7 crew met up with two more NASA astronauts, Wally Schirra and Tom Stafford, who launched in another Gemini 6A spacecraft 11 days into the mission. Their Gemini 6A spacecraft chased after Gemini 7 for a few and successfully performed the first-ever crewed rendezvous in orbit. A view of the Gemini 7 spacecraft in orbit, as seen from Gemini 6 before the two capsules made a close orbital rendezvous in 1965.",
-      "author": " Hanneke Weitering ",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Nasa",
-        "Astronaut",
-        "Orbit"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026",
-      "image": "/images/feed/feed-685ad2fe250b.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-7798172f54e5",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "excerpt": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Sou…",
-      "body": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas . The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and other resources in the Moon's South Pole region. Its press release says Garcia tried to sell the wheel on Facebook Marketplace for $2,000 in June 2025. He ended up deleting the listing, but not before a NASA employee reported it to the Johnson Space Center. Law enforcement then identifi … Read the full story at The Verge.",
-      "author": "Stevie Bonifield",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Nasa"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "image": "/images/feed/feed-7798172f54e5.jpg",
-      "source": "The Verge",
-      "isLive": true
-    },
-    {
-      "id": "feed-f46bdc2e5157",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "body": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Tim Fernholz",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Openai"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
-      "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-b4b8031ba62b",
-      "title": "Claude still falls for old jailbreak exploits",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Claude. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "speckx",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Claude"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "image": "/images/feed/feed-b4b8031ba62b.jpg",
-      "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-36c9e1ec4903",
-      "title": "Expanding AI access for California’s public servants",
-      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "body": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.\n\nThis report, published by OpenAI Blog, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to OpenAI Blog using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "OpenAI Blog",
-      "date": "2026-12-04",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Ai"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "image": "/images/feed/feed-36c9e1ec4903.png",
-      "source": "OpenAI Blog",
-      "isLive": true
     }
   ],
   "breakingNews": [
-    "9TO5MAC: Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
-    "DEV.TO: 8 free-tier limits that bite right after launch (with the numbers)",
-    "DEV.TO: Failed Renewals in Your Analytics: One Simulated SaaS Year of past_due, Retries and Revenue That Quietly Stops",
-    "DEV.TO: Engineering AI Agents & Web Apps for EU EAA (WCAG 2.2 AA), NIS2 Supply-Chain Integrity & GDPR Zero-PII in 2026",
-    "DEV.TO: Parsing AutoCAD ASCII .DXF Floor Plans in Pure TypeScript (Double-Line Walls, AIA Layers & Zero WASM)",
-    "DEV.TO: Rust compiler errors by family: ownership, borrowing, types (and what to do about each)",
-    "DEV.TO: Data-Driven Fundraising Decisions in Climate Tech Startups",
-    "DEV.TO: 2026年版 A2A v1.0.1 と MCP (.mcpb v0.3) セキュリティ実践ガイド：RFC 8785 JCS・Ed25519署名検証とツール汚染対策",
-    "DEV.TO: Why ChatGPT doesn't recommend your app: I checked 5 indie apps across 4 AIs",
-    "ENGADGET: Engadget review recap: Motorola Signature 27, Snap Specs and more"
+    "DEV.TO: Building a Lightweight Circuit Breaker in Python with Pydantic and Orjson",
+    "DEV.TO: Why You Shouldn't Upload Internal X.509 SSL Certs to Online Decoders (And How RFC 6125 Wildcard SAN Matching Works in Browser RAM)",
+    "DEV.TO: AI That Can Blink‑Read a 12‑Hour Courtroom Drama in Seconds!",
+    "DEV.TO: Why Browser HAR Files Leak Production Secrets (and Cleaning Them Client-Side in TypeScript)",
+    "DEV.TO: Building Telentir Call Event Monitor with Telentir",
+    "ENGADGET: Why the Raspberry Pi 5 now costs three times its launch price",
+    "DEV.TO: Searching Arabic film titles: the normalization rules I had to get right",
+    "DEV.TO: Python Webhook Replay: Budget Reservations for Missed Platform Events and Queue Redrive",
+    "BLEEPINGCOMPUTER: Mixpanel discloses new security breach impacting customers",
+    "THE VERGE: Fortnite launches its ‘next era’ with a new way to play"
   ],
   "sectionVideos": {}
 }
