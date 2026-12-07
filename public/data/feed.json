@@ -1,13 +1,108 @@
 {
-  "fetchedAt": "2026-12-06T19:37:23.246Z",
+  "fetchedAt": "2026-12-07T01:34:29.811Z",
   "articles": [
     {
-      "id": "feed-56ada6871c77",
-      "title": "How Rootless Podman Maps Container Users to the Host",
-      "excerpt": "Imagine two applications running on the same Ubuntu server. Emailwiz runs under a host account called mail-user, and a web app runs under web-user. Both applications use UID 1000 inside their containe…",
-      "body": "Imagine two applications running on the same Ubuntu server. Emailwiz runs under a host account called mail-user , and a web app runs under web-user . Both applications use UID 1000 inside their containers. On the host, those processes show up under different UIDs . Linux user namespaces make this possible. Each namespace defines how the user IDs (UIDs) and group IDs (GIDs) seen inside a container translate to IDs on the host. Podman run documentation 1. Create the host service accounts On Ubuntu 24.04 with Podman and uidmap installed, create a separate service account for each application.",
-      "author": "syntaxbender",
-      "date": "2026-12-06",
+      "id": "feed-ec99e2c7e465",
+      "title": "Automate Quote Follow Ups with Make and Gmail (No Code)",
+      "excerpt": "Learn how to automate quote follow ups — Make finds the quotes due today in Google Sheets, Gmail sends a polite follow-up, and Sheets marks it sent, so no quote goes unanswered. This chases quotes — b…",
+      "body": "Learn how to automate quote follow ups — Make finds the quotes due today in Google Sheets, Gmail sends a polite follow-up, and Sheets marks it sent, so no quote goes unanswered. This chases quotes — before any invoice exists. Not unpaid invoices, not failed payments. If you still send every quote follow-up by hand — or forget to send one at all — this workflow chases each quote for you until it is accepted or closed. What this automation does Every morning, Make checks your quotes sheet for quotes with status Sent and a follow-up date of today. For each one due, Gmail sends a polite follow-up — a gentle nudge on day 3, a firmer note with a closing date on day 7 — and Sheets marks it sent and sets the next date. A reply or an accepted quote stops the chase.",
+      "author": "Stackscale",
+      "date": "2026-12-07",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 50,
+      "url": "https://dev.to/stackscale/automate-quote-follow-ups-with-make-and-gmail-no-code-4n1f",
+      "image": "/images/feed/feed-ec99e2c7e465.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-22b0666d3233",
+      "title": "De digitador a orquestrador: como usar agentes de IA sem empobrecer a mente",
+      "excerpt": "Nos últimos seis meses eu pensei muito sobre todo esse movimento dos agentes de código. E, depois de usar essas ferramentas de forma massiva no meu dia a dia, cheguei a uma conclusão que me incomodou:…",
+      "body": "Nos últimos seis meses eu pensei muito sobre todo esse movimento dos agentes de código. E, depois de usar essas ferramentas de forma massiva no meu dia a dia, cheguei a uma conclusão que me incomodou: a gente precisa ativamente procurar formas de não empobrecer a própria mente. Este artigo é sobre isso: como chegamos aqui, o que mudou no papel de quem desenvolve e o que eu tenho feito para continuar entregando software sólido sem virar refém de uma ferramenta. Uma escadinha, não um salto A IA não nasceu em 2022, mas foi ali que ela explodiu para o grande público. Na essência, um LLM é um modelo que tenta prever qual é a próxima palavra mais provável. Com base nisso e em uma montanha de cálculos, ele entrega um texto.",
+      "author": "Emanoel Carvalho",
+      "date": "2026-12-07",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 50,
+      "url": "https://dev.to/emanoelcarvalho/de-digitador-a-orquestrador-como-usar-agentes-de-ia-sem-empobrecer-a-mente-1f1e",
+      "image": "/images/feed/feed-22b0666d3233.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-25da7d7cf5e8",
+      "title": "Thinking Machines' Inkling and Google's Gemma on two Ollama machines, behind one Supabase gateway",
+      "excerpt": "oshepherd turns the Ollama servers on your own machines into one shared inference endpoint. Version 0.0.25 is the first stable release where Supabase is the broker. Postgres queues the jobs, Auth give…",
+      "body": "oshepherd turns the Ollama servers on your own machines into one shared inference endpoint. Version 0.0.25 is the first stable release where Supabase is the broker. Postgres queues the jobs, Auth gives each worker its own identity, and an Edge Function serves the Ollama API. Workers only make outbound connections, so you don't need to open a port or run a tunnel. We recorded a short demo with two machines: A Linux host with an NVIDIA GPU serves Thinking Machines Lab's Inkling 2 Mini. A laptop serves Google's Gemma 2B. A chat app sends every request to the same Supabase gateway with one application key. Each request goes to whichever worker has the selected model, and the chat app can't tell which machine answered.",
+      "author": "mnemonica_ai",
+      "date": "2026-12-07",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 41,
+      "url": "https://dev.to/mnemonicaai/thinking-machines-inkling-and-googles-gemma-on-two-ollama-machines-behind-one-supabase-gateway-3151",
+      "image": "/images/feed/feed-25da7d7cf5e8.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-316e89765434",
+      "title": "How to reply to a negative Google review: a checklist to run before you press publish",
+      "excerpt": "A one-star review arrives at 9 pm. The owner is annoyed, writes a reply in five minutes and posts it. The review stays on the profile for years, and so does the reply. Future customers read both, and…",
+      "body": "A one-star review arrives at 9 pm. The owner is annoyed, writes a reply in five minutes and posts it. The review stays on the profile for years, and so does the reply. Future customers read both, and the reply is the half you control. This is a short checklist for that reply. None of it needs a tool, but the last section points to a free one that checks the mechanical parts for you. 1. Wait, then answer the actual complaint Read the review twice. Write down the one thing the person is upset about: a long wait, a bill, a rude phone call. The reply should answer that thing in plain words. A reply that could sit under any review (\"We're sorry to hear about your experience\") tells the next reader nothing. 2.",
+      "author": "OpenGMB",
+      "date": "2026-12-07",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 31,
+      "url": "https://dev.to/opengmb/how-to-reply-to-a-negative-google-review-a-checklist-to-run-before-you-press-publish-31bd",
+      "image": "/images/feed/feed-316e89765434.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-d8df00c4da24",
+      "title": "Crafting Precise AI Design Prompts for Bolt Applications",
+      "excerpt": "Building web applications in browser-based AI environments like Bolt requires a different prompting strategy than generating static wireframes or isolated styling snippets. Because Bolt provisions ful…",
+      "body": "Building web applications in browser-based AI environments like Bolt requires a different prompting strategy than generating static wireframes or isolated styling snippets. Because Bolt provisions full frontend containers, executes code in real time, and manages component hierarchies directly, your design prompts must bridge the gap between aesthetic specifications and functional implementation. When an interface prompt lacks technical boundaries, the resulting output often defaults to generic styling, inconsistent spacing units, or fragile layouts under responsive viewports. Structuring prompts with explicit architectural and stylistic requirements ensures clean, predictable UI output.",
+      "author": "Prompted Site",
+      "date": "2026-12-07",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 33,
+      "url": "https://dev.to/promptedsite/crafting-precise-ai-design-prompts-for-bolt-applications-48e6",
+      "image": "/images/feed/feed-d8df00c4da24.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-733a66c1f743",
+      "title": "Shared vs Manual DNS Instructions — Node.js Source for Customer Verification PDF",
+      "excerpt": "Approach Pick it when Recovery boundary Shared record snapshot Marketplace onboarding must prove domain ownership Regenerate instructions and verification input together when intent changes Handwritte…",
+      "body": "Approach Pick it when Recovery boundary Shared record snapshot Marketplace onboarding must prove domain ownership Regenerate instructions and verification input together when intent changes Handwritten DNS handoff Explaining a one-off change to a DNS administrator Keep explanatory prose separate from the exact record values Amazon Route 53 Your DNS operations already center on AWS Connect zone operations to your application's document revision Cloudflare DNS Your DNS administrators already work in Cloudflare Keep the customer handoff aligned with the intended records DNSimple Your existing DNS workflow uses its focused API Connect DNS management to document rendering and verification TL;DR: choose shared snapshots over handwritten record instructions.",
+      "author": "HumphreyFox1243",
+      "date": "2026-12-07",
       "readTime": "2 min",
       "section": "software",
       "tags": [
@@ -15,123 +110,449 @@
       ],
       "featured": true,
       "xpReward": 53,
-      "url": "https://dev.to/syntaxbender/how-rootless-podman-maps-container-users-to-the-host-ih6",
-      "image": "/images/feed/feed-56ada6871c77.webp",
+      "url": "https://dev.to/humphreyfox1243/shared-vs-manual-dns-instructions-nodejs-source-for-customer-verification-pdf-564",
+      "image": "/images/feed/feed-733a66c1f743.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-442f3b0989d1",
-      "title": "Building a Social Media Scheduler: 6 Lessons on Time Zones, Retries and Tokens",
-      "excerpt": "If you have ever built a \"post this at 9am\" feature, you know that a social media scheduler is mostly a queue with opinions. The hard part is not the cron job. It is everything around it: time zones,…",
-      "body": "If you have ever built a \"post this at 9am\" feature, you know that a social media scheduler is mostly a queue with opinions. The hard part is not the cron job. It is everything around it: time zones, per-network rules, retries and the humans who change their minds. Here are the lessons that matter most if you are building or choosing one. 1. Store the intent, not just the timestamp \"Tuesday at 9:00\" means different things in Dubai, London and New York. Store the local time and the IANA time zone the user chose (for example Asia/Dubai), and compute the UTC instant at save time and again whenever daylight saving rules could shift it. If you only keep a UTC timestamp, a team in Europe will see their 9am post drift to 8am every spring. 2.",
-      "author": "Dani Diemzy",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 38,
-      "url": "https://dev.to/danidiemzy/building-a-social-media-scheduler-6-lessons-on-time-zones-retries-and-tokens-1dm4",
-      "image": "/images/feed/feed-442f3b0989d1.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-e2a0baf9503a",
-      "title": "Introduction: The WebForms Class and Its Role in WebForms Core Architecture",
-      "excerpt": "The WebForms class is the server-side programming interface of WebForms Core. It is the main point of interaction between backend code and the WebForms Core execution model. Developers use this class…",
-      "body": "The WebForms class is the server-side programming interface of WebForms Core. It is the main point of interaction between backend code and the WebForms Core execution model. Developers use this class to describe UI operations, configure browser events, manage client-side behavior, and coordinate communication between the server and the browser. Unlike traditional server-side rendering approaches, the WebForms class does not generate an HTML document or maintain a server-side representation of the browser DOM. Instead, it produces a sequence of instructions that describe what should happen in the browser. These instructions are then interpreted and executed by WebFormsJS , the client-side execution engine of WebForms Core.",
-      "author": "Elanat Framework",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 36,
-      "url": "https://dev.to/elanatframework/introduction-the-webforms-class-and-its-role-in-webforms-core-architecture-1513",
-      "image": "/images/feed/feed-e2a0baf9503a.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-3f755a703899",
-      "title": "Detecting a bundled Solana launch with two free RPC calls",
-      "excerpt": "A launch goes live. The chart prints a green candle, then a wall of sells, then the price settles somewhere below where you bought. Nothing about that is mysterious anymore: someone bought the first b…",
-      "body": "A launch goes live. The chart prints a green candle, then a wall of sells, then the price settles somewhere below where you bought. Nothing about that is mysterious anymore: someone bought the first block with twenty wallets, and the wallets were paid from the same address. The paid desks charge for this read. The chain gives it away, and the whole job is two RPC methods, one grouping rule and one piece of arithmetic you already know. This is the read behind the Bundler &amp; Fresh-Wallet Forensics desk in AutoCat , one of 41 free tools in a single static page. Everything below runs client-side against a public endpoint — no key, no indexer, no wallet connection. 1.",
-      "author": "AutoCat",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 36,
-      "url": "https://dev.to/autocatsol/detecting-a-bundled-solana-launch-with-two-free-rpc-calls-2eel",
-      "image": "/images/feed/feed-3f755a703899.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-354d8af28e4e",
-      "title": "Using Netplan with Python",
-      "excerpt": "Netplan is the network configuration layer Ubuntu and several other distributions ship by default. Its state is a handful of YAML files under /etc/netplan: each file describes devices — Ethernet links…",
-      "body": "Netplan is the network configuration layer Ubuntu and several other distributions ship by default. Its state is a handful of YAML files under /etc/netplan : each file describes devices — Ethernet links, Wi-Fi interfaces, VLANs, bridges, bonds — with addresses, routes, name servers and DHCP behaviour. A generator merges those files and hands the result to systemd-networkd or to NetworkManager, and the netplan command line exposes the merge ( netplan get ), the render ( netplan generate ), the activation ( netplan apply ) and a self-reverting variant of it ( netplan try ). Reemote is a pure-Python configuration-management library.",
-      "author": "Kim Jarvis",
-      "date": "2026-12-06",
+      "id": "feed-34b31732de61",
+      "title": "What number is this if they asked for bank details, a security code, or a SIM change I had not requested? Logging the access-request class in Python",
+      "excerpt": "An inbound voice call or a text that asks for bank details, a security code, a temporary password or a SIM change can look like an account recovery already in motion. It is not. What number is this st…",
+      "body": "An inbound voice call or a text that asks for bank details, a security code, a temporary password or a SIM change can look like an account recovery already in motion. It is not. What number is this still matters, but the class of the request is not a completed reset. A small local log can record the kind of access that was asked for, without keeping the secret itself, and without treating the display as the holder. About this post: This article was commissioned and paid for by whocallme.co.uk, with AI tools assisting the draft. It draws on anonymous notes from eight number pages. These were not calls to me, and no number holder is identified. A local access-request class log The practical problem is filing, not detective work.",
+      "author": "Xianghua Feng",
+      "date": "2026-12-07",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Python"
       ],
-      "featured": true,
-      "xpReward": 45,
-      "url": "https://dev.to/kimbofab/using-netplan-with-python-4lg",
-      "image": "/images/feed/feed-354d8af28e4e.webp",
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://dev.to/whocallmeuknotes/what-number-is-this-if-they-asked-for-bank-details-a-security-code-or-a-sim-change-i-had-not-559k",
+      "image": "/images/feed/feed-34b31732de61.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-30e6a7c15bc0",
-      "title": "How to Build a Zero-Chrome OG Image Pipeline with Satori and Node.js",
-      "excerpt": "How to Build a Zero-Chrome OG Image Pipeline with Satori and Node.js Traditional social preview generators rely on headless Chrome (Puppeteer or Playwright). While feature-rich, Chrome consumes 300–50…",
-      "body": "How to Build a Zero-Chrome OG Image Pipeline with Satori and Node.js Traditional social preview generators rely on headless Chrome (Puppeteer or Playwright). While feature-rich, Chrome consumes 300–500+ MB RAM per instance, starts slowly, and breaks inside minimalist Linux containers due to missing system shared libraries. Here is how we built a zero-Chrome Open Graph image pipeline that generates 1200x630 PNGs in 27–39 ms (p50: 28.3 ms) on a 4 vCPU / 8 GB Linux VM running Node.js v22.23.3, using satori (HTML-to-SVG layout engine) and @resvg/resvg-js (Rust-backed SVG-to-PNG rasterizer). 1. The Core Render Function Our micro-API exposes both POST /og (for dynamic JSON payloads with API keys) and GET /og (accepting query parameters).",
-      "author": "Sylvir Noctra",
-      "date": "2026-12-06",
+      "id": "feed-c45e890373ab",
+      "title": "New GM patent extends winter range by using brakes to heat the cabin",
+      "excerpt": "Electric vehicles tend to lose range in extreme cold weather – but most of that loss is due to the energy spent trying to heat the car’s cabin. A new patent from General Motors claims to slash that ra…",
+      "body": "Electric vehicles tend to lose range in extreme cold weather – but most of that loss is due to the energy spent trying to heat the car’s cabin. A new patent from General Motors claims to slash that range loss by harnessing the heat generated during braking to keep the cabin warm. more…",
+      "author": "Jo Borrás",
+      "date": "2026-12-07",
       "readTime": "2 min",
-      "section": "software",
+      "section": "cars",
       "tags": [
-        "Software"
+        "Cars"
       ],
-      "featured": true,
-      "xpReward": 51,
-      "url": "https://dev.to/sylvircute/how-to-build-a-zero-chrome-og-image-pipeline-with-satori-and-nodejs-56e4",
-      "image": "/images/feed/feed-30e6a7c15bc0.webp",
-      "source": "Dev.to",
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+      "image": "/images/feed/feed-c45e890373ab.jpg",
+      "source": "Electrek",
       "isLive": true
     },
     {
-      "id": "feed-7e8a8d98ab59",
-      "title": "Rootless Podman’da host ve konteyner kullanıcıları nasıl eşleşir?",
-      "excerpt": "Aynı Ubuntu sunucusunda Emailwiz’i mail-user, web uygulamasını web-user hesabı çalıştırıyor. İki uygulama da kendi konteynerinde UID 1000 kullanıyor. Host ise bu süreçleri iki farklı UID ile görüyor.…",
-      "body": "Aynı Ubuntu sunucusunda Emailwiz’i mail-user , web uygulamasını web-user hesabı çalıştırıyor. İki uygulama da kendi konteynerinde UID 1000 kullanıyor. Host ise bu süreçleri iki farklı UID ile görüyor. Linux’un kullanıcı ad alanı ( user namespace ), konteynerdeki UID ve GID’leri hosttaki kimliklere eşliyor. Podman kullanıcı eşlemesi 1. Host hesaplarını oluştur Podman ve uidmap kurulu bir Ubuntu 24.04 sunucusunda iki ayrı servis hesabı oluşturalım. for account in mail-user web-user ; do sudo useradd --system --create-home --user-group \\ --shell /usr/sbin/nologin --add-subids-for-system \"$account\" done useradd her hesaba host üzerinde kendi UID’sini ve birincil GID’sini verir. --add-subids-for-system ayrıca konteyner kimlikleri için alt UID ve alt GID aralıkları ayırır.",
-      "author": "Hasan Ozer",
+      "id": "feed-b69ef479035c",
+      "title": "The one PC part you should never buy used or refurbished",
+      "excerpt": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device.",
+      "body": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Charles Burgar)",
+      "date": "2026-12-07",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
+      "image": "/images/feed/feed-b69ef479035c.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-cf0683876100",
+      "title": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
+      "excerpt": "Choosing between the Google Pixel Tag and Samsung Galaxy SmartTag 3? We break down how their designs, battery life, alerts and prices stack up.",
+      "body": "Choosing between the Google Pixel Tag and Samsung Galaxy SmartTag 3? We break down how their designs, battery life, alerts and prices stack up.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Galaxy S. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Anna Washenko)",
+      "date": "2026-12-07",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Galaxy S"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
+      "image": "/images/feed/feed-cf0683876100.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-76631148e973",
+      "title": "10 of the coolest Meta Quest apps that could change how you use the headset",
+      "excerpt": "The Meta Quest is popular for gaming, but it can also help you work out, get immersed in video, relax or even travel around the world with friends.",
+      "body": "The Meta Quest is popular for gaming, but it can also help you work out, get immersed in video, relax or even travel around the world with friends.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Jaime Carrillo)",
+      "date": "2026-12-07",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
+      "image": "/images/feed/feed-76631148e973.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-1cd856bb7857",
+      "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+      "excerpt": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
+      "body": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Robin Bea)",
+      "date": "2026-12-07",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+      "image": "/images/feed/feed-1cd856bb7857.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-f403dc66166d",
+      "title": "4 under-the-radar Samsung Galaxy Watch features you might want to try",
+      "excerpt": "Samsung Galaxy Watches get new capabilities with every generation, so you may not realize all of the features yours has.",
+      "body": "Samsung Galaxy Watches get new capabilities with every generation, so you may not realize all of the features yours has.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Christine Persaud)",
       "date": "2026-12-06",
       "readTime": "2 min",
-      "section": "software",
+      "section": "gadgets",
       "tags": [
-        "Software"
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
+      "image": "/images/feed/feed-f403dc66166d.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-25616f2ea3ab",
+      "title": "iOS vs. Android: How their security approaches differ",
+      "excerpt": "Android and iOS take their own approaches to security, which affects what you can expect from your phone (and for how long).",
+      "body": "Android and iOS take their own approaches to security, which affects what you can expect from your phone (and for how long).\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Luke James)",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://www.engadget.com/2335031/ios-vs-android-security-differences/",
+      "image": "/images/feed/feed-25616f2ea3ab.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-449b17ded4ac",
+      "title": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
+      "excerpt": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride AB have set their sights on the snowy slopes withe launch of an L4 autonomous tracked…",
+      "body": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride AB have set their sights on the snowy slopes withe launch of an L4 autonomous tracked vehicle designed to deliver essential supplies to some of the most remote communities in some of the worst conditions imaginable. more…",
+      "author": "Jo Borrás",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
+      "image": "/images/feed/feed-449b17ded4ac.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-6b5e65a495c3",
+      "title": "Samsung's One UI 9 update may have slowed your phone down, but there's a fix",
+      "excerpt": "Did Samsung's One UI 9 update leave your Galaxy phone lagging? Find out why post-update slowdowns happen and how to restore smooth performance.",
+      "body": "Did Samsung's One UI 9 update leave your Galaxy phone lagging? Find out why post-update slowdowns happen and how to restore smooth performance.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Antony Terence)",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/",
+      "image": "/images/feed/feed-6b5e65a495c3.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-8fc705d97a96",
+      "title": "EA's Football Future Looks a Lot like GTA Sports",
+      "excerpt": "FC 27's launch of The Grounds multiplayer looks a lot bigger as an open-world concept than many suspect.",
+      "body": "Grand Theft Auto Online has become a universal hangout for millions of gamers, while World of Warcraft has spent the last few years reimagining what players can do together rather than simply giving them more battles to wage. So perhaps it was inevitable that the biggest sports games in the world would start thinking less like sports simulators and more like virtual sandboxes.",
+      "author": "Matt Patches",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://www.polygon.com/can-fc-27-grounds-be-gta-online-for-football-fans/",
+      "image": "/images/feed/feed-8fc705d97a96.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-4ba34fe68ad1",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic, Claude. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "bennydog224",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Anthropic",
+        "Claude"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "image": "/images/feed/feed-4ba34fe68ad1.webp",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-f74e0ed8ef9c",
+      "title": "Tesla–SpaceX Merger Likely Coming Soon",
+      "excerpt": "The idea of Tesla and SpaceX merging has grown a lot throughout the past several months. With how much effort is getting put into it and how it would essentially make Elon Musk the unchecked king of t…",
+      "body": "The idea of Tesla and SpaceX merging has grown a lot throughout the past several months. With how much effort is getting put into it and how it would essentially make Elon Musk the unchecked king of the combine company (even much more than he already is at Tesla), I ... [continued] The post Tesla–SpaceX Merger Likely Coming Soon appeared first on CleanTechnica .",
+      "author": "Z. S.",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Spacex"
+      ],
+      "featured": false,
+      "xpReward": 41,
+      "url": "https://cleantechnica.com/2026/12/06/tesla-spacex-merger-likely-coming-soon/",
+      "image": "/images/feed/feed-f74e0ed8ef9c.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-a081c3725022",
+      "title": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+      "excerpt": "A terminally ill Skyrim fan was worried they wouldn't make it to the launch of The Elder Scrolls 6: Sentinel, so Bethesda flew them out to play it early.",
+      "body": "A terminally ill Skyrim fan was worried they wouldn&#39;t make it to the launch of The Elder Scrolls 6: Sentinel , so Bethesda flew them out to play it early. The story started when Reddit user kingvince1512 took the time to vent about their position in early November. At the time, it was simply their attempt to &quot;talk to some people.&quot; &quot;I have cancer. Ewing sarcoma,&quot; they said. &quot;I don’t know how much longer I have to live, but, through all the pain and suffering I have been through over the years, since I was 15 because of this, The Elder Scrolls had become my coping mechanism.",
+      "author": "Michael Cripe",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
+      "image": "/images/feed/feed-a081c3725022.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-2273b7cb0d91",
+      "title": "Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth.",
+      "excerpt": "Tesla’s “Full Self Driving” technology continues to be the main focal point for the company and news around the company. Well, that and a potential merger with SpaceX. With Tesla’s annual meeting just…",
+      "body": "Tesla&#8217;s &#8220;Full Self Driving&#8221; technology continues to be the main focal point for the company and news around the company. Well, that and a potential merger with SpaceX. With Tesla&#8217;s annual meeting just passed, a handful of updates have come out about &#8220;Full Self Driving&#8221; (FSD), called other things in ... [continued] The post Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth. appeared first on CleanTechnica .",
+      "author": "Z. S.",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
+      "image": "/images/feed/feed-2273b7cb0d91.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-3e58bd171863",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "excerpt": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "body": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Exploit. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Ionut Ilascu",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Exploit"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "image": "/images/feed/feed-3e58bd171863.jpg",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-4018e16ab271",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "excerpt": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their person…",
+      "body": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their person — a development drawing significant attention in the cybersecurity and digital privacy space.\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Data Breach, Hacker, Breach. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Lawrence Abrams",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Data Breach",
+        "Hacker",
+        "Breach"
+      ],
+      "featured": false,
+      "xpReward": 37,
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "image": "/images/feed/feed-4018e16ab271.jpg",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-e340bac66ffa",
+      "title": "Apple TV’s Masterclass Satire Series Is So Good, Even Its Weakest Episode Is a Masterpiece",
+      "excerpt": "The Studio’s “The Missing Reel” turns Hollywood panic into sharp satire, showing why even the Apple TV comedy’s weakest episode is worth revisiting.",
+      "body": "Apple TV has earned a sterling reputation as a streaming service . It racked up the most wins of any network at the 2026 Emmys for a mix of programs, including the tense spy drama Slow Horses , the twisty sci-fi show Pluribus , and the horror comedy Widow’s Bay . It also set a record at the 2025 Primetime Emmy Awards for the most nominations ever for a comedy debut and the most wins for a comedy in a single season. That accomplishment came from a show that’s so good, even its weakest episode is still a masterpiece.",
+      "author": "Sam Nelson",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.polygon.com/apple-the-studio-missing-reel-worst-episode/",
+      "image": "/images/feed/feed-e340bac66ffa.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-c7a278be8b3c",
+      "title": "Australia Slightly Ahead of Worldwide Rate in EV Adoption",
+      "excerpt": "In November 2026, a total of 105,971 new vehicles were sold in Australia, including all drivetrains (even hydrogen … which had a total of zero). Of these, 26,303 were full battery electric (24.8% of t…",
+      "body": "In November 2026, a total of 105,971 new vehicles were sold in Australia, including all drivetrains (even hydrogen &#8230; which had a total of zero). Of these, 26,303 were full battery electric (24.8% of the market). That was a year-on-year increase of 189.7%. They are currently in third place behind ... [continued] The post Australia Slightly Ahead of Worldwide Rate in EV Adoption appeared first on CleanTechnica .",
+      "author": "David Waterworth",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Ev"
       ],
       "featured": false,
       "xpReward": 47,
-      "url": "https://dev.to/hasanozer/rootless-podmanda-host-ve-konteyner-kullanicilari-nasil-eslesir-4175",
-      "image": "/images/feed/feed-7e8a8d98ab59.webp",
-      "source": "Dev.to",
+      "url": "https://cleantechnica.com/2026/12/06/australia-slightly-ahead-of-worldwide-rate-in-ev-adoption/",
+      "image": "/images/feed/feed-c7a278be8b3c.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-a04542a319f0",
+      "title": "Learnings from running an LLM honeypot network",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Llm. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "konnora",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Llm"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "image": "/images/feed/feed-a04542a319f0.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-3fe0905df18f",
+      "title": "Violent Night 3’s Potential Setting Could Finally Reveal the Franchise’s Biggest Mystery",
+      "excerpt": "Stars David Harbour and Kristen Bell, director Tommy Wirkola, and the screenwriters of Violent Night 2 tease potential sequel plans",
+      "body": "The action comedy Violent Night is about Santa Claus saving a family from a gang of deadly mercenaries. While the movie was released just a few years ago, the original idea was developed decades earlier, when screenwriters Josh Miller and Patrick Casey were still in high school. “We and our friends had a cable access show in high school back in Bloomington, Minnesota — this was long before YouTube ,” Miller tells Polygon. “One of our episodes was basically this movie. Terrorists took over our TV studio and Santa landed on the roof to give us all presents, only to discover us prisoners.”",
+      "author": "Brian VanHooker",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://www.polygon.com/violent-night-3-story-setting-teasers/",
+      "image": "/images/feed/feed-3fe0905df18f.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-de49fadbabc8",
+      "title": "The Best Deals Today: Pragmata, AirPods Pro 3, Kirby and the World Beyond, and More",
+      "excerpt": "The Best Deals Today: Pragmata, AirPods Pro 3, Kirby and the World Beyond, and More",
+      "body": "Although Black Friday and Cyber Monday have passed, you can still find plenty of great deals this weekend. Today, you can save big on Pragmata, AirPods Pro 3, Onimusha: Way of the Sword, Metaphor: ReFantazio, and more. Check out our top picks for Sunday, December 6, below. Onimusha: Way of the Sword for $54.99 Onimusha: Way of the Sword is $54.99 at Amazon. This excellent action game has everything you&#39;d want from a new Onimusha entry, with Miyamoto Musashi serving as a brilliant protagonist for this next chapter of the storied series. Way of the Sword earned a rare 10/10 in our review , where we called it &quot;an incredible action game with an excellent story to match&quot;.",
+      "author": "Noah Hunter",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://www.ign.com/articles/best-deals-for-december-6-2026",
+      "image": "/images/feed/feed-de49fadbabc8.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-07837ee808f0",
+      "title": "Denis Villeneuve Tells Florence Pugh He's 'Thinking About It' After She Asked to Play the Next Bond Villain",
+      "excerpt": "Denis Villeneuve Tells Florence Pugh He's 'Thinking About It' After She Asked to Play the Next Bond Villain",
+      "body": "007 director Denis Villeneuve has responded to Florence Pugh after she expressed interest in playing the next James Bond villain. After Robert Pattinson was confirmed to play the next incarnation of the legendary secret service agent last month, online discussion surrounding the new movie has shifted to focus on who will fill out the supporting cast. The only thing more iconic than Bond himself is his villains, and given Pugh and Villeneuve have now worked together on two Dune movies, she took the opportunity to throw her hat into the ring . During Elle &#39;s Women in Hollywood event, the actress mentioned a recent text she had sent the director: &quot;Congratulations on finding your Bond, nice catch.",
+      "author": "Michael Cripe",
+      "date": "2026-12-06",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.ign.com/articles/denis-villeneuve-tells-florence-pugh-hes-thinking-about-it-after-she-asked-to-play-the-next-bond-villain",
+      "image": "/images/feed/feed-07837ee808f0.png",
+      "source": "IGN",
       "isLive": true
     },
     {
@@ -147,29 +568,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 37,
       "url": "https://cleantechnica.com/2026/12/06/a-head-to-head-test-of-the-4th-generation-ecoflow-delta-3000-delta-3800/",
       "image": "/images/feed/feed-87ca185f9c18.jpg",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-fd1da85a679e",
-      "title": "Five fitness tracker alternatives for those looking to ditch their Fitbit",
-      "excerpt": "Fitbit is hardly the only good option on the market now.",
-      "body": "Fitbit is hardly the only good option on the market now.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Harish Jonnalagadda)",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://www.engadget.com/2334324/fitness-tracker-alternatives-to-ditch-fitbit/",
-      "image": "/images/feed/feed-fd1da85a679e.jpg",
-      "source": "Engadget",
       "isLive": true
     },
     {
@@ -185,29 +587,10 @@
         "Game"
       ],
       "featured": false,
-      "xpReward": 46,
+      "xpReward": 45,
       "url": "https://www.polygon.com/mouse-work-impressions-switch-2/",
       "image": "/images/feed/feed-9f06bb57a4bc.png",
       "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-01a14fd7c5bb",
-      "title": "6 old tech habits you can finally let go of",
-      "excerpt": "Some of these common device-related habits can actually make it more difficult for your devices to operate smoothly.",
-      "body": "Some of these common device-related habits can actually make it more difficult for your devices to operate smoothly.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Ben Stegner)",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of/",
-      "image": "/images/feed/feed-01a14fd7c5bb.jpg",
-      "source": "Engadget",
       "isLive": true
     },
     {
@@ -223,29 +606,10 @@
         "Ev"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 52,
       "url": "https://insideevs.com/features/817924/aptera-ceo-interview-plugged-in-podcast/",
       "image": "/images/feed/feed-aa6a7e7a4cc1.jpg",
       "source": "InsideEVs",
-      "isLive": true
-    },
-    {
-      "id": "feed-f0d5a84349c8",
-      "title": "How to cancel your SiriusXM account",
-      "excerpt": "Canceling SiriusXM doesn't have to be a hassle. Learn which route fits your situation and how to avoid paying for one more month you won't use.",
-      "body": "Canceling SiriusXM doesn't have to be a hassle. Learn which route fits your situation and how to avoid paying for one more month you won't use.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Yoni Yardeni)",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://www.engadget.com/2334233/how-to-cancel-siriusxm-account/",
-      "image": "/images/feed/feed-f0d5a84349c8.jpg",
-      "source": "Engadget",
       "isLive": true
     },
     {
@@ -261,29 +625,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 43,
       "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
       "image": "/images/feed/feed-ba4cba999650.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-b22c5961dd77",
-      "title": "Here's why your emails might be going to spam (and how you can fix it)",
-      "excerpt": "Your emails could be landing in spam without you ever knowing. Learn why filters flag messages and what can help your emails reach the inbox.",
-      "body": "Your emails could be landing in spam without you ever knowing. Learn why filters flag messages and what can help your emails reach the inbox.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Maddie Fisher)",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://www.engadget.com/2334168/why-emails-go-to-spam-how-to-fix/",
-      "image": "/images/feed/feed-b22c5961dd77.jpg",
-      "source": "Engadget",
       "isLive": true
     },
     {
@@ -299,105 +644,10 @@
         "Tesla"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 49,
       "url": "https://insideevs.com/news/817923/tesla-fsd-rivals-ford-bluecruise/",
       "image": "/images/feed/feed-c3e726d4bef4.jpg",
       "source": "InsideEVs",
-      "isLive": true
-    },
-    {
-      "id": "feed-884fffe457ff",
-      "title": "Why plugging in your laptop always gives the best gaming performance",
-      "excerpt": "Gaming on battery sounds convenient until your laptop starts to struggle. Learn why it happens and when playing unplugged can still be worth it.",
-      "body": "Gaming on battery sounds convenient until your laptop starts to struggle. Learn why it happens and when playing unplugged can still be worth it.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Laptop. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Vincent Arogya)",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Laptop"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance/",
-      "image": "/images/feed/feed-884fffe457ff.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-1cbc54801ab0",
-      "title": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
-      "excerpt": "Star Trek: Insurrection is streaming free on Pluto TV. Here's why this underrated TNG movie deserves another look.",
-      "body": "When a popular television series makes the jump to the big screen, there's an expectation that everything needs to be bigger. The action sequences become more elaborate, the villains become more formidable, and the stakes are considerably higher. But sometimes, in the pursuit of making a blockbuster, filmmakers can lose sight of what made a television series so appealing in the first place.",
-      "author": "Terry Terrones",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 43,
-      "url": "https://www.polygon.com/star-trek-insurrection-underrated-next-generation-movie/",
-      "image": "/images/feed/feed-1cbc54801ab0.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-33db9e593e13",
-      "title": "The reasons why you shouldn't set your video doorbell to record longer",
-      "excerpt": "It's all about the storage (and other things.)",
-      "body": "It's all about the storage (and other things.)\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Lawrence Bonk)",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 54,
-      "url": "https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/",
-      "image": "/images/feed/feed-33db9e593e13.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-59f650a4d221",
-      "title": "How to schedule a text on your iPhone using the send later feature",
-      "excerpt": "As long as both you and the recipient are on iPhones, you can queue a text up 14 days ahead of time. You can even edit or cancel it as you please.",
-      "body": "As long as both you and the recipient are on iPhones, you can queue a text up 14 days ahead of time. You can even edit or cancel it as you please.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Thomas Godwin)",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Iphone"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/",
-      "image": "/images/feed/feed-59f650a4d221.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-64c517fb08ae",
-      "title": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
-      "excerpt": "Power Rangers: Battle for the Grid got delisted, and its servers are going offline soon",
-      "body": "On Dec. 4, Power Rangers: Battle for the Grid was suddenly delisted from the digital storefronts it was available on. This comes ahead of the Marvel vs. Capcom-like Power Rangers fighting game's online servers going offline later this month.",
-      "author": "Tomas Franzese",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/",
-      "image": "/images/feed/feed-64c517fb08ae.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -413,29 +663,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 31,
       "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
       "image": "/images/feed/feed-595af54166fb.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-d93e55103b99",
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "gmays",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Gemini"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "image": "/images/feed/feed-d93e55103b99.png",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -451,86 +682,10 @@
         "Spacex"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 51,
       "url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
       "image": "/images/feed/feed-21c0de3d705d.jpg",
       "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-1505380680e7",
-      "title": "Power Rangers: Battle for the Grid Suddenly Delisting Across All Platforms",
-      "excerpt": "Developer nWay has announced its 2019 fighting game, Power Rangers: Battle for the Grid, will be delisted across all platforms, with online support set to end later this month.",
-      "body": "Developer nWay has announced its 2019 fighting game, Power Rangers: Battle for the Grid , will be delisted across all platforms, with online support set to end later this month. The studio behind the 3 vs. 3 tag-team fighter announced the sudden change with a message on its website. It said that, starting December 4, Power Rangers: Battle for the Grid and all of its DLC would no longer be available for purchase via the PlayStation Store, Microsoft Store, Nintendo eShop, and Steam. Online services, which include ranked and casual matchmaking, online lobbies, crossplay, and even leaderboards, will also be shut down starting December 31, 2026. No reason for the removal was given.",
-      "author": "Michael Cripe",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
-      "image": "/images/feed/feed-1505380680e7.png",
-      "source": "IGN",
-      "isLive": true
-    },
-    {
-      "id": "feed-999b87b10921",
-      "title": "GTA 6 Proves More Games Need to Embrace Failure",
-      "excerpt": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
-      "body": "I didn’t mean for it to happen. But I was locked in on the steady stream of pings coming from my metal detector. Beneath the silt-covered shipwreck, more glittering treasures beckoned, even though the terrified shouts above me strongly suggested time was running out. Oh well. If I failed the mission and didn’t rescue the boozy bachelor party boys from that shark in time, I’d know precisely where to find this last cache of booty when I inevitably had to redo the sequence from an earlier checkpoint.",
-      "author": "Jen Glennon",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
-      "image": "/images/feed/feed-999b87b10921.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-de45cfaaeef6",
-      "title": "Disney's Latest Flop Had A Troubled Final Year Of Production",
-      "excerpt": "Around 80 percent of Disney's Hexed was reportedly reworked earlier this year",
-      "body": "It's been a relatively quiet weekend at the box office, but Disney animated movie Hexed continues to underperform. The film's mixed critical reception and lack of cultural staying power became a lot more understandable after a new report revealed that most of the movie was reworked this year, with only months to go until its theatrical release.",
-      "author": "Tomas Franzese",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 46,
-      "url": "https://www.polygon.com/hexed-troubled-production/",
-      "image": "/images/feed/feed-de45cfaaeef6.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-fa939a46bc25",
-      "title": "Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’",
-      "excerpt": "Art Of The Brand hosts Camille Moore and Phillip Millar feel Rockstar is missing out on the 'innovation' of selling out like other popular games",
-      "body": "Art Of The Brand hosts Camille Moore and Phillip Millar feel Rockstar is missing out on the 'innovation' of selling out like other popular games\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Fortnite. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zack Kotzer",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Fortnite"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
-      "image": "/images/feed/feed-fa939a46bc25.jpg",
-      "source": "Kotaku",
       "isLive": true
     },
     {
@@ -547,7 +702,7 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 45,
       "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
       "image": "/images/feed/feed-3aff44ac4ed9.jpg",
       "source": "BleepingComputer",
@@ -573,25 +728,6 @@
       "isLive": true
     },
     {
-      "id": "feed-381bd0844973",
-      "title": "Mercedes Wants Its EVs To Shoot Flames. No Gas Needed",
-      "excerpt": "Mercedes has patented a system that uses light, sound and water vapor to recreate exhaust flames and backfires in electric cars.",
-      "body": "Mercedes has patented a system that uses light, sound and water vapor to recreate exhaust flames and backfires in electric cars.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "InsideEVs",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://insideevs.com/news/817915/mercedes-patents-ev-exhaust-flames/",
-      "image": "/images/feed/feed-381bd0844973.jpg",
-      "source": "InsideEVs",
-      "isLive": true
-    },
-    {
       "id": "feed-57f25ddc8f40",
       "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
       "excerpt": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
@@ -604,48 +740,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 35,
       "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
       "image": "/images/feed/feed-57f25ddc8f40.jpg",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-9812d6e0d7be",
-      "title": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
-      "excerpt": "If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything. And that’s how we’ve ended up with p…",
-      "body": "If you spend enough time looking at electric bikes, it’s easy to start believing that more is always better. More battery, more range, more motor… more everything. And that’s how we’ve ended up with plenty of e-bikes tipping the scales at 70, 80, or even 100 lb (45 kg or more), often justified by enormous batteries capable of taking riders farther than most will ever need to go. more…",
-      "author": "Micah Toll",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/",
-      "image": "/images/feed/feed-9812d6e0d7be.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-fe38d1140b71",
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Noaidi",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Openai"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "image": "/images/feed/feed-fe38d1140b71.webp",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -663,29 +761,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 36,
+      "xpReward": 42,
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
       "image": "/images/feed/feed-e949bbe92227.jpg",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-815858912d8e",
-      "title": "LLM UI Smells and How to Avoid Them",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Llm. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "supermatt",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Llm"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "image": "/images/feed/feed-815858912d8e.png",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -701,7 +780,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 46,
       "url": "https://www.wired.com/gallery/the-best-space-heaters/",
       "image": "/images/feed/feed-d6f192b8b9d2.jpg",
       "source": "Wired",
@@ -720,69 +799,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 54,
+      "xpReward": 51,
       "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
       "image": "/images/feed/feed-2e11d111a9ee.jpg",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-64635e3fd169",
-      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
-      "excerpt": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
-      "body": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Space. As the situation continues to evolve, professionals and enthusiasts in the space exploration and astronomy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Perri Thaler",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
-      "image": "/images/feed/feed-64635e3fd169.jpg",
-      "source": "Wired",
-      "isLive": true
-    },
-    {
-      "id": "feed-94b1980756b6",
-      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-      "excerpt": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a d…",
-      "body": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video Parker: Sounds of the Solar Wind Explanation: What does the solar wind sound like? A wind of fast moving particles blows out from our Sun , and although space transmits sound poorly , particle impact and variable-field data from NASA’s near-Sun Parker Solar Probe is being translated into sound .",
-      "author": "NASA Breaking News",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-      "image": "/images/feed/feed-94b1980756b6.jpg",
-      "source": "NASA Breaking News",
-      "isLive": true
-    },
-    {
-      "id": "feed-de81e6bfaf65",
-      "title": "Top Selling Electric Vehicles in the World — 32% EV Share in November!",
-      "excerpt": "BEVs are up again, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 8% year over year (YoY) globally in October, ending the month at around 2.08 million units, not that…",
-      "body": "BEVs are up again, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 8% year over year (YoY) globally in October, ending the month at around 2.08 million units, not that far from the all-time record set last December (2.17 million). Once again, BEVs (+17% YoY) and ... [continued] The post Top Selling Electric Vehicles in the World — 32% EV Share in November! appeared first on CleanTechnica .",
-      "author": "José Pontes",
-      "date": "2026-12-06",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Electric Vehicle",
-        "Ev",
-        "Vehicle"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/",
-      "image": "/images/feed/feed-de81e6bfaf65.png",
-      "source": "CleanTechnica",
       "isLive": true
     },
     {
@@ -799,7 +819,7 @@
         "Security"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 38,
       "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
       "image": "/images/feed/feed-bfdc01f9d94c.jpg",
       "source": "BleepingComputer",
@@ -819,7 +839,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 49,
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
       "source": "TechCrunch",
@@ -839,7 +859,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 36,
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "image": "/images/feed/feed-e4bb45878045.jpg",
       "source": "The Verge",
@@ -858,48 +878,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 34,
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
       "image": "/images/feed/feed-6a53af0a4d3e.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-4344bed04501",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "excerpt": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during…",
-      "body": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "image": "/images/feed/feed-4344bed04501.jpg",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-25afddad7a32",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "excerpt": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Inves…",
-      "body": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-05",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Hacker"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "image": "/images/feed/feed-25afddad7a32.png",
-      "source": "The Hacker News",
       "isLive": true
     },
     {
@@ -916,7 +898,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 38,
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "image": "/images/feed/feed-870ba9272c2f.png",
       "source": "OpenAI Blog",
@@ -935,24 +917,43 @@
         "Openai"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 34,
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+      "source": "TechCrunch",
+      "isLive": true
+    },
+    {
+      "id": "feed-f46bdc2e5157",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "body": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Tim Fernholz",
+      "date": "2026-12-04",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
       "source": "TechCrunch",
       "isLive": true
     }
   ],
   "breakingNews": [
-    "DEV.TO: How Rootless Podman Maps Container Users to the Host",
-    "DEV.TO: Building a Social Media Scheduler: 6 Lessons on Time Zones, Retries and Tokens",
-    "DEV.TO: Introduction: The WebForms Class and Its Role in WebForms Core Architecture",
-    "DEV.TO: Detecting a bundled Solana launch with two free RPC calls",
-    "DEV.TO: Using Netplan with Python",
-    "DEV.TO: How to Build a Zero-Chrome OG Image Pipeline with Satori and Node.js",
-    "DEV.TO: Rootless Podman’da host ve konteyner kullanıcıları nasıl eşleşir?",
-    "CLEANTECHNICA: A Head-to-Head Test of the 4th Generation EcoFlow DELTA 3000 & DELTA 3800",
-    "ENGADGET: Five fitness tracker alternatives for those looking to ditch their Fitbit",
-    "POLYGON: New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use"
+    "DEV.TO: Automate Quote Follow Ups with Make and Gmail (No Code)",
+    "DEV.TO: De digitador a orquestrador: como usar agentes de IA sem empobrecer a mente",
+    "DEV.TO: Thinking Machines' Inkling and Google's Gemma on two Ollama machines, behind one Supabase gateway",
+    "DEV.TO: How to reply to a negative Google review: a checklist to run before you press publish",
+    "DEV.TO: Crafting Precise AI Design Prompts for Bolt Applications",
+    "DEV.TO: Shared vs Manual DNS Instructions — Node.js Source for Customer Verification PDF",
+    "DEV.TO: What number is this if they asked for bank details, a security code, or a SIM change I had not requested? Logging the access-request class in Python",
+    "ELECTREK: New GM patent extends winter range by using brakes to heat the cabin",
+    "ENGADGET: The one PC part you should never buy used or refurbished",
+    "ENGADGET: Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?"
   ],
   "sectionVideos": {}
 }
