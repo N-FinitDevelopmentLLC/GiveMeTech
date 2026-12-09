@@ -1,145 +1,604 @@
 {
-  "fetchedAt": "2026-12-08T22:43:49.352Z",
+  "fetchedAt": "2026-12-09T07:18:01.315Z",
   "articles": [
     {
-      "id": "feed-b571fd513fa9",
-      "title": "Fintech Video Thumbnails: Generate Poster Frames With Bounded Review and Retention",
-      "excerpt": "A fintech pipeline that uses an API to generate video thumbnails and poster frames spends work on receiving bytes, decoding video, reviewing content, retaining objects, and delivering previews. Retain…",
-      "body": "A fintech pipeline that uses an API to generate video thumbnails and poster frames spends work on receiving bytes, decoding video, reviewing content, retaining objects, and delivering previews. Retained originals can dominate its storage component. Consider a sizing example, not a benchmark: 1,000 uploads at 20 MB each occupy 20 GB, while three 60 KB thumbnails per upload occupy 180 MB. Keeping the originals adds about 111 times the thumbnail bytes. That ratio says nothing about the total bill until review, processing, and delivery are accounted for. Short answer: Generate responsive thumbnails on upload into private staging, moderate the exact images that can become visible, and store approved poster frames before publication. Give originals a separate retention policy.",
-      "author": "SladeBarrett9642",
-      "date": "2026-12-08",
+      "id": "feed-629741926484",
+      "title": "Does Your Mini-App Bridge Validate the Data—or Just Deliver It?",
+      "excerpt": "A reader asked a good question about our two-backend experiment. In that piece, a Mini App expected an availability value from a backend. A Boolean worked. The string form looked similar and meant som…",
+      "body": "A reader asked a good question about our two-backend experiment . In that piece, a Mini App expected an availability value from a backend. A Boolean worked. The string form looked similar and meant something different to JavaScript. The reader wanted to know who checks that data in a real host, and whether a missing field should also be tested. For that service response, put a check where your code turns the decoded payload into an application state. FinClip's network API describes delivery of response data and status to the caller. It has no description of our service's availability contract. The custom bridge that lets a Mini App call a native method is a separate path. FinClip documents an argument check for a particular synchronous extension on iOS.",
+      "author": "FinoGeeks Insights",
+      "date": "2026-12-09",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 36,
-      "url": "https://dev.to/sladebarrett9642/fintech-video-thumbnails-generate-poster-frames-with-bounded-review-and-retention-4m20",
-      "image": "/images/feed/feed-b571fd513fa9.webp",
+      "xpReward": 31,
+      "url": "https://dev.to/ai_superapp/does-your-mini-app-bridge-validate-the-data-or-just-deliver-it-54df",
+      "image": "/images/feed/feed-629741926484.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-0d7fc8802215",
-      "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
-      "excerpt": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said…",
-      "body": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter . Kreiz added that Skydance, which includes the films, shows, and linear TV channels across Paramount and Warner Bros., is \"only second to YouTube in terms of audience reach.\" Data from Nielsen suggests that Paramount captured 6.8 percent of total TV usage in the US in August 2026, while Warner Bros. Discovery captured 5.3 percent, maki … Read the full story at The Verge.",
-      "author": "Emma Roth",
-      "date": "2026-12-08",
+      "id": "feed-1c19cdefacfa",
+      "title": "OpenAI’s $3B Ad Run Rate Came From Cyber Monday",
+      "excerpt": "CFO Sarah Friar said the advertising business had already reached a $2 billion run rate, but its $3 billion Cyber Monday pace would take time to become steady. OpenAI CFO Sarah Friar said the company’…",
+      "body": "CFO Sarah Friar said the advertising business had already reached a $2 billion run rate, but its $3 billion Cyber Monday pace would take time to become steady. OpenAI CFO Sarah Friar said the company’s $3 billion annualized advertising run rate came from a single day: Cyber Monday. Speaking at Axios’s AI+ Summit on December 3, 2026, she explicitly warned that the figure should not be oversold and would take time to become a steady pace. That qualification changes how readers should interpret the number. OpenAI was describing the annual equivalent of one strong day of advertising sales, not reporting $3 billion in advertising revenue already earned, a contracted recurring revenue base, or a forecast for the next year.",
+      "author": "Jim Clyde Monge",
+      "date": "2026-12-09",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 54,
-      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
-      "image": "/images/feed/feed-0d7fc8802215.jpg",
-      "source": "The Verge",
-      "isLive": true
-    },
-    {
-      "id": "feed-2ef54d9b8f21",
-      "title": "30 fps to 60 fps with FFmpeg: fps=60 doesn't make it smoother (and how to prove it)",
-      "excerpt": "\"Convert it to 60 fps\" is a common request, and the common answer is -vf fps=60 or -r 60. Both produce a valid 60 fps file. Neither makes motion any smoother. Here's what each FFmpeg method actually d…",
-      "body": "\"Convert it to 60 fps\" is a common request, and the common answer is -vf fps=60 or -r 60 . Both produce a valid 60 fps file. Neither makes motion any smoother. Here's what each FFmpeg method actually does, measured on a 4-second 1280×720 clip at 30 fps (120 frames) with FFmpeg 9.0 on a 20-thread desktop CPU. The three methods Method Command Time Output frames Duplicate -vf fps=60 1.4 s 240 Duplicate -r 60 (output option) 1.3 s 240 Blend -vf framerate=fps=60 1.6 s 240 Motion interpolation -vf minterpolate=fps=60:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1 76.8 s 237 All encoded with -c:v libx264 -crf 18 -preset veryfast .",
-      "author": "Rakim",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 43,
-      "url": "https://dev.to/aivideogt/30-fps-to-60-fps-with-ffmpeg-fps60-doesnt-make-it-smoother-and-how-to-prove-it-g08",
-      "image": "/images/feed/feed-2ef54d9b8f21.webp",
+      "xpReward": 52,
+      "url": "https://dev.to/jimclydegm/openais-3b-ad-run-rate-came-from-cyber-monday-32ed",
+      "image": "/images/feed/feed-1c19cdefacfa.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-a7121dd21f32",
-      "title": "Red Hat AI 3.6 Puts Autonomous Agents Under Enterprise Control",
-      "excerpt": "Red Hat just gave enterprise AI teams the thing they have been asking for since agents stopped being demos: a way to let agents act without losing control of them. On December 8, 2026, Red Hat announc…",
-      "body": "Red Hat just gave enterprise AI teams the thing they have been asking for since agents stopped being demos: a way to let agents act without losing control of them. On December 8, 2026, Red Hat announced Red Hat AI 3.6, the latest release of its enterprise AI platform. The headline is not a bigger model or a faster inference stack, though there is plenty of that too. It is governance for autonomous agents: sandboxed execution, screened MCP traffic, guardrails baked into model serving, and usage controls that work the same way whether a model runs in your cluster or in someone else's cloud. The release is generally available later this month.",
-      "author": "Paul Lovelace",
-      "date": "2026-12-08",
+      "id": "feed-797ddc262a3b",
+      "title": "MiniMax M4: The 2.74T Model Built Around Scarce Memory",
+      "excerpt": "MiniMax redesigned attention and moved the KV cache onto SSDs so a frontier-scale model could run on Huawei chips with half the HBM of Nvidia's best. MiniMax M4 is a 2.74-trillion-parameter model that…",
+      "body": "MiniMax redesigned attention and moved the KV cache onto SSDs so a frontier-scale model could run on Huawei chips with half the HBM of Nvidia's best. MiniMax M4 is a 2.74-trillion-parameter model that Shanghai-based MiniMax released through its API on December 3, 2026, built so that most of its working memory sits on SSDs instead of scarce high-bandwidth memory (HBM). That design is what lets MiniMax serve it on Huawei's Ascend 950DT, a chip with half the HBM of Nvidia's GB300. The model matters for two reasons. It's the first major model upgrade from a Chinese lab since the latest US chip curbs, as Bloomberg described it, and its architecture is an explicit engineering answer to the memory shortage those curbs create.",
+      "author": "Jim Clyde Monge",
+      "date": "2026-12-09",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 35,
-      "url": "https://dev.to/paullovelace/red-hat-ai-36-puts-autonomous-agents-under-enterprise-control-p2b",
-      "image": "/images/feed/feed-a7121dd21f32.webp",
+      "xpReward": 49,
+      "url": "https://dev.to/jimclydegm/minimax-m4-the-274t-model-built-around-scarce-memory-h9f",
+      "image": "/images/feed/feed-797ddc262a3b.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-b0460c84cbbf",
-      "title": "We Scanned 273 Solana Tokens — 28.2% Still Have Active Mint Authority",
-      "excerpt": "We Scanned 273 Solana Tokens — 28.2% Still Have Active Mint Authority Between 05:10 and 05:20 KST on 9 December we pulled 289 token pages from our own scan list and read the same public fields on ever…",
-      "body": "We Scanned 273 Solana Tokens — 28.2% Still Have Active Mint Authority Between 05:10 and 05:20 KST on 9 December we pulled 289 token pages from our own scan list and read the same public fields on every one: mint and freeze authority from the token's public report, holder distribution grouped by owner wallet, pairs and 24-hour volume from the DEX data source. Sixteen symbols came out before any median was calculated — six stablecoins, three wrapped majors, three liquid-staking receipts, four large caps — leaving a sample of 273. Then we counted, and published the counts with the denominator beside each one.",
-      "author": "AutoCat",
-      "date": "2026-12-08",
+      "id": "feed-860ea534bbcb",
+      "title": "Just ship it is not a plan",
+      "excerpt": "Most systems don't fail because the code is bad. They fail because someone in a meeting said \"just ship it\" and everyone nodded like that was a plan. Shipping is not a strategy. Testing, rollback, and…",
+      "body": "Most systems don't fail because the code is bad. They fail because someone in a meeting said \"just ship it\" and everyone nodded like that was a plan. Shipping is not a strategy. Testing, rollback, and — a development drawing significant attention in the software development and engineering space.\n\nThis report, published by Dev.to, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Software. As the situation continues to evolve, professionals and enthusiasts in the software development and engineering field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Dev.to using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Joshua Wilson Ayogu",
+      "date": "2026-12-09",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 33,
-      "url": "https://dev.to/autocatsol/we-scanned-273-solana-tokens-282-still-have-active-mint-authority-35fc",
-      "image": "/images/feed/feed-b0460c84cbbf.webp",
+      "xpReward": 39,
+      "url": "https://dev.to/lex_luthorr/just-ship-it-is-not-a-plan-1pf",
+      "image": "/images/feed/feed-860ea534bbcb.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-f3df8908eb20",
-      "title": "Rust Intelligence 0.3.26 fixes navigation for out-of-package Rust modules",
-      "excerpt": "A Rust module can live outside the Cargo package that compiles it. When a crate includes it with #[path], Rust Intelligence now routes navigation to the crate that actually compiled the file. In one m…",
-      "body": "A Rust module can live outside the Cargo package that compiles it. When a crate includes it with #[path] , Rust Intelligence now routes navigation to the crate that actually compiled the file. In one measured workspace with this layout, 289 more of 1,265 identifiers across eight files answered go-to-definition requests. This fix shipped in 0.3.24 and is included in 0.3.26. 0.3.24 release Indexing in Zed When Cargo is compiling during indexing, Zed can show the progress percentage, completed units and crates being built. If an index fails, the status reports the underlying Cargo, rustc or Rust Intelligence error. For a compile error, it includes the source location when available. 0.3.23 progress · 0.3.22 errors A reindex no longer crashes the language server that reads the index.",
-      "author": "Alexander Panasenko",
-      "date": "2026-12-08",
+      "id": "feed-ba94833027c1",
+      "title": "Skapi at AI x SOFTWAVE 2026: three days at COEX with AI agents, a fishing lake and DDBD",
+      "excerpt": "Skapi at AI x SOFTWAVE 2026: three days at COEX with AI agents, a fishing lake and DDBD From December 2 to 4, 2026, the Skapi team was at AI x SOFTWAVE 2026, the 11th Korea Software Fair, in Hall A of…",
+      "body": "Skapi at AI x SOFTWAVE 2026: three days at COEX with AI agents, a fishing lake and DDBD From December 2 to 4, 2026 , the Skapi team was at AI x SOFTWAVE 2026 , the 11th Korea Software Fair, in Hall A of COEX in Seoul. The theme this year was \"Innovation for New Era\", and we were grateful to have the opportunity to exhibit Skapi at booth E15 for all three days. We came with three things to show: how an AI agent can build and run a full web application on Skapi, a little lakeside game where visitors could fish out a free Skapi plan, and DDBD , the database that runs underneath Skapi and keeps AI agents from leaking data they should never see. At the booth Developers, startups and IT teams from companies and public institutions kept coming to the booth all three days.",
+      "author": "Skapi",
+      "date": "2026-12-09",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 37,
-      "url": "https://dev.to/alex09x/rust-intelligence-0326-fixes-navigation-for-out-of-package-rust-modules-1caf",
-      "image": "/images/feed/feed-f3df8908eb20.webp",
+      "xpReward": 41,
+      "url": "https://dev.to/skapi_api/skapi-at-ai-x-softwave-2026-three-days-at-coex-with-ai-agents-a-fishing-lake-and-ddbd-539p",
+      "image": "/images/feed/feed-ba94833027c1.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-fa97a9bffabf",
-      "title": "I built a quiz that tells you what you're worth (in euros)",
-      "excerpt": "I kept hearing \"you can't put a price on a person\". So I made a little website that does exactly that, for fun. Ton Vrai Prix is a free quiz that asks you 30 questions about yourself: your habits, you…",
-      "body": "I kept hearing \"you can't put a price on a person\". So I made a little website that does exactly that, for fun. Ton Vrai Prix is a free quiz that asks you 30 questions about yourself: your habits, your choices, your vibe. Halfway through, two small mini-games break the rhythm. At the end it calculates your fictitious worth in euros, delivered with a deliberately harsh and slightly mocking verdict. No account, no email, nothing to install. It runs in the browser and speaks French, English and Danish. A few technical notes for the curious: Plain HTML/CSS/JS, no framework, the whole thing is self-contained. Each playthrough gets a random theme (Earth, Ocean, Volcano...), so the quiz never looks the same twice. There's a leaderboard if you want to compare your price with everyone else's.",
-      "author": "Danny",
-      "date": "2026-12-08",
+      "id": "feed-d3270b2a6ed5",
+      "title": "I said one heartbeat replaced 104 cron jobs. The handover file says 33.",
+      "excerpt": "Every cron job you retire is a promise that something else picked up the work. That promise is easy to make in a docstring and hard to keep in a scheduler. This is a post about checking. OpenAmer — a…",
+      "body": "Every cron job you retire is a promise that something else picked up the work. That promise is easy to make in a docstring and hard to keep in a scheduler. This is a post about checking. OpenAmer — a self-hosted agent for Windows — runs fourteen subsystems from a single in-process heartbeat instead of one cron entry per loop. The subsystems are the usual suspects: learning , cognition , meta , swarm , darwin , security , senses , infra , system , si_core , a2a , a2a_server , desktop , outreach . Each has its own cadence, from five minutes ( infra , system ) to a full day ( desktop ). The pitch for this design is easy to write: \"\"\" ASI Heartbeat — central subsystem that drives all 10 subsystem pulses. Replaces 104 separate cron jobs with a single heartbeat with 10 subsystem modules.",
+      "author": "openamer",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 48,
+      "url": "https://dev.to/openamer/i-said-one-heartbeat-replaced-104-cron-jobs-the-handover-file-says-33-2hk4",
+      "image": "/images/feed/feed-d3270b2a6ed5.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-b073d56714b3",
+      "title": "I'm actually tired of talking about technology now that AI has taken over everything, but the technology created by AI doesn't feel good. I want to talk about the Operating System Procedures that underpin all our applications. Anyone interested in sharing",
+      "excerpt": "I'm actually tired of talking about technology now that AI has taken over everything, but the technology created by AI doesn't feel good. I want to talk about the Operating System Procedures that unde…",
+      "body": "I'm actually tired of talking about technology now that AI has taken over everything, but the technology created by AI doesn't feel good. I want to talk about the Operating System Procedures that unde — a development drawing significant attention in the software development and engineering space.\n\nThis report, published by Dev.to, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Software. As the situation continues to evolve, professionals and enthusiasts in the software development and engineering field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Dev.to using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "restroika",
+      "date": "2026-12-09",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": false,
-      "xpReward": 45,
-      "url": "https://dev.to/tonvraiprix/i-built-a-quiz-that-tells-you-what-youre-worth-in-euros-3no",
-      "image": "/images/feed/feed-fa97a9bffabf.webp",
+      "xpReward": 40,
+      "url": "https://dev.to/restroika/im-actually-tired-of-talking-about-technology-now-that-ai-has-taken-over-everything-but-the-4nbo",
+      "image": "/images/feed/feed-b073d56714b3.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-38afe93a05eb",
-      "title": "Stranger Than Heaven’s Musical Management Sim Is What I’m Most Excited About",
-      "excerpt": "Cabaret 2.0",
-      "body": "Cabaret 2.0\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Rebekah Valentine",
+      "id": "feed-a3a504c09823",
+      "title": "YouTube’s likeness detection is coming to the mobile app, and anyone can use it",
+      "excerpt": "YouTube is making it easier to find and remove AI deepfakes of your face.",
+      "body": "TL;DR YouTube has expanded likeness detection for AI deepfakes to its Android and iPhone apps. You can set it up, receive alerts, and submit removal requests straight from the app. It’s available to all signed-in users, even if you don’t have a YouTube channel. AI-generated videos have gotten good enough that someone can put your face on a video you never recorded. Worse still, you’d probably only find out when a friend sends you a link to the video. YouTube has been trying to get ahead of that problem with its likeness detection tool, which it initially rolled out for celebrities, journalists, and politicians . The catch is that it has been tied to YouTube Studio on a computer, which isn’t where most people use YouTube. That’s finally changing.",
+      "author": "Akshay Gangwar",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://www.androidauthority.com/youtube-expands-likeness-detection-mobile-all-users-3744338/",
+      "image": "/images/feed/feed-a3a504c09823.jpg",
+      "source": "Android Authority",
+      "isLive": true
+    },
+    {
+      "id": "feed-ad02678ea0ee",
+      "title": "Google Nest Doorbells are going offline due to ‘extreme temperatures’ in mild weather",
+      "excerpt": "Even temperatures in the 60s are triggering warnings.",
+      "body": "TL;DR Google Nest Doorbell owners are reporting extreme temperature warnings and unexpected shutdowns in mild weather. Similar complaints surfaced in 2024 and 2025, with several owners linking the issue to migrating to Google Home. Restarting affected doorbells often provides only temporary relief, and the underlying cause remains unclear. You’d think a video doorbell designed to spend its entire life outdoors could handle a little sweater weather. But as winter approaches and Google prepares to retire the Nest app , some Nest Doorbell owners are finding that even temperatures in the 60s are apparently too “extreme” for their devices to stay online. Stranger still, this isn’t the first time we’ve seen complaints like these surface around this time of year.",
+      "author": "Hillary Keverenge",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://www.androidauthority.com/google-nest-doorbell-extreme-temperature-offline-3744287/",
+      "image": "/images/feed/feed-ad02678ea0ee.jpg",
+      "source": "Android Authority",
+      "isLive": true
+    },
+    {
+      "id": "feed-cc2d43fc223f",
+      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Claude. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "goloroden",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Claude"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.anthropic.com/legal/aup",
+      "image": "/images/feed/feed-cc2d43fc223f.jpg",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-14f73e1e40e5",
+      "title": "Lenovo’s wild rotating-screen laptop may be going from concept to store shelves",
+      "excerpt": "Portrait mode could be great for reading and coding.",
+      "body": "TL;DR Lenovo’s ThinkBook VertiFlex concept is reportedly becoming a real laptop called the ThinkBook 14 VertiFlex. It has a 14-inch OLED touchscreen and an Intel Core Ultra Series 4 processor. Lenovo could announce it at its Tech World event at CES 2027 on January 6. Laptops have largely stayed the same for years, but Lenovo has been experimenting with exciting concept designs lately. The company showed off a laptop with a physically rotating screen at IFA 2025 , and it looks like it’s finally turning that concept into an actual product you can buy. Marketing material allegedly obtained by Windows Latest shows the Lenovo ThinkBook 14 VertiFlex, a production version of the aforementioned concept with a 14-inch OLED touchscreen.",
+      "author": "Akshay Gangwar",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Laptop"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://www.androidauthority.com/lenovo-rotating-screen-laptop-production-3744301/",
+      "image": "/images/feed/feed-14f73e1e40e5.jpg",
+      "source": "Android Authority",
+      "isLive": true
+    },
+    {
+      "id": "feed-3e3ffec1c6ed",
+      "title": "A new Galaxy S26 variant is here, but only for the military",
+      "excerpt": "This phone is based on the Galaxy S26 Enterprise Edition but packs a variety of tweaks for military usage.",
+      "body": "Credit: Samsung TL;DR Samsung has announced the Galaxy S26 Defence Edition smartphone. The device has military-related tweaks like an improved dark mode, tactical radio support, and an enhanced flight mode. The new Galaxy S26 variant is only available via “accredited defence system integrators.” Samsung launched the Galaxy S26 series almost a year ago, but it turns out the company has another variant up its sleeves for a very specific audience. Say hello to the Galaxy S26 Defence Edition. Samsung has announced the Galaxy S26 Defence Edition on its Swedish Newsroom (h/t: Notebook Check ), and this phone unsurprisingly isn’t meant for consumers.",
+      "author": "Hadlee Simons",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Galaxy S"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://www.androidauthority.com/samsung-galaxy-s26-defence-edition-3744288/",
+      "image": "/images/feed/feed-3e3ffec1c6ed.jpg",
+      "source": "Android Authority",
+      "isLive": true
+    },
+    {
+      "id": "feed-8344717b0751",
+      "title": "HP Coupon Codes and Deals December 2026",
+      "excerpt": "Save up to 60%, plus an extra 20% with HP promo codes for laptops, printers, PCs, and more tech.",
+      "body": "Save up to 60%, plus an extra 20% with HP promo codes for laptops, printers, PCs, and more tech.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Luke Larsen",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.wired.com/story/hp-coupon-code/",
+      "image": "/images/feed/feed-8344717b0751.png",
+      "source": "Wired",
+      "isLive": true
+    },
+    {
+      "id": "feed-3b37940cd0c2",
+      "title": "Here’s a good look at the Moto G Power 2027 and its updated camera island",
+      "excerpt": "Another battery powerhouse from Motorola is gearing up for launch.",
+      "body": "TL;DR The Moto G Power 2027 has appeared in a certification database, giving us a decent look at the device’s front and back panels. While the front appears largely the same as the predecessor, the rear features some design tweaks, especially on the camera island. Although we’re getting a good glimpse at the phone itself, the Moto G Power 2027’s hardware specs remain under wraps. It’s been nearly a year since the Moto G Power 2026 launched, and we’re now getting a decent look at its likely successor, thanks to an independent certification database. Motorola has released phones under the “Power” branding for a few years now, marketed as devices that offer better battery backup than their contemporaries, and the 2027 variant may not be far away.",
+      "author": "Chethan Rao",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://www.androidauthority.com/motorola-moto-g-power-2027-certification-3744277/",
+      "image": "/images/feed/feed-3b37940cd0c2.jpg",
+      "source": "Android Authority",
+      "isLive": true
+    },
+    {
+      "id": "feed-2781d0f39dbd",
+      "title": "Waymo Announces Huge Robotaxi Expansion",
+      "excerpt": "Waymo was growing quite quickly in most of 2026, but then seemingly got slowed down a bit by some challenges Waymo robotaxis were having on highways. Whatever the reason(s), the company is now going i…",
+      "body": "Waymo was growing quite quickly in most of 2026, but then seemingly got slowed down a bit by some challenges Waymo robotaxis were having on highways. Whatever the reason(s), the company is now going in the other direction again and has significant expansion plans for the holiday season. &#8220;As holiday ... [continued] The post Waymo Announces Huge Robotaxi Expansion appeared first on CleanTechnica .",
+      "author": "Z. S.",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://cleantechnica.com/2026/12/09/waymo-announces-huge-robotaxi-expansion/",
+      "image": "/images/feed/feed-2781d0f39dbd.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-226cf7f549d9",
+      "title": "Google Photos could soon handle your photo cleanup on a schedule",
+      "excerpt": "If this works well, it could make Ask Photos seriously useful.",
+      "body": "TL;DR Google Photos could soon let users schedule recurring tasks with Ask Photos. The feature is tentatively named “Scheduled tasks” and it could support hourly, daily, weekly, and monthly schedules, along with custom intervals. Google could also be preparing a dedicated settings section to manage scheduled tasks. Google Photos could soon make Ask Photos a lot more useful by letting you schedule recurring tasks. While digging through Google Photos version 8.4.0.1038368332, we found new strings pointing to a “Scheduled tasks” feature that could allow Gemini-powered Ask Photos to handle repetitive photo management tasks automatically. Here’s how it would work. APK teardown: This reporting is based on work-in-progress code. These features may not ship.",
+      "author": "Adamya Sharma",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.androidauthority.com/google-photos-ask-photos-scheduled-tasks-3744280/",
+      "image": "/images/feed/feed-226cf7f549d9.jpg",
+      "source": "Android Authority",
+      "isLive": true
+    },
+    {
+      "id": "feed-e8860a72de78",
+      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "excerpt": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a dif…",
+      "body": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video ESA/Gaia/DPAC; Acknowledgement: Patryk Kropacz (Adam Mickiewicz University, Poznań), Lukasz Wyrzykowski (Astronomical Observatory, University of Warsaw, Poland/NCBJ, Warsaw, Poland) Gaia Discovers Thousands of Potential Exoplanets Explanation: Has someone strung up holiday lights across the Milky Way?",
+      "author": "NASA Breaking News",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "image": "/images/feed/feed-e8860a72de78.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-45c57325d185",
+      "title": "Hunting for Hidden Fires in the Amazon",
+      "excerpt": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+      "body": "Earth Observatory Science Earth Observatory Hunting for Hidden Fires in… Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat &#038; Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow &#038; Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search October 7, 2026 October 23, 2026 Fires spread rapidly southeast of Santarém, Brazil, between October 7, 2026 (left) and October 23, 2026 (right), as seen in these false-color images captured by the OLI (Operational Land Imager) on Landsat 9.",
+      "author": "NASA Breaking News",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "image": "/images/feed/feed-45c57325d185.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-45946d6f9cdb",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "excerpt": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryp…",
+      "body": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Anthropic",
+        "Claude"
+      ],
+      "featured": false,
+      "xpReward": 37,
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "image": "/images/feed/feed-45946d6f9cdb.png",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-e02a9080306a",
+      "title": "Western OEMs Are Most Of China’s Overcapacity Problem",
+      "excerpt": "Earlier today, I watched a Mobility Global webinar hosted by Automotive News on “China’s Automotive Advantage: The New Competitive Landscape.” There were a number of interesting insights, perspectives…",
+      "body": "Earlier today, I watched a Mobility Global webinar hosted by Automotive News on “China&#8217;s Automotive Advantage: The New Competitive Landscape.” There were a number of interesting insights, perspectives and projections. However, the most surprising chart was on overcapacity. Over 60% of China’s overall automotive overcapacity problem comes from “Western OEMs.” ... [continued] The post Western OEMs Are Most Of China’s Overcapacity Problem appeared first on CleanTechnica .",
+      "author": "Larry Evans",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://cleantechnica.com/2026/12/08/western-oems-are-most-of-chinas-overcapacity-problem/",
+      "image": "/images/feed/feed-e02a9080306a.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-5316eb164214",
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "excerpt": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the…",
+      "body": "Explore This Section Perseverance Home Mission Overview Rover Components Mars Rock Samples Where is Perseverance? Ingenuity Mars Helicopter Mission Updates Science Overview Objectives Instruments Highlights Exploration Goals News and Features Multimedia Perseverance Raw Images Images Videos Audio More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home 2 min read Perseverance Update: When Hearing Hoofbeats, Think… Zebras NASA’s Mars Perseverance rover acquired this image of the “Montrose Pass” target rock in the “Arathusa” outcrop, using the SuperCam Remote Micro-Imager, a close-up color camera located at the top of the rover’s mast.",
+      "author": "NASA Breaking News",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "image": "/images/feed/feed-5316eb164214.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-29b2f1680f21",
+      "title": "Save 25% Off SCUF's Valor Pro Wireless TMR Pro-Grade Gaming Controller for PC and Xbox",
+      "excerpt": "There aren't many better gifts for the hardcore gamer than an endgame controller.",
+      "body": "Few gifts will make the hardcore gamer in your life squeal with joy more than a customized endgame controller. If you&#39;re deep into the esports scene, you&#39;re likely already familiar with the SCUF Gaming. Just in time for the holiday season, SCUF is offering its premium Valor Pro wireless TMR controller in any one of the standard (solid) colors for $142.49 by applying a 25% off coupon code &quot; IGN25 &quot;. The more unique designs are also on sale for $159.99 with automatic discounts (the code doesn&#39;t apply). The Valor Pro is one of the best performance gaming controllers on the market. The VALOR PRO Wireless Is SCUF&#39;s Best Xbox and PC Controller The Valor Pro Wireless TMR is SCUF&#39;s top-of-the-line controller for Xbox and PC.",
+      "author": "Eric Song",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Xbox",
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://www.ign.com/articles/scuf-valor-pro-gaming-controller-deal-december-2026",
+      "image": "/images/feed/feed-29b2f1680f21.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-dece0193208b",
+      "title": "Maybe GM Is Right About Those Manganese-Rich EV Batteries After All",
+      "excerpt": "Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About T…",
+      "body": "Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About T — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by CleanTechnica, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ev. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to CleanTechnica using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Tina Casey",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Ev"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
+      "image": "/images/feed/feed-dece0193208b.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-6bc429599d56",
+      "title": "Lucid Shared A Bunch Of Details About Its Model Y Rival's Batteries And Motors. Here's What's New",
+      "excerpt": "The platform powering the upcoming Lucid Cosmos and Earth will support LFP cells and a new motor layout for the EV startup.",
+      "body": "The platform powering the upcoming Lucid Cosmos and Earth will support LFP cells and a new motor layout for the EV startup.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "InsideEVs",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://insideevs.com/news/818131/lucid-cosmos-earth-midsize-platform-battery-motors-details/",
+      "image": "/images/feed/feed-6bc429599d56.jpg",
+      "source": "InsideEVs",
+      "isLive": true
+    },
+    {
+      "id": "feed-006cd6e03f48",
+      "title": "Ex-DC Studios Boss James Gunn Reportedly Attempted to Merge Robert Pattinson's Batman into His DC Universe, Upsetting Matt Reeves",
+      "excerpt": "The Batman director Matt Reeves reportedly had tensions with ex-DC Studios boss James Gunn and Peter Safran over using Robert Pattinson in the DCU.",
+      "body": "The Batman director Matt Reeves reportedly had tensions with ex-DC Studios boss James Gunn and Peter Safran over using Robert Pattinson in the DCU. A new article from The Hollywood Reporter alleges that there was an attempt to merge Reeves&#39; Batman universe with Gunn&#39;s DCU, but it led to conflict; Gunn and Safran reportedly weren&#39;t keen to share other DC characters with Reeves (it&#39;s unclear which ones) and contemplated putting Pattinson&#39;s Batman into the DCU. The disagreement even derailed some of Reeves&#39; other planned Batman and DC projects. This apparently turned into a &quot;tug-of-war&quot; situation, and upset Reeves to the point of him choosing not to renew a first-look deal he had with Warner Bros.",
+      "author": "Cade Onder",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://www.ign.com/articles/ex-dc-studios-boss-james-gunn-reportedly-attempted-to-merge-robert-pattinsons-batman-into-his-dc-universe-upsetting-matt-reeves",
+      "image": "/images/feed/feed-006cd6e03f48.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-6f0e5ada0387",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "excerpt": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attacker…",
+      "body": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes. Shutterstock.com: @awstoys. The closing Patch Tuesday for 2026 addressed at least 1,326 vulnerabilities, including 105 Microsoft rated &#8220;critical,&#8221; meaning attackers can exploit them to seize remote control over a vulnerable system with little or no help from users. Microsoft disclosed on Sunday, December 6 that attackers are exploiting a cross-site scripting bug in Outlook Web Access ( CVE-2026-145693 ).",
+      "author": "BrianKrebs",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Zero-day"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "image": "/images/topics/topic-cybersecurity.png",
+      "source": "Krebs on Security",
+      "isLive": true
+    },
+    {
+      "id": "feed-51a4dfda39d2",
+      "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
+      "excerpt": "Get two years for 70% off.",
+      "body": "Editor&#39;s Note: This article is sponsored by Proton VPN. Proton has built a solid reputation for itself around the privacy it provides for its customers, and that’s just what you want from a VPN provider. You want to know your internet traffic will remain secure from end to end. Proton VPN has offered this for years, and it’s a big part of what has made it IGN’s top-ranked VPN service . For the holiday season, Proton is making its service all the more affordable with a huge discount on 2-year plans. While normally you could get Proton VPN Plus for $9.99/month, this Black Friday deal comes out to just $2.99/month for a 24-month subscription . That’s $72 in total to secure your traffic for two years.",
+      "author": "Eric Song",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
+      "image": "/images/feed/feed-51a4dfda39d2.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-a5ba5acc1f37",
+      "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+      "excerpt": "Tesla has lost the executive in charge of its in-house 4680 battery cells, the same cells the company says it needs more of to build more cars. Bloomberg reported Monday that Bonne Eggleston, Tesla’s…",
+      "body": "Tesla has lost the executive in charge of its in-house 4680 battery cells, the same cells the company says it needs more of to build more cars. Bloomberg reported Monday that Bonne Eggleston, Tesla’s vice president of 4680 batteries, quietly left roughly a month ago, citing people familiar with the matter. Neither Eggleston nor Tesla commented on the report. more…",
+      "author": "Fred Lambert",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Tesla",
+        "Vehicle"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+      "image": "/images/feed/feed-a5ba5acc1f37.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-f74892cee100",
+      "title": "REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar & Storage Drive 76% of 2026 Grid Capacity Additions",
+      "excerpt": "Recently passed bipartisan permitting reform will reduce development delays, put downward pressure on electricity prices and accelerate deployment WASHINGTON, D.C. — The United States surpassed 300 gi…",
+      "body": "Recently passed bipartisan permitting reform will reduce development delays, put downward pressure on electricity prices and accelerate deployment WASHINGTON, D.C. — The United States surpassed 300 gigawatts direct current (GWdc) of cumulative solar capacity in Q3 2026, marking a major milestone for the nation’s fastest-growing source of new electricity generation ... [continued] The post REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar &#038; Storage Drive 76% of 2026 Grid Capacity Additions appeared first on CleanTechnica .",
+      "author": "Press Release",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
+      "image": "/images/feed/feed-f74892cee100.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-9f27a2799164",
+      "title": "The Batman Director Matt Reeves Signs New Deal With Warner Bros. Following DC Studios Tensions",
+      "excerpt": "Matt Reeves has signed a new deal to work with Warner Bros. following fears that his Batman trilogy would be abruptly canceled.",
+      "body": "Matt Reeves has signed a new deal to work with Warner Bros. following fears that his Batman trilogy would be abruptly canceled. As revealed by The Hollywood Reporter , Reeves has signed a three-year first-look deal between the studio and his production company, 6th &amp; Idaho. He had a deal with WB previously, but opted not to renew it in 2025 amid tensions with DC Studios. Reeves shared his excitement in a statement to the outlet. “I’m thrilled to be coming back home to Warner Bros.,” said Reeves. “I look forward to expanding our relationship across the studio and building more under this new management.",
+      "author": "Cade Onder",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://www.ign.com/articles/the-batman-director-matt-reeves-signs-new-deal-with-warner-bros-following-dc-studios-tensions",
+      "image": "/images/feed/feed-9f27a2799164.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-3c4afffd3a58",
+      "title": "Environmental Advocates Renew Support for Offshore Wind as America’s First Offshore Wind Project Reaches a Decade of Power",
+      "excerpt": "WASHINGTON, D.C. — Environmental advocates across the country are celebrating a momentous milestone in the fight against climate change and carbon-polluting fossil fuels — 10 years of offshore wind en…",
+      "body": "WASHINGTON, D.C. — Environmental advocates across the country are celebrating a momentous milestone in the fight against climate change and carbon-polluting fossil fuels — 10 years of offshore wind energy providing American communities with clean, affordable, and reliable power. December 12 marks a decade since America’s first offshore wind project ... [continued] The post Environmental Advocates Renew Support for Offshore Wind as America’s First Offshore Wind Project Reaches a Decade of Power appeared first on CleanTechnica .",
+      "author": "Sierra Club",
+      "date": "2026-12-09",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://cleantechnica.com/2026/12/08/environmental-advocates-renew-support-for-offshore-wind-as-americas-first-offshore-wind-project-reaches-a-decade-of-power/",
+      "image": "/images/feed/feed-3c4afffd3a58.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-a56f9bbc0054",
+      "title": "Amazon Has a Six-pack of Super Mario Hallmark Ornaments On Sale Before Christmas",
+      "excerpt": "Amazon Has a Six-pack of Super Mario Hallmark Ornaments On Sale Before Christmas",
+      "body": "With the winter holidays fast approaching, it&#39;s about time to start putting up your Christmas tree (mine&#39;s been up since November 1, sue me). If you&#39;re like me and enjoy expressing the love you have for your hobbies, odds are you have a few nerdy holiday ornaments already at the ready. But if you&#39;re still looking, Amazon has a six-pack of Super Mario-themed Hallmark miniature ornaments available for $12.73, 15% off the sticker price. You&#39;ll get a collection of six miniature ornaments in one package, and they all come nested in a plastic molding perfect for when you store it away for the rest of the year.",
+      "author": "Myles Obenza",
       "date": "2026-12-08",
       "readTime": "2 min",
       "section": "gaming",
@@ -147,10 +606,106 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 36,
-      "url": "https://kotaku.com/like-a-dragon-but-stranger-than-heavens-musical-management-sim-2001006249",
-      "image": "/images/feed/feed-38afe93a05eb.jpg",
-      "source": "Kotaku",
+      "xpReward": 37,
+      "url": "https://www.ign.com/articles/amazon-has-a-six-pack-of-super-mario-hallmark-ornaments-on-sale-before-christmas-2026",
+      "image": "/images/feed/feed-a56f9bbc0054.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-689db8998ac3",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "excerpt": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "body": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Spacex. As the situation continues to evolve, professionals and enthusiasts in the space exploration and astronomy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Tim Fernholz, Kirsten Korosec",
+      "date": "2026-12-08",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Spacex"
+      ],
+      "featured": false,
+      "xpReward": 37,
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675",
+      "source": "TechCrunch",
+      "isLive": true
+    },
+    {
+      "id": "feed-2e96dd535dfd",
+      "title": "Jordan Peele's Next Movie Is Finally Preparing to Enter Production After Years of Delays",
+      "excerpt": "Jordan Peele's next movie is finally preparing to begin filming, according to a new report.",
+      "body": "Jordan Peele&#39;s next film is finally getting ready to start filming, according to a new report. Deadline claims that Peele is finally ready to go on his next movie, which has been in development for a number of years now. It will begin shooting in New York City next summer, though plot details are currently under wraps. It&#39;s been delayed two times already , even being outright removed from Universal&#39;s release slate, which prompted concerns that the project was canceled. It currently has no title, but will reportedly be a thriller following three women in their 20s. It&#39;s also expected to be a highly desired project once casting begins. Presumably, we&#39;ll start hearing names for the cast by springtime, if not sooner.",
+      "author": "Cade Onder",
+      "date": "2026-12-08",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://www.ign.com/articles/jordan-peeles-next-movie-is-finally-preparing-to-enter-production-after-years-of-delays",
+      "image": "/images/feed/feed-2e96dd535dfd.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-8f312ff09655",
+      "title": "This LEGO Designer Is Making His Own Lord of the Rings Advent Calendar With 24 Mini-Builds",
+      "excerpt": "The Lord of the Rings has somehow never made the cut for a LEGO advent calendar, but one particularly inspired builder has taken it upon themselves to change that. Here's how Jonas Kramm is adapting t…",
+      "body": "LEGO has been releasing annual advent calendar sets themed around its go-to franchise collaborators since 1998. Somehow, one of the most popular LEGO franchise themes has never made the holiday cut, but one particularly inspired builder has taken it upon themselves to change that. Designer Jonas Kramm is currently unveiling his own LEGO Lord of the Rings advent calendar with daily mini-builds inspired by the Tolkien series. We had the privilege of speaking with Kramm about the LotR project to learn more about how he approaches each build on such a small scale. Kramm, a LEGO inspirer from Germany, came up with the project idea to fill a gap in LEGO’s own inventory.",
+      "author": "Blythe Dujardin",
+      "date": "2026-12-08",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://www.ign.com/articles/fan-made-lego-lord-of-the-rings-advent-calendar-jonas-kramm-exclusive-interview",
+      "image": "/images/feed/feed-8f312ff09655.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-5bb728a277af",
+      "title": "NASA’s Roman Telescope Is Surveying the Cosmos. Here Are the Stunning First Images",
+      "excerpt": "Some of these pictures would’ve taken other space telescopes a month to fully capture.",
+      "body": "Some of these pictures would’ve taken other space telescopes a month to fully capture.\n\nThis report, published by CNET, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Nasa, Telescope. As the situation continues to evolve, professionals and enthusiasts in the space exploration and astronomy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to CNET using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Joe Hindy",
+      "date": "2026-12-08",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Nasa",
+        "Telescope"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.cnet.com/science/space/nancy-roman-grace-space-telescope-first-images/",
+      "image": "/images/feed/feed-5bb728a277af.jpg",
+      "source": "CNET",
+      "isLive": true
+    },
+    {
+      "id": "feed-b13bd65b5540",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "excerpt": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reporte…",
+      "body": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reporte — a development drawing significant attention in the cybersecurity and digital privacy space.\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cybersecurity. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Lawrence Abrams",
+      "date": "2026-12-08",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "image": "/images/feed/feed-b13bd65b5540.jpg",
+      "source": "BleepingComputer",
       "isLive": true
     },
     {
@@ -166,125 +721,10 @@
         "Hacker"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 36,
       "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
       "image": "/images/feed/feed-3eb7286c38de.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-8f26fd27bb8f",
-      "title": "All active Petit Planet codes list",
-      "excerpt": "Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them",
-      "body": "Petit Planet codes make your interstellar life that bit more comfortable with the free stuff they provide. You'll get things like Sea Whistles (one of the game's currency types) and Lucasprouts, another currency you can turn into Sea Whistles, among other things. Petit Planet launched with a handful of active codes, and HoYoverse has a tradition of providing at least a few during every update even well after launch.",
-      "author": "Josh Broadwell",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
-      "image": "/images/feed/feed-8f26fd27bb8f.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-773ecb46123d",
-      "title": "Apple may challenge Google Home with a robotic smart display before the end of 2027",
-      "excerpt": "Apple’s robotic smart display could use a silent motorized arm and cost up to $1,000.",
-      "body": "TL;DR Apple just introduced its HomeView smart display earlier this year, but rumors have long discussed the possibility of a model with a robotic arm. That arm-equipped display sounds like it’s finally on track to actually launch, and could arrive within a year. Big questions about the launch remain, including what Apple could be thinking for pricing. For years now, Apple has been rumored to be working on some sort of robotic smart display for your home, and now a new report claims that it’s really starting to come together, with a possible late-2027 release. Over at Bloomberg , Mark Gurman details the latest progress he’s heard about on Apple’s robotic smart display plans.",
-      "author": "Stephen Schenck",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://www.androidauthority.com/apple-robot-arm-smart-display-3744157/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/HomeView-Touch-1-scaled.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-9f3ed0770e61",
-      "title": "Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y",
-      "excerpt": "The 2027 Mitsubishi Eclipse Sportback EV starts at around $40,000, about the same as a Tesla Model Y, but leasing it isn’t cheap. more…",
-      "body": "The 2027 Mitsubishi Eclipse Sportback EV starts at around $40,000, about the same as a Tesla Model Y, but leasing it isn’t cheap. more — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Tesla, Ev. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Peter Johnson",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Tesla",
-        "Ev"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://electrek.co/2026/12/08/mitsubishis-new-ev-more-expensive-lease-than-tesla-model-y/",
-      "image": "/images/feed/feed-9f3ed0770e61.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-29c2009499e8",
-      "title": "Where to find bulletproof cars in GTA 6",
-      "excerpt": "GTA 6's bulletproof cars make it easier to ride out difficult situations. Here's where to find bulletproof cars in GTA 6",
-      "body": "Grand Theft Auto 6 's bulletproof cars sound great on paper, except they're more bullet- resistant . They don't completely stop bullets; it just takes more shots to start causing damage, and the windshield and window glass won't shatter. Still, with the number of gangsters and other miscellaneous riffraff that tend to staff GTA 6 's biggest robbery opportunities, you need as much shielding as you can get while you're trying to escape. There's a small handful of these you can get once you reach chapter 3, though it'll take some work.",
-      "author": "Josh Broadwell",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://www.polygon.com/gta-6-bulletproof-cars-how-to-get/",
-      "image": "/images/feed/feed-29c2009499e8.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-b80960fe8e1a",
-      "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up",
-      "excerpt": "OpenAI has announced Dotmail, giving ChatGPT Dots their own email addresses. The feature lets you send your assistant a task, forward a thread or attachment, or CC it on a conversation without connect…",
-      "body": "OpenAI has announced Dotmail, giving ChatGPT Dots their own email addresses. The feature lets you send your assistant a task, forward a thread or attachment, or CC it on a conversation without connect — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zac Hall",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
-      "image": "/images/feed/feed-b80960fe8e1a.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-8512e67c18af",
-      "title": "The photographer of the Windows XP Bliss wallpaper has died",
-      "excerpt": "Charles O'Rear captured the famous image of Northern California in 1996.",
-      "body": "Charles O'Rear captured the famous image of Northern California in 1996.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Anna Washenko)",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://www.engadget.com/2340266/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died/",
-      "image": "/images/feed/feed-8512e67c18af.jpg",
-      "source": "Engadget",
       "isLive": true
     },
     {
@@ -301,87 +741,29 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 40,
       "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
       "image": "/images/feed/feed-f6444f70dc99.jpg",
       "source": "NASA Breaking News",
       "isLive": true
     },
     {
-      "id": "feed-f37afc80a78d",
-      "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
-      "excerpt": "On Dec. 8, 1990, NASA's Galileo spacecraft flew by Earth on its way to Jupiter. Here's why the gravity boost flyby mattered for the spacecraft.",
-      "body": "On Dec. 8, 1990, NASA's Galileo spacecraft flew by Earth on its way to Jupiter. The Galileo spacecraft was the first probe to study Jupiter and its moons for an extended period of time, and it actually flew by Earth twice on the way there to pick up speed. The second flyby happened 2 years later also on a Dec. 8 (but in 1992). Five years after its launch on Dec. 7, 1995, Galileo arrived at Jupiter . It orbited Jupiter for eight years before NASA sent it on a crash-course into the planet's atmosphere. NASA intentionally destroyed Galileo that way so that it wouldn't run the risk of contaminated any of Jupiter's moons with bacteria from Earth. A view of the Earth and moon as seen by NASA's Galileo spacecraft on Dec. 8, 1990, one of two Earth flybys by the Jupiter-bound spacecraft.",
-      "author": " Hanneke Weitering ",
+      "id": "feed-3e4ddcbaa445",
+      "title": "December 2026 Satellite Puzzler",
+      "excerpt": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "body": "Earth Observatory Earth Earth Observatory Image of the Day EO Explorer Topics All Topics Atmosphere Land Heat &#038; Radiation Life on Earth Human Dimensions Natural Events Oceans Remote Sensing Technology Snow &#038; Ice Water More Content Collections Global Maps World of Change Articles Earth Matters Blog Blue Marble: Next Generation EO Kids Mission: Biomes About About Us Subscribe 🛜 RSS Contact Us Search Every month, NASA Earth Observatory features a puzzling satellite image. The December 2026 puzzler appears above. Your Challenge I dentify the location shown in this satellite image. Share what clues you see, where you think it is, and what makes this place interesting or unique to you. How to Answer Submit your response using this form and select “Puzzler Answer” as the topic.",
+      "author": "NASA Breaking News",
       "date": "2026-12-08",
       "readTime": "2 min",
       "section": "space",
       "tags": [
-        "Nasa",
-        "Space"
+        "Satellite"
       ],
       "featured": false,
-      "xpReward": 34,
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026",
-      "image": "/images/feed/feed-f37afc80a78d.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-6ac055db506a",
-      "title": "AAWireless NEXUS and NANO Android Auto adapters go on sale for $70 each",
-      "excerpt": "Both tiny adapters also bring wireless CarPlay to cars that already support the wired version.",
-      "body": "Credit: AAWireless TL;DR The AAWireless NEXUS and NANO are now on sale for $69.99 each from AAWireless or $74.99 each on Amazon. Both adapters add Wi-Fi 6 and let you use Android Auto or Apple CarPlay wirelessly in cars that support wired connections. Compared with the TWO Plus, the USB-A NANO is around 80% smaller, while the NEXUS is approximately 70% smaller and includes USB-C and USB-A cables. Our own C. Scott Brown called the AAWireless TWO Plus “a nearly perfect product” in his review last year. The little adapter let him use Android Auto or Apple CarPlay wirelessly in his Subaru, and it could even remember which phone should get priority when both were in the car. AAWireless has since come up with two even smaller adapters, the NEXUS and NANO, and both go on general sale today.",
-      "author": "Matt Horne",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 37,
-      "url": "https://www.androidauthority.com/aawireless-nexus-nano-on-sale-3744161/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/AAWireless-NANO-NEXUS.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-557567d22ec9",
-      "title": "There’s Now A Way To Play GTA 6 Without A Game Console",
-      "excerpt": "Xbox Cloud Gaming has brought the biggest release of 2026 to some TVs",
-      "body": "Xbox Cloud Gaming has brought the biggest release of 2026 to some TVs\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Game. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ethan Gach",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://kotaku.com/theres-now-a-way-to-play-gta-6-without-a-game-console-2001006292",
-      "image": "/images/feed/feed-557567d22ec9.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-7bc3e579fb9a",
-      "title": "Download NASA’s beautiful new Roman telescope wallpapers for your Apple devices",
-      "excerpt": "NASA’s newest space telescope delivered never-before-seen images of the universe this week. The best way to celebrate this human achievement is downloading these images as wallpapers for your iPhone,…",
-      "body": "NASA’s newest space telescope delivered never-before-seen images of the universe this week. The best way to celebrate this human achievement is downloading these images as wallpapers for your iPhone, — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zac Hall",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://9to5mac.com/2026/12/08/nasa-roman-wallpapers-iphone-ipad-mac/",
-      "image": "/images/feed/feed-7bc3e579fb9a.jpg",
-      "source": "9to5Mac",
+      "xpReward": 50,
+      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "image": "/images/feed/feed-3e4ddcbaa445.jpg",
+      "source": "NASA Breaking News",
       "isLive": true
     },
     {
@@ -397,107 +779,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 34,
       "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
       "image": "/images/feed/feed-9fb13c3a3ee6.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-d60cc07b6fd3",
-      "title": "PlayStation Officially Sets Final Deadline for Physical Game Discs",
-      "excerpt": "Sony has set a cutoff date for physical game discs production, cementing a digital-only future for 2028 and beyond.",
-      "body": "Earlier this year, Sony Interactive Entertainment announced it would stop making physical game discs for PlayStation console games, citing shifting consumer preferences toward digital media. PlayStation games will go disc-less in 2028, and Sony has now set a cutoff date for publishers to submit orders for physical game production.",
-      "author": "Austin Manchester",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Playstation",
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
-      "image": "/images/feed/feed-d60cc07b6fd3.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-771df4d2e85a",
-      "title": "Firefox expands its free built-in VPN to iOS, no account required",
-      "excerpt": "Mozilla today announced that it has started rolling out its free built-in VPN to Firefox users on iOS, offering 5GB of free VPN browsing per month without requiring an account. Here are the details. m…",
-      "body": "Mozilla today announced that it has started rolling out its free built-in VPN to Firefox users on iOS, offering 5GB of free VPN browsing per month without requiring an account. Here are the details. m — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Marcus Mendes",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/",
-      "image": "/images/feed/feed-771df4d2e85a.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-18aebdbf678e",
-      "title": "Apple Intelligence has 20+ brand new features in iOS 27, here’s the full list",
-      "excerpt": "iOS 27 includes many new features powered by the next generation of Apple Intelligence. Here are 20+ new Apple Intelligence features in iOS 27. more…",
-      "body": "iOS 27 includes many new features powered by the next generation of Apple Intelligence. Here are 20+ new Apple Intelligence features in iOS 27. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ryan Christoffel",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://9to5mac.com/2026/12/08/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list/",
-      "image": "/images/feed/feed-18aebdbf678e.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-5ceaaa01ce1a",
-      "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
-      "excerpt": "Two private American Earth-observing satellites have captured imagery of the interior of China's robotic Shenlong space plane, whose activities are shrouded in secrecy.",
-      "body": "Private American satellites have given us more great off-Earth looks at China's secretive space plane. On Tuesday (Dec. 8), the Colorado-based geospatial intelligence company Vantor released imagery of China's autonomous Shenlong space plane captured by two of its WorldView satellites. Those photos show us something we hadn't seen before: Shenlong's interior, which is visible through the vehicle's open payload bay doors. \"We can see a deployed solar array, a component inside the bay and an area that appears unoccupied,\" Vantor CEO Dan Smoot said in a LinkedIn post on Tuesday . Vantor's WorldView-3 satellite collected this oblique view of China's Shenlong space plane with its payload bay doors open and its solar array extended on Nov. 30, 2026.",
-      "author": " Mike Wall ",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Satellite",
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
-      "image": "/images/feed/feed-5ceaaa01ce1a.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-495f99467ca7",
-      "title": "Is It Just Me Or Does The Fallout Shelter Reality Show Look Kinda Scripted?",
-      "excerpt": "Oh by the way, did you know they made a Fallout Shelter reality competition show?",
-      "body": "Oh by the way, did you know they made a Fallout Shelter reality competition show?\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ash Parrish",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 46,
-      "url": "https://kotaku.com/fallout-shelter-reality-tv-competition-amazon-fallout-bethesda-2001006266",
-      "image": "/images/feed/feed-495f99467ca7.jpg",
-      "source": "Kotaku",
       "isLive": true
     },
     {
@@ -514,7 +799,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 30,
+      "xpReward": 42,
       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "image": "/images/feed/feed-da747770fa09.jpg",
       "source": "The Verge",
@@ -533,87 +818,10 @@
         "Encryption"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 46,
       "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
       "image": "https://techcrunch.com/wp-content/uploads/2020/01/GettyImages-934310080.2020-01-14-16_05_45.gif?resize=1200,674",
       "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-7819c74c549a",
-      "title": "Netflix's New Military Thriller Officially Becomes Massive Streaming Hit Against All Odds",
-      "excerpt": "Jed Mercurio’s Trinity is a Netflix hit, even as critics and audiences tear apart the new military thriller.",
-      "body": "Netflix has a knack for turning questionable TV shows into must-watch binge material . Sometimes, a series doesn't need glowing reviews or awards buzz to get people talking. It just needs a premise intriguing enough to make viewers press play — and enough ridiculous twists to keep them watching.",
-      "author": "Sam Hill",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://www.polygon.com/trinity-netflix-streaming-success-december-2026/",
-      "image": "/images/feed/feed-7819c74c549a.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-aeadb06ae346",
-      "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
-      "excerpt": "Tesla has unveiled its 2026 Holiday Update, and “Full Self-Driving” v15 sits at the top of the list. Older Model 3 and Model Y vehicles with Intel chips also finally get Grok. The package is bigger th…",
-      "body": "Tesla has unveiled its 2026 Holiday Update, and “Full Self-Driving” v15 sits at the top of the list. Older Model 3 and Model Y vehicles with Intel chips also finally get Grok. The package is bigger than last year’s. Beyond the games and Santa Mode, it adds an XL font, touchscreen seat and mirror controls, and a rear display you can switch off entirely. more…",
-      "author": "Fred Lambert",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Tesla"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
-      "image": "/images/feed/feed-aeadb06ae346.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-de71d7a12e0c",
-      "title": "NASA Selects First Vendors for Space Weather Constellation",
-      "excerpt": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and S…",
-      "body": "Credit: NASA The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful effects. “This mission will give us a window into Earth’s interface to space that we’ve never had before,” said Joe Westlake, director, Heliophysics Division, NASA Headquarters in Washington.",
-      "author": "Jennifer M. Dooren",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Nasa",
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-      "image": "/images/feed/feed-de71d7a12e0c.jpg",
-      "source": "NASA Breaking News",
-      "isLive": true
-    },
-    {
-      "id": "feed-b420d960e796",
-      "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
-      "excerpt": "Ripples in space detected last year aren't a probe of the mysterious outer boundary of a black hole, the point of no return called the event horizon, as was previously hoped.",
-      "body": "Bad news for black hole science: Ripples in space detected last year aren't a probe of the mysterious outer boundary of a black hole, the point of no return called the event horizon, as was previously hoped. These ripples in space took the form of the gravitational wave signal GW250114, heard in January 2025 by LIGO (Laser Interferometer Gravitational-Wave Observatory), Virgo, and KAGRA ( Kamioka Gravitational Wave Detector). The signal is believed to originate from two black holes with 32 times the mass of the sun colliding and merging to form a larger black hole.",
-      "author": " Robert Lea ",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons",
-      "image": "/images/feed/feed-b420d960e796.png",
-      "source": "Space.com",
       "isLive": true
     },
     {
@@ -629,87 +837,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 54,
+      "xpReward": 32,
       "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
       "image": "/images/feed/feed-395914c85a1c.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-18147e726b66",
-      "title": "Electric Heavy Trucks Have More Gears Than You Think",
-      "excerpt": "Of 123 current electric heavy-truck configurations surveyed, 74 have documented multi-speed transmissions. Manufacturing and duty cycles explain the variety. The post Electric Heavy Trucks Have More G…",
-      "body": "Of 123 current electric heavy-truck configurations surveyed, 74 have documented multi-speed transmissions. Manufacturing and duty cycles explain the variety. The post Electric Heavy Trucks Have More G — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by CleanTechnica, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to CleanTechnica using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Michael Barnard",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://cleantechnica.com/2026/12/08/electric-heavy-trucks-more-gears-than-you-think/",
-      "image": "/images/feed/feed-18147e726b66.png",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-d3ef35790486",
-      "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
-      "excerpt": "If there's one thing that scientists want you to do when exploring the first images from NASA's new Nancy Grace Roman Space Telescope, it's this: Zoom in!",
-      "body": "If there's one thing that scientists want you to do when exploring the first images from NASA's new Nancy Grace Roman Space Telescope, it's this: Zoom in! Yesterday (Dec. 7), NASA revealed the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union's annual meeting in San Francisco. These seven photos images aren't just spectacular, they're massive, with the largest containing 10 gigapixels (or 10 billion pixels). So, to really appreciate their beauty, mission experts suggest you take a closer look. \"I deeply encourage everyone to spend the time: Zoom in! Start exploring, because you can literally get lost in these images,\" Robert Hurt, a NASA visualization scientist who worked on the extensive processing for the Roman images, told Space.com.",
-      "author": " Chelsea Gohd ",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Telescope",
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
-      "image": "/images/feed/feed-d3ef35790486.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-25eb464644e0",
-      "title": "IONNA brings discounted charging and Plug & Charge to Stellantis EVs",
-      "excerpt": "Stellantis and IONNA are making public EV charging easier and more affordable. A new promotion gives eligible Jeep, Dodge, Ram, and Fiat EV drivers up to 25%in savings at IONNA charging, plus Plug & C…",
-      "body": "Stellantis and IONNA are making public EV charging easier and more affordable. A new promotion gives eligible Jeep, Dodge, Ram, and Fiat EV drivers up to 25%in savings at IONNA charging, plus Plug & C — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Peter Johnson",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs/",
-      "image": "/images/feed/feed-25eb464644e0.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-33ac43c46891",
-      "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
-      "excerpt": "A small space rock that had become a temporary companion of the Earth and moon has slipped free of our planet's gravitational grip after a seven-month-long visit.",
-      "body": "A small space rock that had become a temporary companion of the Earth and moon has slipped free of our planet's gravitational grip after a seven-month-long visit. The small object, designated 2026 QQ8, is about 4 to 8 feet (1.3 to 2.5 meters) across, according to two new studies. Orbital calculations show it was captured by Earth's gravity on April 26 and predicted to have escaped early on Dec. 7, after about 225 days. Earlier analyses expected the visitor to stick around for Christmas. The nature of QQ8 was initially questioned by some, with conjecture that it could be a lingering piece of jettisoned Apollo mission hardware. Two new studies have confirmed it to be a natural object, through detailed astrometric and photometric analyses. Its origins are more murky, however.",
-      "author": " Andrew Jones ",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space",
-      "image": "/images/feed/feed-33ac43c46891.png",
-      "source": "Space.com",
       "isLive": true
     },
     {
@@ -725,7 +856,7 @@
         "Llm"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 42,
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "image": "/images/topics/topic-ai-ml.png",
       "source": "Hacker News",
@@ -744,7 +875,7 @@
         "Security"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 35,
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
       "image": "/images/feed/feed-7648f9f60c7b.jpg",
       "source": "BleepingComputer",
@@ -764,105 +895,10 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 30,
       "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
       "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-9e1b761ad6ac",
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "excerpt": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residen…",
-      "body": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
-      "author": "Ax Sharma",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-      "image": "/images/feed/feed-9e1b761ad6ac.jpg",
-      "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-3283e990dd4e",
-      "title": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
-      "excerpt": "Microsoft’s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
-      "body": "Microsoft’s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.\n\nThis report, published by ZDNet, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Exploit. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to ZDNet using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Alison DeNisco Rayome",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Exploit"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
-      "image": "/images/feed/feed-3283e990dd4e.jpg",
-      "source": "ZDNet",
-      "isLive": true
-    },
-    {
-      "id": "feed-90816d93df56",
-      "title": "T&E and 10+ Industry Stakeholders Ask EU Ministers to Use the ETS Revision to Boost Europe’s E-fuel Market",
-      "excerpt": "Dear Member States, The Commission’s proposal for the ETS revision aims to turn the ETS into an “engine for innovation and investment”. Beyond acting as a pricing mechanism for polluters, the ETS can…",
-      "body": "Dear Member States, The Commission&#8217;s proposal for the ETS revision aims to turn the ETS into an “engine for innovation and investment”. Beyond acting as a pricing mechanism for polluters, the ETS can be used as a powerful industrial policy tool to support decarbonisation investments into aviation and maritime e-fuels. ... [continued] The post T&#038;E and 10+ Industry Stakeholders Ask EU Ministers to Use the ETS Revision to Boost Europe&#8217;s E-fuel Market appeared first on CleanTechnica .",
-      "author": "Transport &#38; Environment (T&#38;E)",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://cleantechnica.com/2026/12/08/te-and-10-industry-stakeholders-ask-eu-ministers-to-use-the-ets-revision-to-boost-europes-e-fuel-market/",
-      "image": "/images/feed/feed-90816d93df56.png",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-4fa2b0035c61",
-      "title": "EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectric e-bikes up to $822 off, Segway, more",
-      "excerpt": "We’ve got another round of December Holiday Green Deals today, starting with the freshly launched EcoFlow Christmas power station sale that is seeing many continuing Black Friday deals, like the TITAN…",
-      "body": "We’ve got another round of December Holiday Green Deals today, starting with the freshly launched EcoFlow Christmas power station sale that is seeing many continuing Black Friday deals, like the TITAN Classic Whole-Home Backup Power Station with a 500W solar kit + FREE Power Hat at a $2,849 low ($1,378 total savings), and more from $229. We’ve also got Lectric’s Holiday e-bike Sale with up to $822 savings starting from $799 , as well as Segway’s Myon Smart e-bike at $400 off during the brand’s December deals. There’s also the EGO 12-inch Cordless Chainsaw kit at a $229 2026 low , and more down at the bottom of the page, including yesterday’s exclusive Bluetti Holiday deals , and others.",
-      "author": "Reinette LeJeune",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://electrek.co/2026/12/08/ecoflow-christmas-sale-power-station-lectric-e-bikes-segway-more/",
-      "image": "/images/feed/feed-4fa2b0035c61.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-41dc33eda8c2",
-      "title": "The EV Price Revolution Is Coming Sooner Than You Think: Study",
-      "excerpt": "Cheaper batteries and lower production costs are poised to make EVs more affordable than gas cars in the U.S., a new study says.",
-      "body": "Cheaper batteries and lower production costs are poised to make EVs more affordable than gas cars in the U.S., a new study says.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ev. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "InsideEVs",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Ev"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://insideevs.com/news/818100/ev-purchase-price-parity/",
-      "image": "/images/feed/feed-41dc33eda8c2.jpg",
-      "source": "InsideEVs",
       "isLive": true
     },
     {
@@ -878,29 +914,10 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 51,
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "image": "/images/feed/feed-87fce9454cc6.png",
       "source": "OpenAI Blog",
-      "isLive": true
-    },
-    {
-      "id": "feed-f5cfad3b81c3",
-      "title": "Copilot Fusion",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Copilot. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "gmays",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Copilot"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "image": "/images/feed/feed-f5cfad3b81c3.png",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -916,43 +933,24 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 36,
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "isLive": true
-    },
-    {
-      "id": "feed-fc74bcb569eb",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "excerpt": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "body": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.\n\nThis report, published by Google AI Blog, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Google AI Blog using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Google AI Blog",
-      "date": "2026-12-08",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Ai"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
       "isLive": true
     }
   ],
   "breakingNews": [
-    "DEV.TO: Fintech Video Thumbnails: Generate Poster Frames With Bounded Review and Retention",
-    "THE VERGE: Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
-    "DEV.TO: 30 fps to 60 fps with FFmpeg: fps=60 doesn't make it smoother (and how to prove it)",
-    "DEV.TO: Red Hat AI 3.6 Puts Autonomous Agents Under Enterprise Control",
-    "DEV.TO: We Scanned 273 Solana Tokens — 28.2% Still Have Active Mint Authority",
-    "DEV.TO: Rust Intelligence 0.3.26 fixes navigation for out-of-package Rust modules",
-    "DEV.TO: I built a quiz that tells you what you're worth (in euros)",
-    "KOTAKU: Stranger Than Heaven’s Musical Management Sim Is What I’m Most Excited About",
-    "BLEEPINGCOMPUTER: AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-    "POLYGON: All active Petit Planet codes list"
+    "DEV.TO: Does Your Mini-App Bridge Validate the Data—or Just Deliver It?",
+    "DEV.TO: OpenAI’s $3B Ad Run Rate Came From Cyber Monday",
+    "DEV.TO: MiniMax M4: The 2.74T Model Built Around Scarce Memory",
+    "DEV.TO: Just ship it is not a plan",
+    "DEV.TO: Skapi at AI x SOFTWAVE 2026: three days at COEX with AI agents, a fishing lake and DDBD",
+    "DEV.TO: I said one heartbeat replaced 104 cron jobs. The handover file says 33.",
+    "DEV.TO: I'm actually tired of talking about technology now that AI has taken over everything, but the technology created by AI doesn't feel good. I want to talk about the Operating System Procedures that underpin all our applications. Anyone interested in sharing",
+    "ANDROID AUTHORITY: YouTube’s likeness detection is coming to the mobile app, and anyone can use it",
+    "ANDROID AUTHORITY: Google Nest Doorbells are going offline due to ‘extreme temperatures’ in mild weather",
+    "HACKER NEWS: Our policy now prohibits using Claude to research ways to break cryptography"
   ],
   "sectionVideos": {}
 }
