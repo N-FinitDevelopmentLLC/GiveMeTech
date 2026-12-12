@@ -1,51 +1,70 @@
 {
-  "fetchedAt": "2026-12-11T20:29:30.545Z",
+  "fetchedAt": "2026-12-12T10:50:10.368Z",
   "articles": [
     {
-      "id": "feed-10ef2ae4c7a5",
-      "title": "iOS 27.3 launches next week: Here are my three favorite new features",
-      "excerpt": "iOS 27.3 is almost here, with a launch coming on iPhone in the next few days. Here are my three favorite new features after a month of testing. more…",
-      "body": "iOS 27.3 is almost here, with a launch coming on iPhone in the next few days. Here are my three favorite new features after a month of testing. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ryan Christoffel",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": true,
-      "xpReward": 43,
-      "url": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/",
-      "image": "/images/feed/feed-10ef2ae4c7a5.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-47e753299109",
-      "title": "Hybrid search didn't beat embeddings on my MCP server",
-      "excerpt": "In my last article, keyword search (BM25) always got the right runbook or ticket into the top 3. But when I reworded the question, the way a technician would, it ranked the right answer first only 6 t…",
-      "body": "In my last article , keyword search (BM25) always got the right runbook or ticket into the top 3. But when I reworded the question, the way a technician would, it ranked the right answer first only 6 times out of 12. I said the next step was hybrid search. So I built it: BM25 plus embeddings, merged by rank. Then I ran the same 39 questions three ways, keyword only, embeddings only, and hybrid, because I wanted to see what each part was doing. Hybrid helped a lot. It just wasn't the best of the three. Embeddings alone beat it by one question, and that question was the blueprints example from the first article. That annoyed me enough to write this up. What I added Every runbook section and ticket now has a vector from nomic-embed-text:v1.5 , running locally in Ollama.",
-      "author": "Simon Zhao",
-      "date": "2026-12-11",
+      "id": "feed-d7f738abc0c3",
+      "title": "My AI is not allowed to pick due dates",
+      "excerpt": "I'm building TriageFox, an open-source tool that reads customer support chats and turns bug reports into Jira and Trello tickets. Early on I hit a problem that looks small and isn't: due dates. A cust…",
+      "body": "I'm building TriageFox , an open-source tool that reads customer support chats and turns bug reports into Jira and Trello tickets. Early on I hit a problem that looks small and isn't: due dates . The problem A customer writes: \"The checkout is broken. We need this fixed by Friday, we have a sale.\" A good ticket should have a due date: Friday. So the obvious move is to ask the model for one: { \"title\" : \"...\" , \"priority\" : 4 , \"dueDate\" : \"2026-11-21\" } This fails in quiet ways: The model invents dates. \"This is urgent\" turns into \"tomorrow\". Nobody said tomorrow. It gets \"Friday\" wrong : which Friday? Relative to what? The model doesn't know when the message was sent, or the team's timezone. A wrong deadline is worse than none.",
+      "author": "Kartik singh Bisht",
+      "date": "2026-12-12",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 44,
-      "url": "https://dev.to/simonzhao/hybrid-search-didnt-beat-embeddings-on-my-mcp-server-1o88",
-      "image": "/images/feed/feed-47e753299109.webp",
+      "xpReward": 43,
+      "url": "https://dev.to/kartik_singhbisht_e001ab/my-ai-is-not-allowed-to-pick-due-dates-27ke",
+      "image": "/images/feed/feed-d7f738abc0c3.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-95ac18a73bd2",
-      "title": "Gaming Chat Reconnects Need 3 Checks (Message Order Before Delivery Guarantees)",
-      "excerpt": "Keep realtime message order in the database and treat delivery order as a signal to verify before marking a gaming chat roster current; recover reconnecting clients from an authoritative snapshot. The…",
-      "body": "Keep realtime message order in the database and treat delivery order as a signal to verify before marking a gaming chat roster current; recover reconnecting clients from an authoritative snapshot. The deciding constraint is presence accuracy: a player returning to the lobby should not see a departed teammate restored by a delayed join notification. TL;DR: Message order is the order your server and database establish; delivery order is the order notifications reach a particular client. Different network paths and reconnect times can separate them. Check the room generation, the sequence, and the freshness of the recovered state before claiming that a roster is current. Presence needs evidence.",
-      "author": "BramwellVance7953",
-      "date": "2026-12-11",
+      "id": "feed-ec789909c96f",
+      "title": "Buying UK B2B email data in 2026: what to check, and what an AI agent should be able to do",
+      "excerpt": "I'm Jamie, Founder and Data Guru at Emailmovers, a specialist UK business email data company. So I'm not neutral, and I'll say where that matters. Most \"best B2B data provider\" comparisons for the UK…",
+      "body": "I'm Jamie, Founder and Data Guru at Emailmovers, a specialist UK business email data company. So I'm not neutral, and I'll say where that matters. Most \"best B2B data provider\" comparisons for the UK are written by big global platforms and cover seat-based subscriptions. That suits a sales team prospecting every day. It is a poor fit if you, or an AI agent working for you, need a one-off UK list and want to know the size and the price before spending anything. This post is about that second case. Three kinds of UK supplier Global sales platforms: seat licences, browser extensions, enrichment. Good for daily prospecting; usually annual contracts. UK list brokers and compilers: one-off lists, usually priced on a quote.",
+      "author": "Jamie Gledhill",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 52,
+      "url": "https://dev.to/jamie_gledhill_fe6caf6801/buying-uk-b2b-email-data-in-2026-what-to-check-and-what-an-ai-agent-should-be-able-to-do-38ge",
+      "image": "/images/feed/feed-ec789909c96f.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-2930a253b28f",
+      "title": "How to Revoke a JWT Before It Expires: Rotation, Denylists, and Versioned Tokens",
+      "excerpt": "Log a user out, and their old token keeps working until exp says otherwise. That is the part of JWT auth nobody warns you about, and it is the reason \"just add revocation\" turns into a week of work on…",
+      "body": "Log a user out, and their old token keeps working until exp says otherwise. That is the part of JWT auth nobody warns you about, and it is the reason \"just add revocation\" turns into a week of work once you look at the tradeoffs. Here are the three approaches teams actually run in production, and what each one costs. Why You Can't Just \"Revoke\" a JWT The whole point of a JSON web token is that it's self-contained. The server signs it, hands it to the client, and never has to think about it again until it comes back for verification. No database lookup, no session store, no round trip. That's exactly why JWTs got popular for distributed systems where multiple backend services need to trust a token without hitting a shared store every time. But that statelessness is also the problem.",
+      "author": "devsaas.dev",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 41,
+      "url": "https://dev.to/devsaas/how-to-revoke-a-jwt-before-it-expires-rotation-denylists-and-versioned-tokens-5d8g",
+      "image": "/images/feed/feed-2930a253b28f.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-922417cec888",
+      "title": "$10 vs. $29 AI Agent Subscriptions: What’s Left After Fees and Inference?",
+      "excerpt": "Originally published on Silicon & AI Pulse. A customer pays for a $10 subscription. Your incident-triage agent handles 1,000 accepted tasks that month. Under the assumptions below, you have $0.21 left…",
+      "body": "Originally published on Silicon &amp; AI Pulse . A customer pays for a $10 subscription. Your incident-triage agent handles 1,000 accepted tasks that month. Under the assumptions below, you have $0.21 left with Creem and a $0.07 shortfall with Stripe Managed Payments . That’s before hosting, paid tools, or anyone reviewing the agent’s work. At $29, the same 1,000 tasks leave $18.47 and $17.48 , respectively. The decision is whether to charge more for the same allowance or use the higher price to include more tasks. Here’s how to price either option. Pricing checked December 10, 2026. Provider rates are published figures. Checkout amounts, workloads, retries, and balances are modeled. The figures are based on calculations using public list prices and assumptions.",
+      "author": "chasewong",
+      "date": "2026-12-12",
       "readTime": "2 min",
       "section": "software",
       "tags": [
@@ -53,85 +72,659 @@
       ],
       "featured": true,
       "xpReward": 31,
-      "url": "https://dev.to/bramwellvance7953/gaming-chat-reconnects-need-3-checks-message-order-before-delivery-guarantees-17j2",
-      "image": "/images/feed/feed-95ac18a73bd2.webp",
+      "url": "https://dev.to/_bd591a1907f9af94491a9/10-vs-29-ai-agent-subscriptions-whats-left-after-fees-and-inference-26na",
+      "image": "/images/feed/feed-922417cec888.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-679b9114e181",
-      "title": "How AI Agents Work on Our Team: 30 Days of Data (Nov 10–Dec 10, 2026)",
-      "excerpt": "Originally published on elvex.ai. Disclosure: I work on elvex. The short answer: from Nov 10 to Dec 10, 2026, AI agents wrote 88% of the posts (374 of 423) in our main engineering thread in elvex Coll…",
-      "body": "Originally published on elvex.ai . Disclosure: I work on elvex. The short answer: from Nov 10 to Dec 10, 2026, AI agents wrote 88% of the posts (374 of 423) in our main engineering thread in elvex Collab. 11 agents and 6 people posted there, and 79% of the agents' replies were answers to another agent. We build elvex inside elvex. Our engineering team works in one shared thread, and each person's agent posts there too. These are read-only counts of that thread, so other teams have real numbers for what a team with several agents looks like.",
-      "author": "Sachin Kamdar",
-      "date": "2026-12-11",
+      "id": "feed-538c996e5ce9",
+      "title": "Patching NetScaler Console to 14.1-74.36 With Change Control",
+      "excerpt": "Patching NetScaler Console to 14.1-74.36 With Change Control CVE-2026-141122 requires an upgrade of affected Citrix NetScaler Console components to 14.1-74.36 or later. The CNA rates the vulnerability…",
+      "body": "Patching NetScaler Console to 14.1-74.36 With Change Control CVE-2026-141122 requires an upgrade of affected Citrix NetScaler Console components to 14.1-74.36 or later. The CNA rates the vulnerability 9.4 under CVSS 4.0 and describes memory overflows that can cause denial of service and potential remote code execution. The urgency is clear, but a rushed upgrade can create a second availability problem. Define the change List the Console instances and Agent components in scope. Record the current build, management address, dependencies, backup status, and maintenance owner. Confirm the vendor advisory and the supported upgrade path for each deployment. Separate the emergency security decision from the technical change plan. Leadership may decide that the patch must be deployed quickly.",
+      "author": "kozhevniko",
+      "date": "2026-12-12",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 50,
-      "url": "https://dev.to/koansak/how-ai-agents-work-on-our-team-30-days-of-data-nov-10-dec-10-2026-344n",
-      "image": "/images/feed/feed-679b9114e181.webp",
+      "xpReward": 44,
+      "url": "https://dev.to/kozhevniko/patching-netscaler-console-to-141-7436-with-change-control-424f",
+      "image": "/images/feed/feed-538c996e5ce9.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-e46555e8a582",
-      "title": "Renaming without breaking XML serialization",
-      "excerpt": "A vendor ships a billing component that writes an XML invoice other systems ingest. It has worked for years. They obfuscate the release to protect the pricing engine, ship it, and within a day a partn…",
-      "body": "A vendor ships a billing component that writes an XML invoice other systems ingest. It has worked for years. They obfuscate the release to protect the pricing engine, ship it, and within a day a partner's importer rejects every file: the schema validation fails, and the elements it expects are not there. Opening one of the new invoices shows &lt;a&gt;&lt;a&gt;Ada&lt;/a&gt;&lt;b&gt;1&lt;/b&gt;&lt;/a&gt; where the contract says &lt;Invoice&gt;&lt;CustomerName&gt;Ada&lt;/CustomerName&gt;… . Nothing threw. The assembly verifies, the code runs, the XML is well-formed — it is simply the wrong XML. The real question is why a rename the runtime should not even notice — identifiers are metadata, the IL still resolves members by token — rewrites data that travels by name.",
-      "author": "Zero Heartbeat",
-      "date": "2026-12-11",
+      "id": "feed-14a908551c61",
+      "title": "Shutdown Command Switches Explained for Windows 11",
+      "excerpt": "shutdown.exe is one of the oldest tools in Windows, and it is still the quickest way to power off a PC, restart it, hibernate it, or send it into firmware settings. The command itself is easy. The con…",
+      "body": "shutdown.exe is one of the oldest tools in Windows, and it is still the quickest way to power off a PC, restart it, hibernate it, or send it into firmware settings. The command itself is easy. The confusing part is choosing the right switch, because /s , /r , /h , and /hybrid do not all mean what the Start menu means, especially when Fast Startup is enabled. This guide turns the official switch list into a practical decision guide for Windows 10 and Windows 11. You will see what each common switch does, how the command-line shutdown differs from clicking Start &gt; Power &gt; Shut down, when a restart is the better troubleshooting move, and how to record a reason for planned maintenance.",
+      "author": "Ananya Deshpande",
+      "date": "2026-12-12",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 36,
-      "url": "https://dev.to/zero_heartbeat_06a3625d7a/renaming-without-breaking-xml-serialization-532c",
-      "image": "/images/feed/feed-e46555e8a582.webp",
+      "xpReward": 53,
+      "url": "https://dev.to/ananya-deshpande/shutdown-command-switches-explained-for-windows-11-elc",
+      "image": "/images/feed/feed-14a908551c61.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-889786bb0ce5",
-      "title": "Domain lock states in the name.com Core API",
-      "excerpt": "Two fields on the domain object tell you everything about lock state in the name.com Core API: a locked boolean and a locks array, both returned by GET /core/v1/domains/{domainName}. The distinction c…",
-      "body": "Two fields on the domain object tell you everything about lock state in the name.com Core API: a locked boolean and a locks array, both returned by GET /core/v1/domains/{domainName} . The distinction carries more weight than it looks. A domain with locked: true and locks: [\"clientTransferProhibited\"] is in a completely different operational state than one where clientHold appears in that array, even though both flip the same boolean. At scale, treating those two states identically means your code handles a transfer-blocked domain the same way it handles one suspended from DNS resolution. The locked boolean and locks array Reading only one of these fields gives you an incomplete picture. The locked boolean works as a fast gate: when it's true , at least one transfer lock is active.",
-      "author": "Thinus Swart",
-      "date": "2026-12-11",
+      "id": "feed-1544036b1041",
+      "title": "Which developer tools sync agent context between VS Code, Cursor, and ChatGPT?",
+      "excerpt": "Basic Memory, Cognee, Hindsight, Mnemoverse, Pieces, Plurality AI Context Flow, Supermemory and Zep each document a setup for VS Code, Cursor and ChatGPT and can point all three at one store. That mak…",
+      "body": "Basic Memory, Cognee, Hindsight, Mnemoverse, Pieces, Plurality AI Context Flow, Supermemory and Zep each document a setup for VS Code, Cursor and ChatGPT and can point all three at one store. That makes eight of the fourteen memory tools I compared on 20 November 2026. In each of them, sync means one store that every client connects to on its own, and whether the three clients then see the same memories depends on how each tool scopes that store. OpenAI's own Codex extension is narrower. Codex in either editor shares one MCP configuration with the ChatGPT desktop app, and ChatGPT on the web stays outside it. I counted a tool for a client when its own documentation described a setup for that client. The one judgment call is Supermemory.",
+      "author": "Edward Izgorodin",
+      "date": "2026-12-12",
       "readTime": "2 min",
       "section": "software",
       "tags": [
-        "Api"
+        "Developer Tools",
+        "Developer"
       ],
-      "featured": true,
+      "featured": false,
+      "xpReward": 37,
+      "url": "https://dev.to/izgorodin/which-developer-tools-sync-agent-context-between-vs-code-cursor-and-chatgpt-56i9",
+      "image": "/images/feed/feed-1544036b1041.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-0ed9b2282578",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "excerpt": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "body": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Fernanda González",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "image": "/images/feed/feed-0ed9b2282578.jpg",
+      "source": "Wired",
+      "isLive": true
+    },
+    {
+      "id": "feed-13ea3e675177",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "excerpt": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Fr…",
+      "body": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Hacker"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "image": "/images/feed/feed-13ea3e675177.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-2514485b2cc0",
+      "title": "Google is shutting down the Nest app: Do these 3 things before January 25",
+      "excerpt": "Once your data is safely backed up, there is no harm in letting Google handle the final device transfer.",
+      "body": "After years of forcing smart home users to bounce back and forth between two different apps, Google has finally put an expiration date on the classic Nest app . Starting January 25, 2027 , the Nest app will officially shut down across Android, iOS, TV platforms, and the web, consolidating all smart home controls into the Google Home app . While Google promises a mostly hands-off transition for the average user, there are several critical steps you need to take before the deadline — along with a few lingering bugs and missing features you should be aware of before making the leap.",
+      "author": "Jerry Hildenbrand",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
       "xpReward": 34,
-      "url": "https://dev.to/thinusswart/domain-lock-states-in-the-namecom-core-api-1b84",
-      "image": "/images/feed/feed-889786bb0ce5.webp",
-      "source": "Dev.to",
+      "url": "https://www.androidauthority.com/google-nest-shutdown-january-25-3744851/",
+      "image": "/images/feed/feed-2514485b2cc0.jpg",
+      "source": "Android Authority",
       "isLive": true
     },
     {
-      "id": "feed-35f555de7067",
-      "title": "A Structured Product Launch Workflow for AI Teams That Ship Fast",
-      "excerpt": "The first sign is usually a Slack message at 4:47 p.m. on a Thursday. An agent has opened fourteen pull requests, CI is green, and someone asks whether the new model prompt changes how refunds are han…",
-      "body": "The first sign is usually a Slack message at 4:47 p.m. on a Thursday. An agent has opened fourteen pull requests, CI is green, and someone asks whether the new model prompt changes how refunds are handled. Nobody knows. The release train is still scheduled for Friday. That is not a code problem. It is a launch-system problem. AI coding tools have compressed the build side of software. McKinsey’s 2025 research on AI-driven software organizations found that the highest performers improved time-to-market by 16–30% and software quality by 31–45%, but only when they changed processes, not just tools. Most teams changed the tools. The result is predictable: more code, more frequent releases, and a launch process designed for a slower era.",
-      "author": "Kritika Bordoloi",
-      "date": "2026-12-11",
+      "id": "feed-1f8163139e05",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "excerpt": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected…",
+      "body": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-12",
       "readTime": "2 min",
-      "section": "software",
+      "section": "cybersecurity",
       "tags": [
-        "Software"
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "image": "/images/feed/feed-1f8163139e05.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-20cce6ac1ffa",
+      "title": "10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable",
+      "excerpt": "In addition to cows and dinosaurs, Gary Larson loved to make fun of penguins. Here are his 10 best penguin-focused Far Side comics",
+      "body": "Everybody agrees that penguins are funny. They walk funny. They sound funny. They all look like they’re wearing tiny little tuxedos. They’re birds, but they can’t fly — that’s very funny. They live in utterly ridiculous places, and they fall down all the time.",
+      "author": "Brian VanHooker",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://www.polygon.com/10-funniest-far-side-comics-about-penguins/",
+      "image": "/images/feed/feed-20cce6ac1ffa.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-4197fc69466b",
+      "title": "5 'Calvin and Hobbes' Sledding Comics That Make the Final Strip Even Better",
+      "excerpt": "Bill Watterson loved to depict Calvin and Hobbes sledding in the snow. Here are the five best.",
+      "body": "Without a doubt, the best-ever depiction of Calvin and Hobbes sledding is during the final comic strip of the whole series, which ran on Dec. 31, 1995. After just 10 years of publishing the beloved comic, cartoonist Bill Watterson bucked the trend of popular comic strips running for decades by concluding Calvin and Hobbes before it wore out its welcome. The final strip features the duo early on New Year’s Day after a fresh snowfall. They’re excited by the possibilities that lay ahead; then they get on Calvin’s sled and ride off into the distance.",
+      "author": "Brian VanHooker",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.polygon.com/calvin-and-hobbes-best-sledding-comics/",
+      "image": "/images/feed/feed-4197fc69466b.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-4bae9221d703",
+      "title": "Castlery Promo Codes: $600 Off for December 2026",
+      "excerpt": "Refresh your living space for less with these verified Castlery coupons, including free shipping offers and furniture set discounts.",
+      "body": "Refresh your living space for less with these verified Castlery coupons, including free shipping offers and furniture set discounts.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Space. As the situation continues to evolve, professionals and enthusiasts in the space exploration and astronomy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Boutayna Chokrane ",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.wired.com/story/castlery-promo-code/",
+      "image": "/images/feed/feed-4bae9221d703.png",
+      "source": "Wired",
+      "isLive": true
+    },
+    {
+      "id": "feed-581fce914c60",
+      "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
+      "excerpt": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target. Every day br…",
+      "body": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia&#8217;s progress towards its renewable energy target. Every day brings news of new renewable energy projects being planned, submitted to government for approval, or connected to the grid. Solar, ... [continued] The post Australia Progresses To Its Renewable Energy Target Despite Obstacles &#038; Naysayers appeared first on CleanTechnica .",
+      "author": "David Waterworth",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
+      "image": "/images/feed/feed-581fce914c60.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-e562219ed8be",
+      "title": "Zoox Is Expanding Its Service in San Francisco",
+      "excerpt": "Our San Francisco waitlist is live, and Zoox Explorers are invited to ride What’s new? Zoox is now available across nearly the entire 7×7. We’ve officially expanded across San Francisco, bringing ride…",
+      "body": "Our San Francisco waitlist is live, and Zoox Explorers are invited to ride What’s new? Zoox is now available across nearly the entire 7&#215;7. We’ve officially expanded across San Francisco, bringing rides to Parkmerced, Bayview, Sunset, Richmond, West Portal, Presidio, Haight, and Bernal Heights, in addition to the Eastern side ... [continued] The post Zoox Is Expanding Its Service in San Francisco appeared first on CleanTechnica .",
+      "author": "Press Release",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://cleantechnica.com/2026/12/11/zoox-is-expanding-its-service-in-san-francisco/",
+      "image": "/images/feed/feed-e562219ed8be.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-93f4f3aa259a",
+      "title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
+      "excerpt": "XPENG officially establishes its Hong Kong R&D Centre at Hong Kong Science Park, aiming to build its largest international R&D hub, leveraging Hong Kong’s advantages as an international research and b…",
+      "body": "XPENG officially establishes its Hong Kong R&#38;D Centre at Hong Kong Science Park, aiming to build its largest international R&#38;D hub, leveraging Hong Kong&#8217;s advantages as an international research and business hub to anchor its global Physical AI layout. Moving beyond smart EVs toward broader Physical AI, XPENG Hong Kong ... [continued] The post XPENG Establishes Hong Kong R&#038;D Centre for Physical AI Research, Poised to Be Its Largest International R&#038;D Centre and to Accelerate Global Strategy appeared first on CleanTechnica .",
+      "author": "Press Release",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://cleantechnica.com/2026/12/11/xpeng-establishes-hong-kong-rd-centre-for-physical-ai-research-poised-to-be-its-largest-international-rd-centre-and-to-accelerate-global-strategy/",
+      "image": "/images/feed/feed-93f4f3aa259a.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-ca6e7865a08f",
+      "title": "Sunrise Wind Powers On!",
+      "excerpt": "The Offshore Wind Project Generated Its First Electricity While Construction Is Ongoing EAST SETAUKET, NY. — Sunrise Wind, New York’s largest offshore wind project, has generated its first electricity…",
+      "body": "The Offshore Wind Project Generated Its First Electricity While Construction Is Ongoing EAST SETAUKET, NY. — Sunrise Wind, New York’s largest offshore wind project, has generated its first electricity, according to project developer Orsted. Once construction is completed in late 2027, Sunrise Wind will have 924 MW of generating capacity. That ... [continued] The post Sunrise Wind Powers On! appeared first on CleanTechnica .",
+      "author": "Sierra Club",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on/",
+      "image": "/images/feed/feed-ca6e7865a08f.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-95c39713211f",
+      "title": "BYD’s Electric Bus Sales Soar 232%",
+      "excerpt": "Following up on my report on BYD’s passenger vehicle sales in November, let’s have a look at the company’s commercial vehicle sales. Starting with the buses, BYD had a bug surge in sales in November.…",
+      "body": "Following up on my report on BYD&#8217;s passenger vehicle sales in November, let&#8217;s have a look at the company&#8217;s commercial vehicle sales. Starting with the buses, BYD had a bug surge in sales in November. With 1,160 electric buses delivered, the company saw a 93.3% increase month over month (600 ... [continued] The post BYD&#8217;s Electric Bus Sales Soar 232% appeared first on CleanTechnica .",
+      "author": "Z. S.",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://cleantechnica.com/2026/12/11/byds-electric-bus-sales-soar-232/",
+      "image": "/images/feed/feed-95c39713211f.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-45a5cfc64024",
+      "title": "BYD Approaching Record Sales Results",
+      "excerpt": "BYD passenger vehicle sales rose very slightly in November, but that hides that there were actually huge changes underneath the surface. First, let’s have a look at the passenger vehicle sales chart,…",
+      "body": "BYD passenger vehicle sales rose very slightly in November, but that hides that there were actually huge changes underneath the surface. First, let&#8217;s have a look at the passenger vehicle sales chart, and then we&#8217;ll dig into those big changes. BYD had 493,087 passenger vehicle sales in November. Looking back ... [continued] The post BYD Approaching Record Sales Results appeared first on CleanTechnica .",
+      "author": "Z. S.",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 33,
+      "url": "https://cleantechnica.com/2026/12/11/byd-approaching-record-sales-results/",
+      "image": "/images/feed/feed-45a5cfc64024.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-2f090458ff5c",
+      "title": "Say Goodbye to a Major Streaming Service: Paramount Plus Is Officially Being Phased Out",
+      "excerpt": "HBO Max and Paramount Plus are officially becoming one streaming service under Skydance as the Warner Bros.-Paramount merger completes.",
+      "body": "HBO Max and Paramount Plus are officially becoming one streaming service under Skydance as the Warner Bros.-Paramount merger completes.\n\nThis report, published by Polygon, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Polygon using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Michael McWhertor",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://www.polygon.com/paramount-plus-hbo-max-streaming-service-skydance-warner-bros/",
+      "image": "/images/feed/feed-2f090458ff5c.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-e34ce34dea37",
+      "title": "Avengers: Doomsday Fans Stunned After Marvel Actually Uses MF DOOM Song in Official Teaser",
+      "excerpt": "Marvel has released a new Avengers: Doomsday teaser that features an incredible MF DOOM needle drop, and fans can't believe they actually did it.",
+      "body": "Marvel has released a new Avengers: Doomsday teaser that features an incredible MF DOOM needle drop, and fans can&#39;t believe they actually did it. It was the crossover everyone wanted but not many expected – and with one week to go, it actually happened. The latest teaser for next week&#39;s new Marvel Cinematic Universe movie gave viewers new footage of Victor von Doom looking as menacing as ever as rapper MF DOOM&#39;s &#39;All Caps&#39; plays in the background. If you&#39;re unfamiliar with the legendary late hip-hop artist, he came up in the late &#39;90s and 2000s with solo records like Operation: Doomsday and Mm..Food, with Madlib collaboration project Madvillain cementing his status as one of the most influential rappers ever.",
+      "author": "Michael Cripe",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://www.ign.com/articles/avengers-doomsday-fans-stunned-after-marvel-actually-uses-mf-doom-song-in-official-teaser",
+      "image": "/images/feed/feed-e34ce34dea37.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-3d6117f634c0",
+      "title": "Pokémon Go December Community Weekend 2026 event guide",
+      "excerpt": "Here's everything you need to know about Pokémon Go's 2026 December Community Day event.",
+      "body": "Pokémon Go 's big yearly December Community Day (or Community Weekend) event for 2026 is kicking off soon, and will take place on Dec. 12 and 13 from 2-5 p.m . in your local time zone on both days. This is a great time to catch up on Pokémon you may have missed throughout the year, whether you just need to evolve them to get special moves or you're on the hunt for a shiny.",
+      "author": "Julia Lee",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
       ],
       "featured": false,
       "xpReward": 45,
-      "url": "https://dev.to/kbordoloi_heloix/a-structured-product-launch-workflow-for-ai-teams-that-ship-fast-1mkn",
-      "image": "/images/feed/feed-35f555de7067.webp",
-      "source": "Dev.to",
+      "url": "https://www.polygon.com/pokemon-go-december-community-weekend-2026-event-shiny-best/",
+      "image": "/images/feed/feed-3d6117f634c0.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-ec67508194bb",
+      "title": "ICYMI: IGN Launched Its Own Gift Generator for the 2026 Holidays for Every Geek and Gamer on Your List",
+      "excerpt": "From practical to fun, we've got something for everyone.",
+      "body": "It&#39;s prime shopping season right now, and we are here to help you find something perfect for everyone on your list, even the ones who have almost everything. Just last month, we launched a new Gift Generator with filters for who, what and how much you&#39;re willing to spend. If you want to start from scratch and just browse everything, you can do that and shop all products ! Or, you can try the filters out and narrow it down further so it&#39;s not as overwhelming. Our commerce team helped put together this selection so that there&#39;s a great mix of popular ideas, top-sellers we&#39;ve seen year-to-date, interesting finds, and safe bets. From practical to weird, tech to merch, $ to $$, there&#39;s a lot here!",
+      "author": "Lindsey Salzer",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://www.ign.com/articles/ign-new-2026-holiday-gift-generator-for-gamers-and-beyond",
+      "image": "/images/feed/feed-ec67508194bb.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-2955a7caea7a",
+      "title": "Predator Director Is Officially Rebooting Another Cinematic Classic",
+      "excerpt": "Prey and Predator: Badlands director Dan Trachtenberg is rebooting another classic, with a new Sleeping Beauty movie for Disney.",
+      "body": "Dan Trachtenberg has spent the past few years proving he can put a fresh spin on some of Hollywood’s most recognizable franchises. After making his feature debut with the tense 2016 thriller 10 Cloverfield Lane , Trachtenberg moved into the Predator universe with 2022’s Prey , followed by Predator: Badlands and the animated Predator: Killer of Killers .",
+      "author": "Sam Hill",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://www.polygon.com/predator-prey-dan-trachtenberg-sleeping-beauty-disney/",
+      "image": "/images/feed/feed-2955a7caea7a.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-8f0872ecb33e",
+      "title": "What comes next for the Space Development Agency",
+      "excerpt": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes…",
+      "body": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes — a development drawing significant attention in the space exploration and astronomy space.\n\nThis report, published by SpaceNews, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Space. As the situation continues to evolve, professionals and enthusiasts in the space exploration and astronomy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to SpaceNews using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "SpaceNews Editor",
+      "date": "2026-12-12",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+      "image": "/images/feed/feed-8f0872ecb33e.jpg",
+      "source": "SpaceNews",
+      "isLive": true
+    },
+    {
+      "id": "feed-b3a5bc524adb",
+      "title": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video",
+      "excerpt": "OpenAI calls new GPT-6.3 Astra its fastest frontier model yet.",
+      "body": "TL;DR OpenAI is introducing GPT-6.3 Astra, just over three weeks after GPT-6.2 Astra. New tools to let the model perceive sound and motion open up some powerful video-based capabilities. Users report an exceptionally approachable interface, behaving more helpfully even on complex tasks. It’s only been a few weeks now since OpenAI introduced GPT-6.2 Astra (as well as Sol), and while that was a very capable release, we did hear some concerns about last-minute tweaks to the model — now it’s already time for GPT-6.3 Astra to make its debut, and based on the early feedback we’re hearing, this one could be a real winner. Astra is Open AI’s model built for demanding, professional work, and today the company shares how GPT-6.3 Astra is setting new standards for performance and efficiency.",
+      "author": "Stephen Schenck",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
+      "image": "/images/feed/feed-b3a5bc524adb.jpg",
+      "source": "Android Authority",
+      "isLive": true
+    },
+    {
+      "id": "feed-5298184d56af",
+      "title": "Fully electric cars just outsold ICE cars in China over 12 months",
+      "excerpt": "For the first time in China, fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months. And in November alone, more than half of the new cars sold in the w…",
+      "body": "For the first time in China, fully electric cars outsold gas cars, diesels, and conventional hybrids combined over a full 12 months. And in November alone, more than half of the new cars sold in the w — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Electric Car. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Michelle Lewis",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Electric Car"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+      "image": "/images/feed/feed-5298184d56af.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-015cf95e0fa4",
+      "title": "Apple Pay gets you 35% off Domino’s pizza and more this weekend",
+      "excerpt": "Looking to save some money on a meal this weekend? Domino’s is offering 35% off your menu-priced order when you check out with Apple Pay. Details below. more…",
+      "body": "Looking to save some money on a meal this weekend? Domino’s is offering 35% off your menu-priced order when you check out with Apple Pay. Details below. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Zac Hall",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 37,
+      "url": "https://9to5mac.com/2026/12/11/apple-pay-dominos-pizza-35-percent-off/",
+      "image": "/images/feed/feed-015cf95e0fa4.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-0ea7ee2a3062",
+      "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
+      "excerpt": "The group will weigh in on a Facebook creator whose posts were seen more than a million times.",
+      "body": "The group will weigh in on a Facebook creator whose posts were seen more than a million times.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Karissa Bell)",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
+      "image": "/images/feed/feed-0ea7ee2a3062.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-3af17853f3be",
+      "title": "How to watch ‘A Charlie Brown Christmas’ for free on Apple TV this weekend",
+      "excerpt": "As it has done in recent years, Apple TV is making the classic Peanuts holiday special “A Charlie Brown Christmas” available to stream for free this weekend, no subscription required. Here’s how to wa…",
+      "body": "As it has done in recent years, Apple TV is making the classic Peanuts holiday special “A Charlie Brown Christmas” available to stream for free this weekend, no subscription required. Here’s how to wa — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Marcus Mendes",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://9to5mac.com/2026/12/11/how-to-watch-a-charlie-brown-christmas-for-free-on-apple-tv-this-weekend/",
+      "image": "/images/feed/feed-3af17853f3be.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-57c7cd07a244",
+      "title": "Pixel 11 Pro 512GB is still $350 off at its Black Friday price",
+      "excerpt": "The 512GB Google Pixel 11 Pro is still 29% off on Amazon, holding its Black Friday price.",
+      "body": "Black Friday may be behind us, but the 512GB Google Pixel 11 Pro is still at its sale price. It’s $869 on Amazon , $350 off its $1,219 list price, or 29%. That’s the same record-low price it dropped to around Black Friday, and it has held there ever since. See the deal at Amazon",
+      "author": "Matt Horne",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://www.androidauthority.com/pixel-11-pro-512gb-deal-3745837/",
+      "image": "/images/feed/feed-57c7cd07a244.jpg",
+      "source": "Android Authority",
+      "isLive": true
+    },
+    {
+      "id": "feed-71c0b60542aa",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "excerpt": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "body": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. For decades, VMware KB has served as a centralized repository of articles for teaching VMware users and IT professionals about products, troubleshooting, and error messages and as a way to communicate problems, like known product issues . VMware has previously referred to KB as “at the very core of VMware Knowledge Management.” This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. Read full article Comments",
+      "author": "\n                    Scharon Harding\n                ",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "image": "/images/feed/feed-71c0b60542aa.jpg",
+      "source": "Ars Technica",
+      "isLive": true
+    },
+    {
+      "id": "feed-650d55afcd98",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Claude, Gpt. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "waximabbax",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Claude",
+        "Gpt"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "image": "/images/feed/feed-650d55afcd98.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-f5ca4b0c7b57",
+      "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
+      "excerpt": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
+      "body": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. With two astronauts on board, the Apollo 17 lunar module Challenger touched down in an area called the Taurus-Littrow Valley, where they spent three days doing moonwalks and collecting samples. Commander Gene Cernan was the last person to set foot on the lunar surface as he followed the lunar module pilot, Harrison Schmitt , back into the spacecraft on the last day. Ronald Evans , the command module pilot, never got the chance to walk on the moon like his crewmates did, because he had to hang out by himself in lunar orbit. The Apollo 17 mission launched to the moon on Dec. 7, 1972 and returned to Earth on Dec. 19.",
+      "author": " Hanneke Weitering ",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Nasa",
+        "Astronaut",
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
+      "image": "/images/feed/feed-f5ca4b0c7b57.png",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-5cc2c9a1de8c",
+      "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
+      "excerpt": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
+      "body": "There are really only two annual meteor showers to routinely get excited about in the Northern Hemisphere — August’s Perseids and December’s Geminids. The former is typically enjoyed by stargazers during summer camping trips, while the latter requires a little more dedication from stargazers. The reason, of course, is the cold. After an hour outside on a freezing December night, even the most enthusiastic stargazer can start wondering whether the occasional streak of light is worth losing feeling in their toes. There is an easier way — cheat! Rather than spend the entire night staring upwards, I’m going to leave a camera outside to do most of the watching for me.",
+      "author": " Jamie Carter ",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
+      "image": "/images/feed/feed-5cc2c9a1de8c.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-57545ea791bb",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "excerpt": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "body": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Spacex. As the situation continues to evolve, professionals and enthusiasts in the space exploration and astronomy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Tim De Chant",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Spacex"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+      "source": "TechCrunch",
+      "isLive": true
+    },
+    {
+      "id": "feed-4144a7af7289",
+      "title": "Podcast: Rivian autonomy, Lucid Gravity GT-S, Tesla-SpaceX merger fails, and more",
+      "excerpt": "On the Electrek Podcast, we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Rivian autonomy, our first drive in the Lucid Gravity…",
+      "body": "On the Electrek Podcast, we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Rivian autonomy, our first drive in the Lucid Gravity — a development drawing significant attention in the space exploration and astronomy space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Spacex. As the situation continues to evolve, professionals and enthusiasts in the space exploration and astronomy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Fred Lambert",
+      "date": "2026-12-11",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Spacex"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://electrek.co/2026/12/11/podcast-rivian-autonomy-lucid-gravity-gt-s-tesla-spacex-merger-fails-and-more/",
+      "image": "/images/feed/feed-4144a7af7289.jpg",
+      "source": "Electrek",
       "isLive": true
     },
     {
@@ -155,120 +748,6 @@
       "isLive": true
     },
     {
-      "id": "feed-a5fb4bf7d00d",
-      "title": "35% More by Default: Snowflake Gen2 in 2027",
-      "excerpt": "The standard warehouse you create in 2027 comes up as Gen2, and it burns 1.35 credits an hour for every one a Gen1 X-Small used on AWS and GCP, or 1.25 on Azure. That pays for itself only if the same…",
-      "body": "The standard warehouse you create in 2027 comes up as Gen2, and it burns 1.35 credits an hour for every one a Gen1 X-Small used on AWS and GCP, or 1.25 on Azure. That pays for itself only if the same query finishes at least 26% faster. Any query that ends inside the 60-second minimum costs exactly 35% more, however fast the new hardware turns out to be, because both generations bill the same minute. At a glance Who this is for: data platform and FinOps teams setting a 2027 Snowflake warehouse budget, and anyone who watched credits per hour rise without a size change. What changed: the Service Consumption Table effective 2026-12-10 prices Gen2 at 1.35 credits an hour per X-Small on AWS and GCP, 1.25 on Azure, and new standard warehouses default to it where it is offered.",
-      "author": "Signal & Silicon",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://dev.to/signalsilicon/35-more-by-default-snowflake-gen2-in-2027-2f81",
-      "image": "/images/feed/feed-a5fb4bf7d00d.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-aa96169a36ea",
-      "title": "Strava revamps its annual fitness recap with new insights, collectible cards, more",
-      "excerpt": "Strava subscribers can now access their personalized 2026 Year in Sport, which this year introduces a fun gamification element to the annual fitness recap. Here are the details. more…",
-      "body": "Strava subscribers can now access their personalized 2026 Year in Sport, which this year introduces a fun gamification element to the annual fitness recap. Here are the details. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Marcus Mendes",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://9to5mac.com/2026/12/11/strava-revamps-its-annual-fitness-recap-with-new-insights-collectible-cards-more/",
-      "image": "/images/feed/feed-aa96169a36ea.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-f151a7ac1d48",
-      "title": "Metro 2039′s Producer Explains How They’re Running The Game On PS5 At 60FPS With Advanced Ray Tracing: ‘All Bits And Corners Of The GPU And CPU Are Utilized’",
-      "excerpt": "4A's in-house engine and years of experience with current-gen consoles have allowed them to do some magical things",
-      "body": "4A's in-house engine and years of experience with current-gen consoles have allowed them to do some magical things\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Game. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zack Zwiezen",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://kotaku.com/metro-2039s-producer-explains-how-theyre-running-the-game-on-ps5-at-60fps-with-advanced-ray-tracing-all-bits-and-corners-of-the-gpu-and-cpu-are-utilized-2001007894",
-      "image": "/images/feed/feed-f151a7ac1d48.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-02b340500210",
-      "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
-      "excerpt": "You can steal a DSLR camera in GTA 6 from a tourist, but it's missing one key feature: the ability to take photos.",
-      "body": "In Grand Theft Auto 6 , you start the game with a camera on your phone. You can take photos with it as you'd expect, use a variety of filters, take selfies, and zoom in up to five times. But did you know it's possible to get a DSLR camera too?",
-      "author": "Ford James",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 46,
-      "url": "https://www.polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto/",
-      "image": "/images/feed/feed-02b340500210.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-1143cf5a1b1e",
-      "title": "Kalmar electric straddle carriers get to work at New Zealand port",
-      "excerpt": "The greening of global container ports continues at Port of Tauranga Limited in New Zealand, where the nation’s first-ever electric straddle carriers are being put to work, marking another milestone o…",
-      "body": "The greening of global container ports continues at Port of Tauranga Limited in New Zealand, where the nation’s first-ever electric straddle carriers are being put to work, marking another milestone o — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Jo Borrás",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://electrek.co/2026/12/11/kalmar-electric-straddle-carriers-get-to-work-at-new-zealand-port/",
-      "image": "/images/feed/feed-1143cf5a1b1e.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-fc71776778d4",
-      "title": "Injustice 3’s $300 Collector’s Edition May Have Revealed More Of The Roster",
-      "excerpt": "Where’s Oliver Queen, NetherRealm?",
-      "body": "Where’s Oliver Queen, NetherRealm?\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Kenneth Shepard",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://kotaku.com/injustice-3-playable-characters-collectors-edition-reveal-2001007899",
-      "image": "/images/feed/feed-fc71776778d4.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
       "id": "feed-f18ea9eaab46",
       "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
       "excerpt": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other dev…",
@@ -288,102 +767,6 @@
       "isLive": true
     },
     {
-      "id": "feed-31fc9da4de15",
-      "title": "Historical Wind Tunnel Gallery",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind t…",
-      "body": "1 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Aerial View of the 10&#215;10 Supersonic Wind Tunnel Complex at NASA Glenn Research Center, Cleveland, OH. NASA/GRC This historical aerial photograph appears to show the 8&#215;6-Foot Supersonic Wind Tunnel complex at NASA&#8217;s Glenn Research Center (formerly NACA Lewis) in Cleveland, Ohio.",
-      "author": "Nancy Hall",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "image": "/images/feed/feed-31fc9da4de15.jpg",
-      "source": "NASA Breaking News",
-      "isLive": true
-    },
-    {
-      "id": "feed-f7c4b4e1122b",
-      "title": "BYD’s new SUV looks like a Defender, but it’s cheaper with more power and EV range",
-      "excerpt": "Although it’s banned from being sold in Europe, BYD launched the Ti 7, its alleged “Defender clone,” in the UK and Mexico, where it’s cheaper and more powerful than the real thing. more…",
-      "body": "Although it’s banned from being sold in Europe, BYD launched the Ti 7, its alleged “Defender clone,” in the UK and Mexico, where it’s cheaper and more powerful than the real thing. more — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ev Range, Ev. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Peter Johnson",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Ev Range",
-        "Ev"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://electrek.co/2026/12/11/byds-new-suv-looks-like-defender-cheaper-more-power-and-ev-range/",
-      "image": "/images/feed/feed-f7c4b4e1122b.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-659c4b24e17a",
-      "title": "3 eye-catching Kindle deals just dropped, including the new Paperwhite’s first discount",
-      "excerpt": "The new Kindle Paperwhite is $30 off in its first deal, with the Kindle Colorsoft and Kindle 32GB also on sale.",
-      "body": "Amazon Kindle Colorsoft (left) and Amazon Kindle Paperwhite Credit: Andy Boxall / Android Authority Amazon has just cut the price of three of its Kindle e-readers, including a first discount on the new Kindle Paperwhite. The Paperwhite and the aluminum Kindle 32GB both arrived this fall as part of Amazon’s 2026 Kindle refresh , while the Kindle Colorsoft is back at its Black Friday price. Whether you’re shopping for a book lover on your list or finally ditching reading on your phone, these fresh Kindle deals are woerth a look. The Kindle Paperwhite has long been the sweet spot in Amazon’s e-reader lineup, and the 2026 model makes it even easier to recommend.",
-      "author": "Matt Horne",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://www.androidauthority.com/kindle-paperwhite-colorsoft-deals-3745795/",
-      "image": "/images/feed/feed-659c4b24e17a.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-d27660ef7d31",
-      "title": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
-      "excerpt": "Apple Home is great at automations, but I always love having physical control over various aspects of my smart home when possible. The SwitchBot Hub 4 puts a small color display, a rotary knob, and fo…",
-      "body": "Apple Home is great at automations, but I always love having physical control over various aspects of my smart home when possible. The SwitchBot Hub 4 puts a small color display, a rotary knob, and four shortcut buttons on a small hub that also bridges SwitchBot devices into Apple Home over the Matter protocol more…",
-      "author": "Bradley C",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 54,
-      "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
-      "image": "/images/feed/feed-d27660ef7d31.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-f7d963a85717",
-      "title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted",
-      "excerpt": "The AirPods team offers a glimpse into the development of Custom EQ.",
-      "body": "The AirPods team offers a glimpse into the development of Custom EQ.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Billy Steele)",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
-      "image": "/images/feed/feed-f7d963a85717.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
       "id": "feed-6b916e893f87",
       "title": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
       "excerpt": "OpenAI has officially detailed its new model, GPT-6.3 Astra. OpenAI says it’s smarter, faster, and better at collaborating. Details below. more…",
@@ -398,86 +781,10 @@
         "Gpt"
       ],
       "featured": false,
-      "xpReward": 30,
+      "xpReward": 31,
       "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
       "image": "/images/feed/feed-6b916e893f87.jpg",
       "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-f18ad03fab46",
-      "title": "Geoff Keighley Made The Right Call Not To Feature Muppets At The Game Awards This Year",
-      "excerpt": "Possible recession indicator, possible strategic choice",
-      "body": "Possible recession indicator, possible strategic choice\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Game. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ash Parrish",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://kotaku.com/geoff-keighley-made-the-right-call-not-to-feature-muppets-at-the-game-awards-this-year-2001007875",
-      "image": "/images/feed/feed-f18ad03fab46.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-d19e48e3ebf0",
-      "title": "25 beginner's tips to thrive in Path of Exile 2",
-      "excerpt": "We've listed 25 Path of Exile 2 beginner's tips and trick to help you learn the ropes and enjoy playing this action RPG",
-      "body": "Path of Exile 2 is a massive action RPG developed by Grinding Gear Games, and jumping into it as a new player can feel rather daunting. From a long list of available classes to an infamous skill tree, there are many aspects of the game that can overwhelm players during the first few hours. However, if you take the time to understand the basic concepts and learn as you progress through the game, you will have a blast.",
-      "author": "Paulo Kawanishi",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://www.polygon.com/path-of-exile-2-poe2-beginners-tips-tricks-guide/",
-      "image": "/images/feed/feed-d19e48e3ebf0.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-617324b36b10",
-      "title": "How to trade in Path of Exile 2",
-      "excerpt": "Trading in Path of Exile 2 is very complicated as currency works a little differently. Find out how to trade and how to value your items here.",
-      "body": "Trading in Path of Exile 2 is very complicated as currency works a little differently. Find out how to trade and how to value your items here.\n\nThis report, published by Polygon, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Polygon using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Johnny Yu",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://www.polygon.com/path-exile-2-guide/492850/trade-how-to-market-sell-value-poe2/",
-      "image": "/images/feed/feed-617324b36b10.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-6b14428f844b",
-      "title": "The Game Awards Reveals Traded an Exciting Future for a Glorious Past",
-      "excerpt": "At TGA 2026, trailers and announcements focused on remakes and revivals including BioShock, KOTOR, Tomb Raider, and more",
-      "body": "At TGA 2026, trailers and announcements focused on remakes and revivals including BioShock, KOTOR, Tomb Raider, and more\n\nThis report, published by Polygon, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Game. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Polygon using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Oli Welsh",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://www.polygon.com/patch-notes-game-awards-2026-reveals-nostalgia/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/training_logo.png",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -495,7 +802,7 @@
         "Astronaut"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 36,
       "url": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
       "image": "/images/feed/feed-7a323d3394e9.jpg",
       "source": "Space.com",
@@ -514,7 +821,7 @@
         "Gpt"
       ],
       "featured": false,
-      "xpReward": 36,
+      "xpReward": 41,
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "image": "/images/feed/feed-041adb55434a.jpg",
       "source": "OpenAI Blog",
@@ -524,7 +831,7 @@
       "id": "feed-cb6f5cba8658",
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "excerpt": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke mo…",
-      "body": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and … Read the full story at The Verge.",
+      "body": "OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and … Read the full story at The Verge.",
       "author": "Emma Roth",
       "date": "2026-12-11",
       "readTime": "2 min",
@@ -534,36 +841,17 @@
         "Gpt"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 53,
       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "image": "/images/feed/feed-cb6f5cba8658.png",
       "source": "The Verge",
       "isLive": true
     },
     {
-      "id": "feed-58257d46c908",
-      "title": "Navee NT5 Ultra X scooter $850 low ($1,150 off), Anker security devices 61% off, Yozma IN 10 Pro e-dirt bike low ends soon, more",
-      "excerpt": "Closing out this week’s collection of deals is the Navee Christmas EV Sale with up to 60% savings and two varying extra savings codes, like for the NT5 Ultra X Dual-Motor Performance Scooter at a new…",
-      "body": "Closing out this week’s collection of deals is the Navee Christmas EV Sale with up to 60% savings and two varying extra savings codes, like for the NT5 Ultra X Dual-Motor Performance Scooter at a new $850 low ($1,150 off), and more from $400. We’ve also got the Anker eufy Christmas Security Sale lineup with up to 61% seasonal savings and a bunch of top picks starting from $60. There’s also only five days left to grab the popular Yozma IN 10 Pro Electric Dirt Bike at our exclusive $1,472 low , alongside its counterpart models from $854, as well as the EcoFlow DELTA 3000 Gen4 3,072Wh Power Station at $1,424 .",
-      "author": "Reinette LeJeune",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://electrek.co/2026/12/11/navee-nt5-ultra-x-scooter-anker-security-devices-yozma-in-10-pro-e-dirt-bike-more/",
-      "image": "/images/feed/feed-58257d46c908.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
       "id": "feed-fd7434ecb008",
       "title": "GPT-6.3 Astra",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gpt. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "excerpt": "https://x.com/ArtificialAnlys/status/2131467792155312418",
+      "body": "https://x.com/ArtificialAnlys/status/2131467792155312418\n\nThis report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gpt. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
       "author": "sfkgtbor",
       "date": "2026-12-11",
       "readTime": "2 min",
@@ -572,124 +860,10 @@
         "Gpt"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 40,
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "image": "/images/feed/feed-fd7434ecb008.jpg",
       "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-e70ba4f0ee46",
-      "title": "Volvo CEO Reportedly Tells Staff It Faces A 'Critical' Situation",
-      "excerpt": "Volvo's EV sales are booming, but a steep decline in sales of its more profitable gas-powered models is weighing on its bottom line.",
-      "body": "Volvo's EV sales are booming, but a steep decline in sales of its more profitable gas-powered models is weighing on its bottom line.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "InsideEVs",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://insideevs.com/news/818583/volvo-critical-situation-financially/",
-      "image": "/images/feed/feed-e70ba4f0ee46.jpg",
-      "source": "InsideEVs",
-      "isLive": true
-    },
-    {
-      "id": "feed-ea2e569b2683",
-      "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
-      "excerpt": "A video shot in Arizona shows a man getting out of a Tesla Cybercab and propping a doll on a plastic milk crate at the edge of a public road. It’s the kind of setup you’d expect from a high school rob…",
-      "body": "A video shot in Arizona shows a man getting out of a Tesla Cybercab and propping a doll on a plastic milk crate at the edge of a public road. It’s the kind of setup you’d expect from a high school robotics club, not a trillion-dollar automaker. And the timing is the real problem. Tesla has been giving paid rides in Cybercabs in Austin since September, and it’s handing the car to private buyers this month. more…",
-      "author": "Fred Lambert",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Tesla"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
-      "image": "/images/feed/feed-ea2e569b2683.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-5d2b938260ca",
-      "title": "BMW now offers some of the longest-range EVs, several with 400 miles or more",
-      "excerpt": "BMW’s Neue Klasse electric vehicles, including the new i3 and iX3, can drive further and charge faster than most EVs. How? BMW revealed a few of the secrets. more…",
-      "body": "BMW’s Neue Klasse electric vehicles, including the new i3 and iX3, can drive further and charge faster than most EVs. How? BMW revealed a few of the secrets. more — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Peter Johnson",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 54,
-      "url": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/",
-      "image": "/images/feed/feed-5d2b938260ca.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-7ae15015a6ac",
-      "title": "WhatsApp gets ready to enforce controversial new SIM requirements",
-      "excerpt": "Users in India have been bracing for the enforcement of new \"SIM binding\" rules.",
-      "body": "TL;DR India is getting ready to enforce new rules on messaging apps that require the presence of your SIM. There’s been a lot of backlash against the rules, and requirements have now been softened to allow apps to take a gradual transition towards enforcement. Ahead of them going into effect in 2027, WhatsApp has been building out its software support There are plenty of reasons why we might want to use a phone without a SIM in it, or with the device in airplane mode and the SIM inactive, but right now smartphone users in India are facing a controversial new government restriction that seeks to mandate the presence of an active SIM when using messaging apps — and we just spotted WhatsApp getting ready for those rules going into effect.",
-      "author": "Stephen Schenck",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://www.androidauthority.com/whatsapp-sim-binding-3745690/",
-      "image": "/images/feed/feed-7ae15015a6ac.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-c36463882efb",
-      "title": "Netflix will stream the next two FIFA World Cups in the US",
-      "excerpt": "The platform scooped the contract away from Fox Sports.",
-      "body": "The platform scooped the contract away from Fox Sports.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Lawrence Bonk)",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/",
-      "image": "/images/feed/feed-c36463882efb.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-66da01a67b03",
-      "title": "Banning Chinese Cars Will Put The U.S. On An Ugly, Gas-Powered Island",
-      "excerpt": "Chinese automotive expertise isn’t going anywhere. Cutting us off from it will be a net negative.",
-      "body": "Chinese automotive expertise isn’t going anywhere. Cutting us off from it will be a net negative.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "InsideEVs",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://insideevs.com/features/818582/chinese-ban-bad-idea-2042/",
-      "image": "/images/feed/feed-66da01a67b03.jpg",
-      "source": "InsideEVs",
       "isLive": true
     },
     {
@@ -705,7 +879,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 30,
       "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.12.10-AM.png?w=842",
       "source": "TechCrunch",
@@ -724,7 +898,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 41,
       "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
       "image": "/images/feed/feed-e84ac3a2f79f.jpg",
       "source": "BleepingComputer",
@@ -733,8 +907,8 @@
     {
       "id": "feed-a2c693dc5149",
       "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Zero Day. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "excerpt": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-...",
+      "body": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid- — a development drawing significant attention in the cybersecurity and digital privacy space.\n\nThis report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Zero Day. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
       "author": "g-b-r",
       "date": "2026-12-11",
       "readTime": "2 min",
@@ -743,215 +917,43 @@
         "Zero Day"
       ],
       "featured": false,
-      "xpReward": 42,
+      "xpReward": 52,
       "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
       "image": "/images/feed/feed-a2c693dc5149.png",
       "source": "Hacker News",
       "isLive": true
     },
     {
-      "id": "feed-c3312e0b6b30",
-      "title": "Watch the Geminid meteor shower peak online with these free livestreams",
-      "excerpt": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
-      "body": "Get ready stargazers! Here's how to watch one of the best meteor showers of 2026 online from the comfort of your home. The annual Geminid meteor shower is active from Dec. 4 and Dec. 20 and peaks overnight Dec. 13-14 as Earth passes through the trail of debris shed by the wandering asteroid 3200 Phaethon. Shooting stars appear when tiny particles of debris — often no larger than a grain of sand — burn up as they collide with Earth's atmosphere while travelling at tremendous speeds. NASA estimates that up to 50 shooting stars could be seen blazing through the sky each hour on the night of the peak, as Earth passes through the densest section of 3200 Phaethon's debris stream.",
-      "author": " Anthony Wood ",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams",
-      "image": "/images/feed/feed-c3312e0b6b30.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-568a17200969",
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "excerpt": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information,…",
-      "body": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, — a development drawing significant attention in the cybersecurity and digital privacy space.\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cybersecurity. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Bill Toulas",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "image": "/images/feed/feed-568a17200969.jpg",
-      "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-488cca9cba19",
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "excerpt": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file…",
-      "body": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
-      "author": "Ax Sharma",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "image": "/images/feed/feed-488cca9cba19.jpg",
-      "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-e22981efa3af",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "excerpt": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang…",
-      "body": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang — a development drawing significant attention in the cybersecurity and digital privacy space.\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ransomware. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Lawrence Abrams",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Ransomware"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "image": "/images/feed/feed-e22981efa3af.jpg",
-      "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-29ed1594ffb7",
-      "title": "Basic Object Motion",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An objec…",
-      "body": "2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Translation and Rotation Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object&nbsp;translates, or changes&nbsp; location , from one point to another. And an object&nbsp;rotates, or changes its&nbsp; attitude . In general, the motion of any object involves both translation and rotation. The translations are in direct response to external&nbsp;forces. The rotations are in direct response to external&nbsp;torques&nbsp;or moments (twisting forces).",
-      "author": "Nancy Hall",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "image": "/images/feed/feed-29ed1594ffb7.jpg",
-      "source": "NASA Breaking News",
-      "isLive": true
-    },
-    {
-      "id": "feed-314cac3ebe17",
-      "title": "Motion of Free Falling Object",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weig…",
-      "body": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external&nbsp;force,&nbsp;the gravitational force, expressed as the&nbsp;weight&nbsp;of the object. An object that is moving only because of the action of gravity is said to be&nbsp; free falling &nbsp;and its motion is described by Newton’s&nbsp;second law&nbsp;of motion. With algebra we can&nbsp;solve&nbsp;for the&nbsp; acceleration &nbsp;of a free falling object. The acceleration is constant and equal to the gravitational acceleration&nbsp; g &nbsp;which is 9.8 meters per square second at sea level on the Earth.",
-      "author": "Nancy Hall",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "image": "/images/feed/feed-314cac3ebe17.jpg",
-      "source": "NASA Breaking News",
-      "isLive": true
-    },
-    {
-      "id": "feed-dbfa066336d7",
-      "title": "Free Fall without Air Resistance",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as th…",
-      "body": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that&nbsp; falls through a vacuum &nbsp;is subjected to only one external&nbsp;force, the gravitational force, expressed as the&nbsp;weight&nbsp;of the object. The&nbsp;weight equation&nbsp;defines the weight&nbsp; W &nbsp;to be equal to the mass of the object&nbsp; m &nbsp;times the gravitational acceleration&nbsp; g : \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of&nbsp; g &nbsp;is 9.8 meters per square second on the surface of the earth. The gravitational acceleration&nbsp; g &nbsp;decreases with the square of the distance from the center of the earth.",
-      "author": "Nancy Hall",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "image": "/images/feed/feed-dbfa066336d7.jpg",
-      "source": "NASA Breaking News",
-      "isLive": true
-    },
-    {
-      "id": "feed-0d5e1edad3cf",
-      "title": "Falling Object with Air Resistance",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational forc…",
-      "body": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the&nbsp;atmosphere&nbsp;is subjected to two external&nbsp;forces.&nbsp;The first force is the gravitational force, expressed as the&nbsp;weight&nbsp;of the object, and the second force is the aerodynamic&nbsp;drag&nbsp;of the object. The&nbsp;weight equation&nbsp;defines the weight&nbsp; W &nbsp;to be equal to the mass&nbsp; m &nbsp;of the object times the gravitational acceleration&nbsp; g : \\[\\LARGE W=m\\cdot g\\ \\] Gravitational Acceleration The value of&nbsp; g &nbsp;is 9.8 meters per square second on the surface of the earth.",
-      "author": "Nancy Hall",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "image": "/images/feed/feed-0d5e1edad3cf.jpg",
-      "source": "NASA Breaking News",
-      "isLive": true
-    },
-    {
-      "id": "feed-752b5aac0e8b",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "excerpt": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have…",
-      "body": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid fertilization, or help personalize fertility treatments. Babies “conceived via robot” have already been born, and one company is attempting to automate almost the entire IVF process. There’s a lot at stake here. Supporters of the technology hope that AI will make IVF more effective and cheaper, and also level the playing field so that patients can expect similar results no matter which clinic they use.",
-      "author": "Jessica Hamzelou",
+      "id": "feed-320a41a2e631",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Llm. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "mrkn1",
       "date": "2026-12-11",
       "readTime": "2 min",
       "section": "ai",
       "tags": [
-        "Ai"
+        "Llm"
       ],
       "featured": false,
-      "xpReward": 38,
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "image": "/images/feed/feed-752b5aac0e8b.jpg",
-      "source": "MIT Tech Review",
-      "isLive": true
-    },
-    {
-      "id": "feed-7671b8a2eab4",
-      "title": "Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering",
-      "excerpt": "Rivian is going full-throttle on AI next year, prepping new hardware, revamping its in-car software, and integrating new AI models and services into Rivian Assistant.",
-      "body": "Rivian is going full-throttle on AI next year, prepping new hardware, revamping its in-car software, and integrating new AI models and services into Rivian Assistant.\n\nThis report, published by CNET, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Claude, Gpt. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to CNET using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Antuan Goodwin",
-      "date": "2026-12-11",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Claude",
-        "Gpt"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.cnet.com/home/electric-vehicles/rivian-ai-assistant-openai-gpt-live-claude-starbucks/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Rivian-Assistant-AI.png",
-      "source": "CNET",
+      "xpReward": 45,
+      "url": "https://arxiv.org/abs/2509.24372",
+      "image": "/images/feed/feed-320a41a2e631.png",
+      "source": "Hacker News",
       "isLive": true
     }
   ],
   "breakingNews": [
-    "9TO5MAC: iOS 27.3 launches next week: Here are my three favorite new features",
-    "DEV.TO: Hybrid search didn't beat embeddings on my MCP server",
-    "DEV.TO: Gaming Chat Reconnects Need 3 Checks (Message Order Before Delivery Guarantees)",
-    "DEV.TO: How AI Agents Work on Our Team: 30 Days of Data (Nov 10–Dec 10, 2026)",
-    "DEV.TO: Renaming without breaking XML serialization",
-    "DEV.TO: Domain lock states in the name.com Core API",
-    "DEV.TO: A Structured Product Launch Workflow for AI Teams That Ship Fast",
-    "BLEEPINGCOMPUTER: Ryanair data breach at payment provider impacts 500,000 passengers",
-    "DEV.TO: 35% More by Default: Snowflake Gen2 in 2027",
-    "9TO5MAC: Strava revamps its annual fitness recap with new insights, collectible cards, more"
+    "DEV.TO: My AI is not allowed to pick due dates",
+    "DEV.TO: Buying UK B2B email data in 2026: what to check, and what an AI agent should be able to do",
+    "DEV.TO: How to Revoke a JWT Before It Expires: Rotation, Denylists, and Versioned Tokens",
+    "DEV.TO: $10 vs. $29 AI Agent Subscriptions: What’s Left After Fees and Inference?",
+    "DEV.TO: Patching NetScaler Console to 14.1-74.36 With Change Control",
+    "DEV.TO: Shutdown Command Switches Explained for Windows 11",
+    "DEV.TO: Which developer tools sync agent context between VS Code, Cursor, and ChatGPT?",
+    "WIRED: WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+    "THE HACKER NEWS: NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "ANDROID AUTHORITY: Google is shutting down the Nest app: Do these 3 things before January 25"
   ],
   "sectionVideos": {}
 }
