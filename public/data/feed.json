@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-20T18:02:47.678Z",
+  "fetchedAt": "2026-12-20T22:00:21.567Z",
   "articles": [
     {
-      "id": "feed-c025568c0c72",
-      "title": "The Command Pattern: Turning Actions into Objects for Undo/Redo and Live Collaboration",
-      "excerpt": "Imagine a text editor where every button and shortcut calls methods directly on the editor object. That works at first — until you need Undo, a redo stack, macros, an audit log, or a second user on th…",
-      "body": "Imagine a text editor where every button and shortcut calls methods directly on the editor object. That works at first — until you need Undo , a redo stack , macros , an audit log , or a second user on the other side of the world editing the same document at the same time. Suddenly the direct method calls fall apart, because an action isn't data — it's buried inside a click handler you can't queue, serialize, send over the network, or play back later. The Command pattern solves this by doing something simple but powerful: it wraps an action — the receiver it targets, the parameters it needs, and the logic to perform and reverse it — into a first-class object with a standard interface. Once every action is an object, you can execute it, undo it, store it, queue it, log it, and transmit it.",
-      "author": "appex.uk",
+      "id": "feed-14843aafda30",
+      "title": "Multi-GPU Local LLM Scaling Without NVLink: PCIe AllReduce Math, Tensor vs. Pipeline Parallelism & Exact Flags",
+      "excerpt": "Buy two used RTX 3090s or two RTX 4090s, drop them into a PCIe 4.0 workstation motherboard, launch vLLM with --tensor-parallel-size 2 or llama-server across both cards, and wait for 2x tokens per seco…",
+      "body": "Buy two used RTX 3090s or two RTX 4090s, drop them into a PCIe 4.0 workstation motherboard, launch vLLM with --tensor-parallel-size 2 or llama-server across both cards, and wait for 2x tokens per second. In practice, you hit a wall immediately. Two PCIe-linked RTX 4090s running vLLM tensor parallelism typically deliver roughly 1.4x to 1.5x the throughput of one card rather than 2x (WillItRunAI vLLM Multi-GPU Guide). Even more counter-intuitively, adding a second pair of GPUs to turn a 2x NVLinked RTX 3090 (TP=2) box into a 4-GPU TP=4 ring actually dropped throughput by roughly 30% compared to running only the two NVLinked cards (r/LocalLLaMA 4x3090 NVLink Benchmark). That slowdown is not a driver quirk.",
+      "author": "Woojin LIM",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "software",
@@ -14,18 +14,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 52,
-      "url": "https://dev.to/appexuk/the-command-pattern-turning-actions-into-objects-for-undoredo-and-live-collaboration-5hci",
-      "image": "/images/feed/feed-c025568c0c72.webp",
+      "xpReward": 32,
+      "url": "https://dev.to/woojinlim530/multi-gpu-local-llm-scaling-without-nvlink-pcie-allreduce-math-tensor-vs-pipeline-parallelism--2j01",
+      "image": "/images/feed/feed-14843aafda30.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-fa1711a2556f",
-      "title": "An echo in another order passed the check: finest-tunes closes four holes in its conversation scorer",
-      "excerpt": "finest-tunes is a CC0 recipe for training a small language model on one person's own chat history and serving it as a Telegram bot. Nothing private is in the public repository: it holds code, syntheti…",
-      "body": "finest-tunes is a CC0 recipe for training a small language model on one person's own chat history and serving it as a Telegram bot. Nothing private is in the public repository: it holds code, synthetic chats, counts and the record of what was run. This piece reads the public tree at its tip bc12605 (2026-12-20). Row 3.7 of the acceptance table is the scripted-chat scorer: twelve short synthetic chats and one fifty-turn chat run through the bot's own memory window, and each reply is judged on being non-empty, not an echo, in the script of the message it answers, on topic, and likelier in its real context than in a shuffled one. The row is still landed : no adapter passes every check.",
-      "author": "Not ilya mozerov",
+      "id": "feed-a69bfc14ce3f",
+      "title": "Why We Replaced 27 Security MCP Servers With One Zero-Dependency MCP Server (+ Live Rug-Pull Probe)",
+      "excerpt": "If you give Claude Code, Cursor, or Windsurf ten separate MCP servers just to lint Terraform, Kubernetes, PostgreSQL migrations, GitHub Actions, Nginx, and IAM policies, two things happen immediately:…",
+      "body": "If you give Claude Code, Cursor, or Windsurf ten separate MCP servers just to lint Terraform, Kubernetes, PostgreSQL migrations, GitHub Actions, Nginx, and IAM policies, two things happen immediately: Tool schema bloat burns thousands of context tokens on every turn , making the model worse at selecting the right tool. Every extra third-party MCP server expands your rug-pull surface. When we statically audited 494 listings from the Official MCP Registry ( MCP Security Index ), 348 of 494 (70.4%) omitted an HTTP(S) source repository link for reviewers.",
+      "author": "Abaris",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "software",
@@ -33,18 +33,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 44,
-      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/an-echo-in-another-order-passed-the-check-finest-tunes-closes-four-holes-in-its-conversation-scorer-32n8",
-      "image": "/images/feed/feed-fa1711a2556f.webp",
+      "xpReward": 39,
+      "url": "https://dev.to/abaris_dev/why-we-replaced-27-security-mcp-servers-with-one-zero-dependency-mcp-server-live-rug-pull-probe-352p",
+      "image": "/images/feed/feed-a69bfc14ce3f.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-ae363072e11e",
-      "title": "One banned ingredient or one claim word can get an Amazon K-beauty listing suppressed — the pre-flight check",
-      "excerpt": "A K-beauty serum can sell fine in Seoul and still get suppressed on Amazon US — not because the product is fake, but because of one bullet: \"treats acne\". Or because of one preservative that is perfec…",
-      "body": "A K-beauty serum can sell fine in Seoul and still get suppressed on Amazon US — not because the product is fake, but because of one bullet: \"treats acne\" . Or because of one preservative that is perfectly normal in Korea but sits above its limit for the EU, or above a Korean cap once the label is converted. I pulled the live rule hits on three made-up Amazon SKUs today (2026-12-21): a BHA toner, a lip sleeping balm and a barrier serum. Two of the three came back with 9 and 6 restricted-ingredient findings plus 2 and 4 claim-word hits — before anyone even opened Seller Central. The third came back clean: 0 findings, 0 claim hits.",
-      "author": "Yuna K.",
+      "id": "feed-6c602677ac5d",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
+      "body": "\"If it replaces human creativity, then there's a problem.\"\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Software. As the situation continues to evolve, professionals and enthusiasts in the software development and engineering field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Anthony Ha",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "software",
@@ -52,18 +52,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 46,
-      "url": "https://dev.to/inventorintp/one-banned-ingredient-or-one-claim-word-can-get-an-amazon-k-beauty-listing-suppressed-the-53je",
-      "image": "/images/feed/feed-ae363072e11e.webp",
-      "source": "Dev.to",
+      "xpReward": 45,
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+      "source": "TechCrunch",
       "isLive": true
     },
     {
-      "id": "feed-12af2f49ef3f",
-      "title": "Refit: LLM-Driven Adaptation of MAPF to New Agents",
-      "excerpt": "Refit: LLM-Driven Adaptation of MAPF to New Agents A warehouse operations team deploys a new generation of autonomous mobile robots. The robots are 40 percent wider than the previous model, they sweep…",
-      "body": "Refit: LLM-Driven Adaptation of MAPF to New Agents A warehouse operations team deploys a new generation of autonomous mobile robots. The robots are 40 percent wider than the previous model, they sweep additional cells during turns, and their turning radii differ by heading direction. The multi-agent path finding (MAPF) solver that has been routing the fleet for two years now produces plans that collide. The solver assumes every agent occupies exactly one grid cell. The new robots do not. The engineering team faces the same problem that has plagued MAPF deployments for a decade: every new agent geometry demands a manual rewrite of the solver's collision-checking logic, constraint generation, and plan verification pipeline.",
-      "author": "Sharath",
+      "id": "feed-36e8e09114f5",
+      "title": "Ollama Modelfile Syntax Errors: How to Validate FROM, PARAMETER, and TEMPLATE Directives Before Running ollama create",
+      "excerpt": "Running ollama create my-model -f ./Modelfile looks deceptively simple—until a hand-edited config fails with a cryptic parser error, silently ignores an OpenAI-style parameter, or produces garbled cha…",
+      "body": "Running ollama create my-model -f ./Modelfile looks deceptively simple—until a hand-edited config fails with a cryptic parser error, silently ignores an OpenAI-style parameter, or produces garbled chat output because of one missing template brace. Unlike a Dockerfile , an Ollama Modelfile only supports seven official top-level directives: FROM , PARAMETER , TEMPLATE , SYSTEM , ADAPTER , LICENSE , and MESSAGE (plus # comments). Most local build failures come down to four repeatable mistakes. Here is how to spot and fix them before running ollama create . 1.",
+      "author": "PulpoKits",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "software",
@@ -71,18 +71,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 52,
-      "url": "https://dev.to/sharathjapa/refit-llm-driven-adaptation-of-mapf-to-new-agents-kig",
-      "image": "/images/feed/feed-12af2f49ef3f.webp",
+      "xpReward": 43,
+      "url": "https://dev.to/pulpokits/ollama-modelfile-syntax-errors-how-to-validate-from-parameter-and-template-directives-before-3nm3",
+      "image": "/images/feed/feed-36e8e09114f5.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-a67235969fc3",
-      "title": "Zero-Cookie First-Party Analytics & Anti-Token-Spraying in Node.js + SQLite (Law 25 & GDPR)",
-      "excerpt": "Most analytics tools force a trade-off: either drop third-party tracking cookies (requiring complex GDPR / Quebec Law 25 consent banners and leaking visitor metadata) or fly blind without knowing whic…",
-      "body": "Most analytics tools force a trade-off: either drop third-party tracking cookies (requiring complex GDPR / Quebec Law 25 consent banners and leaking visitor metadata) or fly blind without knowing which channels convert. For Omni360 , we built a 100% cookie-free, first-party analytics engine directly inside our Node.js + node:sqlite backend with zero third-party scripts and strict OWASP hardening. 1. Ephemeral Daily Visitor Hashes (Zero Stored IPs) Instead of storing IP addresses or setting persistent cookies/localStorage IDs, we compute a daily rotating HMAC-SHA256 hash in memory: const dayBucket = Math . floor ( Date . now ( ) / 86_400_000 ) ; const visitorHash = crypto . createHmac ( 'sha256' , ephemeralInMemorySecret ) . update ( `${dayBucket}|${ip}|${userAgent}` ) . digest ( 'hex' ) .",
-      "author": "Bertrand Milot",
+      "id": "feed-065e9ec55e67",
+      "title": "Designing a Missed-Call Recovery Workflow That Does Not Overpromise",
+      "excerpt": "Disclosure: I am Akoms Kayode, founder of AKOMS Agency Apex, and we sell web design, AI receptionist and automation services. This is a workflow design article, not a case study. Anything labelled as…",
+      "body": "Disclosure: I am Akoms Kayode, founder of AKOMS Agency Apex, and we sell web design, AI receptionist and automation services. This is a workflow design article, not a case study. Anything labelled as a concept is illustrative only and is not a client result. A missed call is a systems problem before it is a sales problem. If the only record is a number in a call log, nobody owns the follow-up, nobody knows why the person called, and nobody can tell whether the same failure keeps happening at lunch, after hours or during jobs.",
+      "author": "AKOMS Agency Apex",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "software",
@@ -90,114 +90,56 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 50,
-      "url": "https://dev.to/bertrand_milot/zero-cookie-first-party-analytics-anti-token-spraying-in-nodejs-sqlite-law-25-gdpr-2iia",
-      "image": "/images/feed/feed-a67235969fc3.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-9b65042144d8",
-      "title": "I Open-Sourced 15 Zero-Dependency Crypto Perp & Polymarket Quant Calculators in JS & Python",
-      "excerpt": "Most traders don't blow up because their thesis was wrong. They blow up because a small formula error quietly compounds: a liquidation price sitting inside their stop-loss, funding that bleeds margin…",
-      "body": "Most traders don't blow up because their thesis was wrong. They blow up because a small formula error quietly compounds: a liquidation price sitting inside their stop-loss, funding that bleeds margin every 8 hours, or a \"high-conviction\" Polymarket bet sized at Full Kelly. None of these are exotic. They're arithmetic, and arithmetic is testable. I open-sourced the math behind 15 free browser calculators as pure, zero-dependency functions in JavaScript and Python, backed by 57 passing unit tests. This post walks through the four leaks I see most often, with the actual code. 1. Isolated liquidation vs.",
-      "author": "StaRK Systems",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Python"
-      ],
-      "featured": true,
-      "xpReward": 30,
-      "url": "https://dev.to/starksystems/i-open-sourced-15-zero-dependency-crypto-perp-polymarket-quant-calculators-in-js-python-45if",
-      "image": "/images/feed/feed-9b65042144d8.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-f878d95c9316",
-      "title": "How I automated a simple note making App with no GPU 8 GB RAM",
-      "excerpt": "AI_Transcription_Tools:Designing_a_Simple_Note_Making_Application Summary As an individual with a 10-5 job, I was looking for a way to simplify my workflow and create a note-making application. I deci…",
-      "body": "AI_Transcription_Tools:Designing_a_Simple_Note_Making_Application Summary As an individual with a 10-5 job, I was looking for a way to simplify my workflow and create a note-making application. I decided to use OpenAI's Olama, Whisperflow, and FFmpeg technologies to create a simple AI tool that can convert audio to simple note-making applications. Challenges Creating a well-structured document and publishing it on the internet was challenging. I had to sit down and write every word, sentence, and think of everything myself. Additionally, my typing speed was slow (around 30 words per minute), making it difficult to work on this skill. Another challenge was designing a structure for users that could be recognized by websites like https://dev.to or LinkedIn.",
-      "author": "Soumen Mitra",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://dev.to/soumenmitra/how-i-automated-a-simple-note-making-app-with-no-gpu-8-gb-ram-2o71",
-      "image": "/images/feed/feed-f878d95c9316.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-1d481f7d1a56",
-      "title": "Change these settings on your Blink security cameras right away",
-      "excerpt": "Ensure your footage is secure, and stop your camera from draining its battery.",
-      "body": "Ensure your footage is secure, and stop your camera from draining its battery.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Robin Bea)",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
       "xpReward": 37,
-      "url": "https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/",
-      "image": "/images/feed/feed-1d481f7d1a56.jpg",
-      "source": "Engadget",
+      "url": "https://dev.to/akoms_agency_apex/designing-a-missed-call-recovery-workflow-that-does-not-overpromise-3lgn",
+      "image": "/images/feed/feed-065e9ec55e67.webp",
+      "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-fc12e853132b",
-      "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
-      "excerpt": "Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to the Japan Fair Trade Commission. more…",
-      "body": "Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to the Japan Fair Trade Commission. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone, Smartwatch. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "id": "feed-ad42f13190a1",
+      "title": "Exactly one true claim: brute-forcing a truth-and-lies lamp puzzle in 128 states",
+      "excerpt": "Moth Alibis is a small logic puzzle on JumpBud: a row of lamps (four to seven of them), a few witnesses, and one rule. Every witness makes two claims about which lamps were lit, and exactly one of eac…",
+      "body": "Moth Alibis is a small logic puzzle on JumpBud: a row of lamps (four to seven of them), a few witnesses, and one rule. Every witness makes two claims about which lamps were lit, and exactly one of each witness's two claims is true . You also know how many lamps were lit. Tap lamps on or off, press Check, and the case is solved when the count matches and every witness has one true claim. The game is 159 lines of JavaScript and the four cases are just strings. I wanted to know whether each case really has one answer, and whether every witness pulls its weight. With at most 7 lamps there are only 128 states, so I tried all of them. The data format A letter means \"lit\", a leading !",
+      "author": "JumpBud",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 53,
+      "url": "https://dev.to/cx858888prog/exactly-one-true-claim-brute-forcing-a-truth-and-lies-lamp-puzzle-in-128-states-32a1",
+      "image": "/images/feed/feed-ad42f13190a1.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-d8f1c428e465",
+      "title": "Stop processing events out of order: per-key ordering on RabbitMQ in .NET",
+      "excerpt": "The bug that shows up when you scale A carrier scans a parcel three times: picked up, in transit, delivered. Each scan is an event, and a consumer stores the latest status of the shipment: public seal…",
+      "body": "The bug that shows up when you scale A carrier scans a parcel three times: picked up, in transit, delivered. Each scan is an event, and a consumer stores the latest status of the shipment: public sealed record ParcelScanned ( Guid ShipmentId , int Sequence , ShipmentStatus Status ) ; public sealed class ParcelScannedConsumer ( TrackingDbContext db ) : IConsumer &lt; ParcelScanned &gt; { public async Task ConsumeAsync ( IMessageContext &lt; ParcelScanned &gt; messageContext , CancellationToken cancellationToken = default ) { var scan = messageContext . Message ; var shipment = await db . Shipments . SingleAsync ( s =&gt; s . Id == scan . ShipmentId , cancellationToken ) ; shipment . Status = scan . Status ; await db .",
+      "author": "Vulthil",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://dev.to/vulthil/stop-processing-events-out-of-order-per-key-ordering-on-rabbitmq-in-net-5ec9",
+      "image": "/images/feed/feed-d8f1c428e465.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-380ae27af34c",
+      "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+      "excerpt": "Monday, December 21, is the deadline to submit a claim in Apple’s $250 million settlement over delayed Siri and Apple Intelligence features. If you purchased one of seven eligible iPhone models, you c…",
+      "body": "Monday, December 21, is the deadline to submit a claim in Apple’s $250 million settlement over delayed Siri and Apple Intelligence features. If you purchased one of seven eligible iPhone models, you c — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
       "author": "Zac Hall",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Iphone",
-        "Smartwatch"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
-      "image": "/images/feed/feed-fc12e853132b.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-80e67e4c6c93",
-      "title": "How to turn off the MacBook Pro glowing LED logo",
-      "excerpt": "After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution.",
-      "body": "After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Macbook. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Filipe Espósito)",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Macbook"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/",
-      "image": "/images/feed/feed-80e67e4c6c93.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-42801290a290",
-      "title": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
-      "excerpt": "iPhone Duo has been a wonderful phone to use, but that doesn’t mean it’s perfect. Hardware wise, I’m actually quite happy with it – except for a lack of face unlock on the inner display. On the softwa…",
-      "body": "iPhone Duo has been a wonderful phone to use , but that doesn’t mean it’s perfect. Hardware wise, I’m actually quite happy with it – except for a lack of face unlock on the inner display. On the software side of things, though, there’s a handful of things I’d like to see Apple improve on. more…",
-      "author": "Michael Burkhardt",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "gadgets",
@@ -205,56 +147,18 @@
         "Iphone"
       ],
       "featured": false,
-      "xpReward": 40,
-      "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/",
-      "image": "/images/feed/feed-42801290a290.jpg",
+      "xpReward": 37,
+      "url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
+      "image": "/images/feed/feed-380ae27af34c.jpg",
       "source": "9to5Mac",
       "isLive": true
     },
     {
-      "id": "feed-94eee98ce74c",
-      "title": "11 Gmail alternatives with better privacy protections",
-      "excerpt": "If you don't want your email to come at the expense of your privacy, give these alternative email services a look.",
-      "body": "If you don't want your email to come at the expense of your privacy, give these alternative email services a look.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Max Sheridan)",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 43,
-      "url": "https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/",
-      "image": "/images/feed/feed-94eee98ce74c.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-52316d0187f1",
-      "title": "4 warning signs a Play Store app could threaten your security",
-      "excerpt": "Shady app listings often give themselves away. Four red flags reveal trouble early, helping you decide what deserves space on any Android handset.",
-      "body": "Shady app listings often give themselves away. Four red flags reveal trouble early, helping you decide what deserves space on any Android handset.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Vincent Arogya)",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://www.engadget.com/2345432/signs-play-store-app-threatens-security/",
-      "image": "/images/feed/feed-52316d0187f1.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-433aa5255e13",
-      "title": "Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time",
-      "excerpt": "Avengers: Doomsday is estimated to have made $365 million during its first weekend in theaters",
-      "body": "The first estimates for Avengers: Doomsday's opening weekend gross are in, and it has clinched the record for the highest domestic opening of all time from Spider-Man: Brand New Day . While Avengers: Doomsday didn't approach the $400 million heights some analysts hoped for, Deadline reports it still made a wildly impressive $365 million.",
-      "author": "Tomas Franzese",
+      "id": "feed-29cc34080e66",
+      "title": "Physical Disc Sales Are Surging All Over… Except For Gaming",
+      "excerpt": "Vinyl is selling like it’s the ‘80s again and Best Buy is retreating to DVDs, but when players get burnt out on digital game stores what options will they have?",
+      "body": "Vinyl is selling like it’s the ‘80s again and Best Buy is retreating to DVDs, but when players get burnt out on digital game stores what options will they have?\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Zack Kotzer",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "gaming",
@@ -262,18 +166,76 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 30,
-      "url": "https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/",
-      "image": "/images/feed/feed-433aa5255e13.jpg",
+      "xpReward": 47,
+      "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
+      "image": "/images/feed/feed-29cc34080e66.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-49605abf7fb5",
+      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+      "excerpt": "SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan.",
+      "body": "We'll have to wait at least another day to watch SpaceX's Starship fly again. SpaceX wanted to launch the 16th test flight of Starship , the biggest and most powerful rocket ever built, this afternoon (Dec. 20) from its Starbase site in South Texas. But a technical issue scuttled that plan with about 20 minutes left on the countdown clock. \"We had a leak on the ground side in our propellant loading system, so we are done for today,\" SpaceX spokesperson Dan Huot said during the company's launch webcast today. SpaceX's Starship megarocket stands on the pad at Starbase in Texas on Dec. 20, 2026, ahead of the vehicle's planned 16th test flight. A launch attempt that day was scuttled by a propellant leak.",
+      "author": " Mike Wall ",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Spacex",
+        "Starship"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+      "image": "/images/feed/feed-49605abf7fb5.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-ca0994958077",
+      "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+      "excerpt": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…",
+      "body": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "9to5Google",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Iphone"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+      "image": "/images/feed/feed-ca0994958077.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-9c77f73cdd1c",
+      "title": "63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote",
+      "excerpt": "In Peanuts, it's Sally Brown vs. school",
+      "body": "Charlie Brown might be the unluckiest character in the Western canon. The degree to which the universe conspires to dump misfortune directly on his head over and over is the beating heart of Charles Schulz's Peanuts . If you've got any problems at all, you can check in on good ol' Charlie Brown and be slightly cheered up by the knowledge that at least you've got it better than him.",
+      "author": "Thomas Hindmarch",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/",
+      "image": "/images/feed/feed-9c77f73cdd1c.jpg",
       "source": "Polygon",
       "isLive": true
     },
     {
-      "id": "feed-2d0d2cd0322e",
-      "title": "We Used to Be a Proper Country With Glorious Arcades — Here’s Proof",
-      "excerpt": "Atlas Arcadia co-founder David Bishop talks to Polygon about preserving the arcade culture of the '90s and '00s",
-      "body": "Across America, countless third spaces like shopping malls, all-ages clubs, movie theaters, and arcades have disappeared over the last couple of decades due to a surge in digital alternatives and rising real estate costs. Now, a trio of games industry veterans is working to preserve the history of one of those vanishing spaces — arcades.",
-      "author": "Matt Patches",
+      "id": "feed-54ff01ca50ed",
+      "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+      "excerpt": "Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology.",
+      "body": "Epic Games has begun sending out email notices about changes to its Terms of Service taking effect in January. These terms will apply to all of its games, such as Fortnite , Rocket League , and Fall Guys . Most fans usually brush off Terms of Service update, but these might be of interest.",
+      "author": "Ashely Claudino",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "gaming",
@@ -281,18 +243,37 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 48,
-      "url": "https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades/",
-      "image": "/images/feed/feed-2d0d2cd0322e.jpg",
+      "xpReward": 54,
+      "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+      "image": "/images/feed/feed-54ff01ca50ed.jpg",
       "source": "Polygon",
       "isLive": true
     },
     {
-      "id": "feed-4fb92dc48e41",
-      "title": "5 recent Gmail features every Android user should know",
-      "excerpt": "The Gmail app for Android can do several more helpful things thanks to recent updates. Give these a try on your phone.",
-      "body": "The Gmail app for Android can do several more helpful things thanks to recent updates. Give these a try on your phone.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Vincent Arogya)",
+      "id": "feed-41d064f6e384",
+      "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
+      "excerpt": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.",
+      "body": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Filipe Espósito)",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Iphone"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+      "image": "/images/feed/feed-41d064f6e384.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-141fb77148e8",
+      "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+      "excerpt": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
+      "body": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Yoni Yardeni)",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "gadgets",
@@ -300,67 +281,144 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 53,
-      "url": "https://www.engadget.com/2345442/recent-gmail-features-every-android-user-should-know/",
-      "image": "/images/feed/feed-4fb92dc48e41.jpg",
+      "xpReward": 32,
+      "url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+      "image": "/images/feed/feed-141fb77148e8.jpg",
       "source": "Engadget",
       "isLive": true
     },
     {
-      "id": "feed-31bbe367fcfb",
-      "title": "Dan Da Dan Will Officially Receive The Feature Film Treatment In 2028",
-      "excerpt": "A third season of the anime will also air before the first-ever Dan Da Dan movie",
-      "body": "At Jump Festa 2027, Dan Da Dan fans got some great news. Not only is the show coming back for a third season very soon, but we also got confirmation that a feature film based on the popular manga and anime is in the works for 2028.",
-      "author": "Tomas Franzese",
+      "id": "feed-49cb9ed64a69",
+      "title": "The 10 Most Exciting Anime Trailers And Announcements From Jump Festa 2027",
+      "excerpt": "My Hero Academia, Spy x Family, and Dandadan were among some of the featured announcements at this years Jump Festa",
+      "body": "My Hero Academia, Spy x Family, and Dandadan were among some of the featured announcements at this years Jump Festa\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Lewis Parker",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "gaming",
       "tags": [
         "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://kotaku.com/the-10-most-exciting-anime-trailers-and-announcements-from-jump-festa-2027-2001011415",
+      "image": "/images/feed/feed-49cb9ed64a69.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-59344cc94afd",
+      "title": "5 signs you need to replace your home security camera",
+      "excerpt": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.",
+      "body": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Jack Whitcombe)",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+      "image": "/images/feed/feed-59344cc94afd.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-970aae1b9d8e",
+      "title": "Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’",
+      "excerpt": "While getting a read on the silent majority is tough, Max Nichols says creating a successful multiplayer experience is a delicate art of balancing reality and perception",
+      "body": "While getting a read on the silent majority is tough, Max Nichols says creating a successful multiplayer experience is a delicate art of balancing reality and perception\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Zack Kotzer",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
+      "image": "/images/feed/feed-970aae1b9d8e.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-d8ee4fc0897d",
+      "title": "5 underrated Xbox Series X features you'll want to use",
+      "excerpt": "The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.",
+      "body": "The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Filipe Espósito)",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
+      "image": "/images/feed/feed-d8ee4fc0897d.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-d9c8260c709b",
+      "title": "3 cool AI features you can try on your Apple Watch",
+      "excerpt": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
+      "body": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Apple Watch. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Erin Carson)",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Apple Watch"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+      "image": "/images/feed/feed-d9c8260c709b.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-a2c92cd09b5f",
+      "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+      "excerpt": "If you're a fan of video games about video games and have a strong tolerance for horror, this cult classic is well worth checking out.",
+      "body": "More often than not, video games with a dating mechanic are an all-you-can-eat buffet. Picture it: you're the aloof transfer student who's somehow managed to mesmerize everyone from the class president to the captain of the basketball team in a matter of days. Or the hero who's out to save the world from mortal peril with the power of stunning good looks and friendship.",
+      "author": "Jen Glennon",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Xbox",
+        "Game"
       ],
       "featured": false,
       "xpReward": 31,
-      "url": "https://www.polygon.com/dan-da-dan-movie-season-3/",
-      "image": "/images/feed/feed-31bbe367fcfb.jpg",
+      "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
+      "image": "/images/feed/feed-a2c92cd09b5f.jpg",
       "source": "Polygon",
       "isLive": true
     },
     {
-      "id": "feed-0293cc4d93b3",
-      "title": "What free games are on Epic Games Store today (Dec. 20)?",
-      "excerpt": "The Epic Games Store is giving away a new free PC game each day until the end of the year.",
-      "body": "Epic gets generous this time of year, giving away a great new free PC game each day until the end of the year. They're always a mystery, and are only available to claim for 24 hours. Today's game is a much-loved RPG.",
-      "author": "Austin Manchester",
+      "id": "feed-29beeeaba6c4",
+      "title": "You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price",
+      "excerpt": "There's a good chance the PS6 and Xbox Helix are officially revealed in 2027. There's an even bigger chance that you'll absolutely hate their price tags.",
+      "body": "In so many ways, 2026 was a nightmare for gaming hardware , pretty much across the board. And while there’s likely going to be some cool shit arriving in 2027, it’s important to remember that a lot of the forces that made buying any kind of gaming hardware expensive over the past 12 months are still going to be there in the new year. High prices through 2026 had a huge impact on things like the Steam Machine. Valve’s little mini-PC-console-hybrid was always going to be a bit of a niche device, but when it launched for $1,049 – mostly on the back of ludicrous RAM prices – it quickly faded into obscurity, as much as I love the little thing. In 2027, a lot of the gaming hardware we’re going to see will be much more mainstream than Steam’s odd cube.",
+      "author": "Matt Purslow",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "gaming",
       "tags": [
-        "Gaming"
+        "Xbox"
       ],
       "featured": false,
-      "xpReward": 34,
-      "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
-      "image": "/images/feed/feed-0293cc4d93b3.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-5b1a6e14aaf5",
-      "title": "Chainsaw Man Anime Returns For The Thrilling Assassins Arc Next Summer",
-      "excerpt": "Chainsaw Man - Assassins Arc is less than a year away",
-      "body": "Chainsaw Man fans got great news at Jump Festa 2027, as the release window for the Assassins Arc TV anime was announced. The latest teaser trailer has already hit 3 million views too, as it offers up an early look at the beautiful animation MAPPA is working on.",
-      "author": "Tomas Franzese",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://www.polygon.com/chainsaw-man-assassins-arc-release-window/",
-      "image": "/images/feed/feed-5b1a6e14aaf5.png",
-      "source": "Polygon",
+      "xpReward": 44,
+      "url": "https://www.ign.com/articles/you-might-see-the-ps6-and-xbox-helix-in-2027-but-youll-absolutely-hate-the-price",
+      "image": "/images/feed/feed-29beeeaba6c4.jpg",
+      "source": "IGN",
       "isLive": true
     },
     {
@@ -376,48 +434,10 @@
         "Hacker"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 49,
       "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
       "image": "/images/feed/feed-63d960f59687.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-9f376b685d4e",
-      "title": "Dune Star Timothée Chalamet Ends SNL With Plea To Regulate AI: ‘Because We Don’t All Want To Fucking Die’",
-      "excerpt": "While Frank Herbert's novels proposed more radical action, Chalamet deployed radical language in a message to lawmakers watching late night TV",
-      "body": "While Frank Herbert's novels proposed more radical action, Chalamet deployed radical language in a message to lawmakers watching late night TV\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zack Kotzer",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://kotaku.com/dune-star-timothee-chalamet-ends-snl-with-plea-to-regulate-ai-because-we-dont-all-want-to-fucking-die-2001011409",
-      "image": "/images/feed/feed-9f376b685d4e.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-12f3b39b8cee",
-      "title": "Control Resonant’s Creators on Why Trans Fans See Themselves in Dylan",
-      "excerpt": "Remedy's director and actor Sean Durrie discuss how the Control character's connection to Jesse has sparked theories going into Control 3.",
-      "body": "Could Control Resonant be read as a story about a transgender person discovering who they are? That interpretation has been made rounds since the game’s September release thanks to main character Dylan Faden, whose identity and relationship to his sister Jesse are all tangled up in questions of selfhood.",
-      "author": "Matt Patches",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://www.polygon.com/control-resonant-dylan-trans-theories/",
-      "image": "/images/feed/feed-12f3b39b8cee.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -433,7 +453,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 35,
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
       "image": "/images/feed/feed-d8f7bc240a1c.jpg",
       "source": "Space.com",
@@ -452,7 +472,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 33,
+      "xpReward": 41,
       "url": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy/",
       "image": "/images/feed/feed-f48d1dbaf4fb.png",
       "source": "CleanTechnica",
@@ -471,7 +491,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 32,
       "url": "https://cleantechnica.com/2026/12/20/fervos-geothermal-pilot-recovered-70-of-its-water-cape-targets-more-than-99/",
       "image": "/images/feed/feed-7a610ec0ea40.png",
       "source": "CleanTechnica",
@@ -490,7 +510,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 48,
+      "xpReward": 38,
       "url": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/",
       "image": "/images/feed/feed-2f417931d9e7.jpg",
       "source": "Electrek",
@@ -509,7 +529,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 51,
       "url": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die",
       "image": "/images/feed/feed-d224dac0525c.jpg",
       "source": "Space.com",
@@ -528,29 +548,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 39,
       "url": "https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/",
       "image": "/images/feed/feed-dc2a6bfe808e.jpg",
       "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-e639f4ce2008",
-      "title": "Block Anthropic traffic from your websites",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "ashbreaker",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Anthropic"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://github.com/LEXUGE/robotic",
-      "image": "/images/feed/feed-e639f4ce2008.png",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -566,7 +567,7 @@
         "Openai"
       ],
       "featured": false,
-      "xpReward": 36,
+      "xpReward": 49,
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "image": "/images/feed/feed-e3c49bf4f529.jpg",
       "source": "The Verge",
@@ -585,7 +586,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 44,
+      "xpReward": 50,
       "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
       "image": "/images/feed/feed-0f1e1c55a5c7.jpg",
       "source": "Space.com",
@@ -604,7 +605,7 @@
         "Openai"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 41,
       "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
       "image": "/images/feed/feed-0b30e2651afa.jpg",
       "source": "Wired",
@@ -623,7 +624,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 35,
       "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
       "image": "/images/feed/feed-8416e6bbe843.jpg",
       "source": "NASA Breaking News",
@@ -643,7 +644,7 @@
         "Starship"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 44,
       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
       "image": "/images/feed/feed-552f8ef7b325.jpg",
       "source": "Space.com",
@@ -662,7 +663,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 50,
       "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
       "image": "/images/feed/feed-5b640f983156.jpg",
       "source": "Electrek",
@@ -700,29 +701,10 @@
         "Ev"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 44,
       "url": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/",
       "image": "/images/feed/feed-00acf760649f.jpg",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-5561e2b5ffae",
-      "title": "Don't pay Claude API rates",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Claude. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "lukasschwab",
-      "date": "2026-12-19",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Claude"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "image": "/images/topics/topic-ai-ml.png",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -738,7 +720,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 54,
+      "xpReward": 34,
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
       "source": "TechCrunch",
@@ -757,7 +739,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 46,
+      "xpReward": 35,
       "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
       "image": "/images/feed/feed-34ee20fe1b9b.jpg",
       "source": "9to5Mac",
@@ -777,29 +759,9 @@
         "Starship"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 37,
       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
       "image": "/images/feed/feed-3edcdefe57c7.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-cfda15075e70",
-      "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today",
-      "excerpt": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
-      "body": "SpaceX is counting down to launch its Starship Flight 16 mission no earlier than Sunday, Dec. 20, at 4 p.m. EST (2100 GMT) from Starbase, Texas. Starship Flight 16 will attempt landings of its Super Heavy and Ship rocket stages, making history with the first full recovery of an orbital rocket. Starship Flight 16 will also deploy 24 Starlink V3 internet satellites into orbit on the 22.5-hour mission. Follow our Starship Flight 15 coverage here as SpaceX completes its final prelaunch work for the launch, which also deployed 26 new Starlink V3 satellites into orbit. Starship Flight 16 livestream | Flight 15 recap | SpaceX | Starship Starship Die Cast Rocket Model $47.99 on Amazon . Even if you can't see SpaceX's Starship in person, you can score a model of your own.",
-      "author": " Tariq Malik ",
-      "date": "2026-12-19",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Spacex",
-        "Starship"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
-      "image": "/images/feed/feed-cfda15075e70.jpg",
       "source": "Space.com",
       "isLive": true
     },
@@ -816,7 +778,7 @@
         "Malware"
       ],
       "featured": false,
-      "xpReward": 54,
+      "xpReward": 30,
       "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "image": "/images/feed/feed-40dc573059c2.jpg",
       "source": "BleepingComputer",
@@ -835,29 +797,10 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 49,
       "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "image": "/images/feed/feed-ecd0fad2c987.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-f5e520a9d936",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "excerpt": "See also https://twitter.com/ylecun/status/2134295429923676256",
-      "body": "See also https://twitter.com/ylecun/status/2134295429923676256\n\nThis report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "fauigerzigerk",
-      "date": "2026-12-19",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Anthropic"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "image": "/images/topics/topic-ai-ml.png",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -873,7 +816,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 51,
+      "xpReward": 44,
       "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
       "image": "/images/feed/feed-5ba3bfdccb9f.png",
       "source": "The Hacker News",
@@ -892,7 +835,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 32,
       "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
       "image": "/images/feed/feed-3168de08d3d1.png",
       "source": "The Hacker News",
@@ -912,7 +855,7 @@
         "Hacker"
       ],
       "featured": false,
-      "xpReward": 42,
+      "xpReward": 40,
       "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
       "image": "/images/feed/feed-ad8422c48c22.jpg",
       "source": "The Hacker News",
@@ -936,19 +879,76 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
       "source": "TechCrunch",
       "isLive": true
+    },
+    {
+      "id": "feed-3cd878e18162",
+      "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
+      "excerpt": "The big AI brands are pulling out all the stops before the end of the year.",
+      "body": "The big AI brands are pulling out all the stops before the end of the year.\n\nThis report, published by CNET, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to CNET using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Blake Stimac",
+      "date": "2026-12-18",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/",
+      "image": "/images/feed/feed-3cd878e18162.jpg",
+      "source": "CNET",
+      "isLive": true
+    },
+    {
+      "id": "feed-0e0621b8ee3c",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode…",
+      "body": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode — a development drawing significant attention in the artificial intelligence and machine learning space.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Rebecca Bellan",
+      "date": "2026-12-18",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Anthropic"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+      "source": "TechCrunch",
+      "isLive": true
+    },
+    {
+      "id": "feed-7fd6c68d18be",
+      "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+      "excerpt": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
+      "body": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.\n\nThis report, published by ZDNet, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Chatgpt. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to ZDNet using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Maria Diaz",
+      "date": "2026-12-18",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Chatgpt"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/openaiabstractGettyImages-2280120585.jpg",
+      "source": "ZDNet",
+      "isLive": true
     }
   ],
   "breakingNews": [
-    "DEV.TO: The Command Pattern: Turning Actions into Objects for Undo/Redo and Live Collaboration",
-    "DEV.TO: An echo in another order passed the check: finest-tunes closes four holes in its conversation scorer",
-    "DEV.TO: One banned ingredient or one claim word can get an Amazon K-beauty listing suppressed — the pre-flight check",
-    "DEV.TO: Refit: LLM-Driven Adaptation of MAPF to New Agents",
-    "DEV.TO: Zero-Cookie First-Party Analytics & Anti-Token-Spraying in Node.js + SQLite (Law 25 & GDPR)",
-    "DEV.TO: I Open-Sourced 15 Zero-Dependency Crypto Perp & Polymarket Quant Calculators in JS & Python",
-    "DEV.TO: How I automated a simple note making App with no GPU 8 GB RAM",
-    "ENGADGET: Change these settings on your Blink security cameras right away",
-    "9TO5MAC: Apple plans to open up three iPhone features to third-party smartwatches in Japan",
-    "ENGADGET: How to turn off the MacBook Pro glowing LED logo"
+    "DEV.TO: Multi-GPU Local LLM Scaling Without NVLink: PCIe AllReduce Math, Tensor vs. Pipeline Parallelism & Exact Flags",
+    "DEV.TO: Why We Replaced 27 Security MCP Servers With One Zero-Dependency MCP Server (+ Live Rug-Pull Probe)",
+    "TECHCRUNCH: ‘Dune’ director says ‘there’s no AI in the film’",
+    "DEV.TO: Ollama Modelfile Syntax Errors: How to Validate FROM, PARAMETER, and TEMPLATE Directives Before Running ollama create",
+    "DEV.TO: Designing a Missed-Call Recovery Workflow That Does Not Overpromise",
+    "DEV.TO: Exactly one true claim: brute-forcing a truth-and-lies lamp puzzle in 128 states",
+    "DEV.TO: Stop processing events out of order: per-key ordering on RabbitMQ in .NET",
+    "9TO5MAC: Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+    "KOTAKU: Physical Disc Sales Are Surging All Over… Except For Gaming",
+    "SPACE.COM: Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)"
   ],
   "sectionVideos": {}
 }
