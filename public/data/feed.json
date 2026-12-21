@@ -1,156 +1,385 @@
 {
-  "fetchedAt": "2026-12-20T22:00:21.567Z",
+  "fetchedAt": "2026-12-21T00:56:29.621Z",
   "articles": [
     {
-      "id": "feed-14843aafda30",
-      "title": "Multi-GPU Local LLM Scaling Without NVLink: PCIe AllReduce Math, Tensor vs. Pipeline Parallelism & Exact Flags",
-      "excerpt": "Buy two used RTX 3090s or two RTX 4090s, drop them into a PCIe 4.0 workstation motherboard, launch vLLM with --tensor-parallel-size 2 or llama-server across both cards, and wait for 2x tokens per seco…",
-      "body": "Buy two used RTX 3090s or two RTX 4090s, drop them into a PCIe 4.0 workstation motherboard, launch vLLM with --tensor-parallel-size 2 or llama-server across both cards, and wait for 2x tokens per second. In practice, you hit a wall immediately. Two PCIe-linked RTX 4090s running vLLM tensor parallelism typically deliver roughly 1.4x to 1.5x the throughput of one card rather than 2x (WillItRunAI vLLM Multi-GPU Guide). Even more counter-intuitively, adding a second pair of GPUs to turn a 2x NVLinked RTX 3090 (TP=2) box into a 4-GPU TP=4 ring actually dropped throughput by roughly 30% compared to running only the two NVLinked cards (r/LocalLLaMA 4x3090 NVLink Benchmark). That slowdown is not a driver quirk.",
-      "author": "Woojin LIM",
-      "date": "2026-12-20",
+      "id": "feed-761d37eb585f",
+      "title": "10 Days Until Germany's Jan 2027 E-Invoice Mandate: Generating Hybrid ZUGFeRD 2.3 PDFs in Pure Node.js (Zero JVM)",
+      "excerpt": "Germany's January 1, 2027 B2B e-invoicing milestone is now 10 days away (German companies over €800,000 prior-year revenue must start issuing structured EN 16931 invoices, with all remaining German B2…",
+      "body": "Germany's January 1, 2027 B2B e-invoicing milestone is now 10 days away (German companies over €800,000 prior-year revenue must start issuing structured EN 16931 invoices, with all remaining German B2B businesses following in 2028). If your SaaS bills German clients via Stripe, exporting valid XRechnung XML is only half the problem. German finance teams want EN 16931 XML for automated DATEV / sevdesk ingestion, and a normal visual PDF that humans can open without an XML viewer. That is why hybrid ZUGFeRD 2.3 / Factur-X PDFs (a human-readable invoice PDF with the validated CII XML embedded inside) are so popular in practice. Most tutorials tell you to deploy a heavy Java JVM stack (Mustangproject / Apache PDFBox) just to generate or parse hybrid ZUGFeRD files.",
+      "author": "osborn",
+      "date": "2026-12-21",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 32,
-      "url": "https://dev.to/woojinlim530/multi-gpu-local-llm-scaling-without-nvlink-pcie-allreduce-math-tensor-vs-pipeline-parallelism--2j01",
-      "image": "/images/feed/feed-14843aafda30.webp",
+      "xpReward": 35,
+      "url": "https://dev.to/s_l_d1e1e748350b92d29c733/10-days-until-germanys-jan-2027-e-invoice-mandate-generating-hybrid-zugferd-23-pdfs-in-pure-1o3f",
+      "image": "/images/feed/feed-761d37eb585f.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-a69bfc14ce3f",
-      "title": "Why We Replaced 27 Security MCP Servers With One Zero-Dependency MCP Server (+ Live Rug-Pull Probe)",
-      "excerpt": "If you give Claude Code, Cursor, or Windsurf ten separate MCP servers just to lint Terraform, Kubernetes, PostgreSQL migrations, GitHub Actions, Nginx, and IAM policies, two things happen immediately:…",
-      "body": "If you give Claude Code, Cursor, or Windsurf ten separate MCP servers just to lint Terraform, Kubernetes, PostgreSQL migrations, GitHub Actions, Nginx, and IAM policies, two things happen immediately: Tool schema bloat burns thousands of context tokens on every turn , making the model worse at selecting the right tool. Every extra third-party MCP server expands your rug-pull surface. When we statically audited 494 listings from the Official MCP Registry ( MCP Security Index ), 348 of 494 (70.4%) omitted an HTTP(S) source repository link for reviewers.",
-      "author": "Abaris",
-      "date": "2026-12-20",
+      "id": "feed-a08f66acf3ee",
+      "title": "A $200,000 California equipment year: the December laser is exactly 40% of the test, and $1 more flips the year",
+      "excerpt": "In 2027 a California fabrication shop replaces two machines, both 7-year property: a $120,000 CNC router put in service on 15 March 2027 (acquired 1 February) and an $80,000 fiber laser put in service…",
+      "body": "In 2027 a California fabrication shop replaces two machines, both 7-year property: a $120,000 CNC router put in service on 15 March 2027 (acquired 1 February) and an $80,000 fiber laser put in service on 10 December 2027 (acquired 15 November). Both are 100% business use, against $400,000 of taxable business income, in a 24% federal bracket with a 9.3% California rate. Run the year through the free Section 179 calculator : the federal answer is the same in every door — $200,000 deducted, $48,000 of federal tax — but the California deduction runs from $28,580 to $51,606 depending on one election and one date, and the December laser sits exactly on the 40% mid-quarter line.",
+      "author": "gjsdly1-star",
+      "date": "2026-12-21",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 39,
-      "url": "https://dev.to/abaris_dev/why-we-replaced-27-security-mcp-servers-with-one-zero-dependency-mcp-server-live-rug-pull-probe-352p",
-      "image": "/images/feed/feed-a69bfc14ce3f.webp",
+      "xpReward": 38,
+      "url": "https://dev.to/gjsdly1star/a-200000-california-equipment-year-the-december-laser-is-exactly-40-of-the-test-and-1-more-41d7",
+      "image": "/images/feed/feed-a08f66acf3ee.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-6c602677ac5d",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
-      "body": "\"If it replaces human creativity, then there's a problem.\"\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Software. As the situation continues to evolve, professionals and enthusiasts in the software development and engineering field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Anthony Ha",
-      "date": "2026-12-20",
+      "id": "feed-4c680f733f79",
+      "title": "How We Verify Long Grocery Receipt Totals and Line Discounts Against the Original Photo in SwiftUI",
+      "excerpt": "Most grocery apps fail at the exact moment people stop using them: manual data entry after unloading groceries. On the other hand, apps that claim \"100% automatic fridge inventory tracking\" quietly br…",
+      "body": "Most grocery apps fail at the exact moment people stop using them: manual data entry after unloading groceries . On the other hand, apps that claim \"100% automatic fridge inventory tracking\" quietly break trust the moment you cook dinner, share leftovers, or throw out half a bag of spinach. When building SlipFresh (native SwiftUI for iPhone &amp; iPad, iOS 17+), we chose a much stricter design: 1. Receipt-first ground truth (verify every line against the image) Supermarket receipts are messy—abbreviated SKU codes like KS FR 2DZ , multi-buy promos, weighted produce, bottle deposits, and tax splits.",
+      "author": "Feng Zhang",
+      "date": "2026-12-21",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 45,
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
-      "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-36e8e09114f5",
-      "title": "Ollama Modelfile Syntax Errors: How to Validate FROM, PARAMETER, and TEMPLATE Directives Before Running ollama create",
-      "excerpt": "Running ollama create my-model -f ./Modelfile looks deceptively simple—until a hand-edited config fails with a cryptic parser error, silently ignores an OpenAI-style parameter, or produces garbled cha…",
-      "body": "Running ollama create my-model -f ./Modelfile looks deceptively simple—until a hand-edited config fails with a cryptic parser error, silently ignores an OpenAI-style parameter, or produces garbled chat output because of one missing template brace. Unlike a Dockerfile , an Ollama Modelfile only supports seven official top-level directives: FROM , PARAMETER , TEMPLATE , SYSTEM , ADAPTER , LICENSE , and MESSAGE (plus # comments). Most local build failures come down to four repeatable mistakes. Here is how to spot and fix them before running ollama create . 1.",
-      "author": "PulpoKits",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 43,
-      "url": "https://dev.to/pulpokits/ollama-modelfile-syntax-errors-how-to-validate-from-parameter-and-template-directives-before-3nm3",
-      "image": "/images/feed/feed-36e8e09114f5.webp",
+      "xpReward": 33,
+      "url": "https://dev.to/feng_zhang/how-we-verify-long-grocery-receipt-totals-and-line-discounts-against-the-original-photo-in-swiftui-2mdk",
+      "image": "/images/feed/feed-4c680f733f79.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-065e9ec55e67",
-      "title": "Designing a Missed-Call Recovery Workflow That Does Not Overpromise",
-      "excerpt": "Disclosure: I am Akoms Kayode, founder of AKOMS Agency Apex, and we sell web design, AI receptionist and automation services. This is a workflow design article, not a case study. Anything labelled as…",
-      "body": "Disclosure: I am Akoms Kayode, founder of AKOMS Agency Apex, and we sell web design, AI receptionist and automation services. This is a workflow design article, not a case study. Anything labelled as a concept is illustrative only and is not a client result. A missed call is a systems problem before it is a sales problem. If the only record is a number in a call log, nobody owns the follow-up, nobody knows why the person called, and nobody can tell whether the same failure keeps happening at lunch, after hours or during jobs.",
-      "author": "AKOMS Agency Apex",
-      "date": "2026-12-20",
+      "id": "feed-6fe120f0e9c8",
+      "title": "Snapping furniture rectangles to a scaled 2D floor plan with clearance checks in JavaScript",
+      "excerpt": "When you build a 2D room planner in HTML Canvas or SVG, raw pixel dragging feels messy fast. Users want to drop a 84-inch sofa onto a 12-by-15-foot room and immediately see whether a walkway is still…",
+      "body": "When you build a 2D room planner in HTML Canvas or SVG, raw pixel dragging feels messy fast. Users want to drop a 84-inch sofa onto a 12-by-15-foot room and immediately see whether a walkway is still wide enough to walk through. Keeping all state in real-world units (inches or centimeters) and only converting to pixels at render time makes every check clean. 1. Snap in real-world units, not pixels Store each item as { x, y, w, h, rot } in inches from the top-left corner of the room. When a pointer moves, convert delta pixels back to inches via scale (pixels per inch), snap to a 1-inch or 3-inch grid, and clamp inside the room bounds: function snapAndClamp ( item , room , stepIn = 1 ) { const w = item . rot % 180 === 0 ? item . w : item . h ; const h = item . rot % 180 === 0 ? item .",
+      "author": "David Hoot",
+      "date": "2026-12-21",
       "readTime": "2 min",
       "section": "software",
       "tags": [
-        "Software"
+        "Javascript"
       ],
       "featured": true,
-      "xpReward": 37,
-      "url": "https://dev.to/akoms_agency_apex/designing-a-missed-call-recovery-workflow-that-does-not-overpromise-3lgn",
-      "image": "/images/feed/feed-065e9ec55e67.webp",
+      "xpReward": 44,
+      "url": "https://dev.to/davidhoot/snapping-furniture-rectangles-to-a-scaled-2d-floor-plan-with-clearance-checks-in-javascript-35l4",
+      "image": "/images/feed/feed-6fe120f0e9c8.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-ad42f13190a1",
-      "title": "Exactly one true claim: brute-forcing a truth-and-lies lamp puzzle in 128 states",
-      "excerpt": "Moth Alibis is a small logic puzzle on JumpBud: a row of lamps (four to seven of them), a few witnesses, and one rule. Every witness makes two claims about which lamps were lit, and exactly one of eac…",
-      "body": "Moth Alibis is a small logic puzzle on JumpBud: a row of lamps (four to seven of them), a few witnesses, and one rule. Every witness makes two claims about which lamps were lit, and exactly one of each witness's two claims is true . You also know how many lamps were lit. Tap lamps on or off, press Check, and the case is solved when the count matches and every witness has one true claim. The game is 159 lines of JavaScript and the four cases are just strings. I wanted to know whether each case really has one answer, and whether every witness pulls its weight. With at most 7 lamps there are only 128 states, so I tried all of them. The data format A letter means \"lit\", a leading !",
-      "author": "JumpBud",
-      "date": "2026-12-20",
+      "id": "feed-967a60b96321",
+      "title": "Checking siding-and-trim paint contrast in JavaScript with relative luminance and undertone checks",
+      "excerpt": "When people pick house paint colors in a browser, two swatches that look distinct on a bright monitor often blur together in daylight—especially off-white trim next to a pale greige siding, or a cool…",
+      "body": "When people pick house paint colors in a browser, two swatches that look distinct on a bright monitor often blur together in daylight—especially off-white trim next to a pale greige siding, or a cool gray trim clashing with warm cream siding. A few dozen lines of JavaScript can flag both problems before anyone buys sample quarts. 1. Relative luminance and contrast ratio The WCAG relative luminance formula linearizes sRGB channels and weights green highest because human vision is most sensitive to it. For exterior siding vs. trim, a contrast ratio below roughly 1.6:1 usually reads as accidental mismatch rather than crisp architectural separation. function hexToRgb ( hex ) { const n = parseInt ( hex .",
+      "author": "David Hoot",
+      "date": "2026-12-21",
       "readTime": "2 min",
       "section": "software",
       "tags": [
-        "Software"
+        "Javascript"
       ],
       "featured": true,
-      "xpReward": 53,
-      "url": "https://dev.to/cx858888prog/exactly-one-true-claim-brute-forcing-a-truth-and-lies-lamp-puzzle-in-128-states-32a1",
-      "image": "/images/feed/feed-ad42f13190a1.webp",
+      "xpReward": 34,
+      "url": "https://dev.to/davidhoot/checking-siding-and-trim-paint-contrast-in-javascript-with-relative-luminance-and-undertone-checks-5965",
+      "image": "/images/feed/feed-967a60b96321.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-d8f1c428e465",
-      "title": "Stop processing events out of order: per-key ordering on RabbitMQ in .NET",
-      "excerpt": "The bug that shows up when you scale A carrier scans a parcel three times: picked up, in transit, delivered. Each scan is an event, and a consumer stores the latest status of the shipment: public seal…",
-      "body": "The bug that shows up when you scale A carrier scans a parcel three times: picked up, in transit, delivered. Each scan is an event, and a consumer stores the latest status of the shipment: public sealed record ParcelScanned ( Guid ShipmentId , int Sequence , ShipmentStatus Status ) ; public sealed class ParcelScannedConsumer ( TrackingDbContext db ) : IConsumer &lt; ParcelScanned &gt; { public async Task ConsumeAsync ( IMessageContext &lt; ParcelScanned &gt; messageContext , CancellationToken cancellationToken = default ) { var scan = messageContext . Message ; var shipment = await db . Shipments . SingleAsync ( s =&gt; s . Id == scan . ShipmentId , cancellationToken ) ; shipment . Status = scan . Status ; await db .",
-      "author": "Vulthil",
-      "date": "2026-12-20",
+      "id": "feed-0c9694cc42cb",
+      "title": "Building a 6-second multiplication fluency drill in JavaScript without repeating the same facts back-to-back",
+      "excerpt": "A timed math quiz looks trivial until you watch a kid actually use it. Two naive mistakes ruin the experience immediately: picking random pairs with replacement (so 7 x 8 pops up twice in a row) and u…",
+      "body": "A timed math quiz looks trivial until you watch a kid actually use it. Two naive mistakes ruin the experience immediately: picking random pairs with replacement (so 7 x 8 pops up twice in a row) and using setInterval for per-question timers (which drifts when a tab throttles or a user submits right on the boundary). 1. Build the deck first, then shuffle If a quiz covers selected tables from 1 to 12 and needs 25 questions, generate the candidate pool once and Fisher-Yates shuffle it. When the pool is smaller than the question count (for example, practicing only the 7s and 8s), repeat the shuffled deck with a boundary check so the first item of the next cycle does not match the last item of the previous one.",
+      "author": "David Hoot",
+      "date": "2026-12-21",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Javascript"
+      ],
+      "featured": true,
+      "xpReward": 41,
+      "url": "https://dev.to/davidhoot/building-a-6-second-multiplication-fluency-drill-in-javascript-without-repeating-the-same-facts-2742",
+      "image": "/images/feed/feed-0c9694cc42cb.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-f0827a92a9e0",
+      "title": "MarketPilot: Beyond Market Monitoring — Building an Autonomous AI Financial Intelligence Platform for NSE/BSE",
+      "excerpt": "Most stock dashboards only tell you what already happened — a red candle, a green candle, a sudden volume spike. By the time a student, retail investor, or researcher digs through news, RBI updates, c…",
+      "body": "Most stock dashboards only tell you what already happened — a red candle, a green candle, a sudden volume spike. By the time a student, retail investor, or researcher digs through news, RBI updates, corporate filings, and cyber advisories to figure out why , the moment is already gone. That's why I built MarketPilot — an autonomous, multi-agent AI financial market intelligence and investigation platform tailored for the Indian stock market (NSE &amp; BSE) . Tagline: Beyond Market Monitoring. Into Market Intelligence. Core Workflow MarketPilot runs on a continuous, evidence-backed pipeline: Monitor → Detect → Alert → Investigate → Collect Evidence → Analyse → Generate Intelligence Report What Makes MarketPilot Different? 1.",
+      "author": "Jahnavi-hub22",
+      "date": "2026-12-21",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": false,
-      "xpReward": 43,
-      "url": "https://dev.to/vulthil/stop-processing-events-out-of-order-per-key-ordering-on-rabbitmq-in-net-5ec9",
-      "image": "/images/feed/feed-d8f1c428e465.webp",
+      "xpReward": 45,
+      "url": "https://dev.to/jahnavihub22/marketpilot-beyond-market-monitoring-building-an-autonomous-ai-financial-intelligence-platform-1ofc",
+      "image": "/images/feed/feed-f0827a92a9e0.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-380ae27af34c",
-      "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
-      "excerpt": "Monday, December 21, is the deadline to submit a claim in Apple’s $250 million settlement over delayed Siri and Apple Intelligence features. If you purchased one of seven eligible iPhone models, you c…",
-      "body": "Monday, December 21, is the deadline to submit a claim in Apple’s $250 million settlement over delayed Siri and Apple Intelligence features. If you purchased one of seven eligible iPhone models, you c — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zac Hall",
+      "id": "feed-db489f7a4fd1",
+      "title": "How you can give your old Apple Watch a new purpose around your home",
+      "excerpt": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.",
+      "body": "Got an old Apple Watch in a drawer? There are some handy ways to put it to work around your home, plus a few limits worth knowing about first.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Apple Watch. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Roger Fingas)",
+      "date": "2026-12-21",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Apple Watch"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
+      "image": "/images/feed/feed-db489f7a4fd1.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-7f4d6b576c34",
+      "title": "8 popular '90s gadgets you can still experience today",
+      "excerpt": "There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.",
+      "body": "There's a lot of nostalgia for '90s tech, but it's not just sentimentality - it can offer a break and some much-needed simplicity.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadget. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Sarah Fielding)",
+      "date": "2026-12-21",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadget"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://www.engadget.com/2345578/popular-1990s-gadgets-can-experience-today/",
+      "image": "/images/feed/feed-7f4d6b576c34.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-b2bc99140de9",
+      "title": "How to back up your Android phone files to a USB flash drive",
+      "excerpt": "Here's where to find your photos, videos and downloads.",
+      "body": "Here's where to find your photos, videos and downloads.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Android Phone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Adnan Ahmed)",
+      "date": "2026-12-21",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Android Phone"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/",
+      "image": "/images/feed/feed-b2bc99140de9.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-f05b8d213023",
+      "title": "The 2027 Nissan Rogue Hybrid Brings The Serial Hybrid To America. Good Choice?",
+      "excerpt": "I’ve been hearing about the Nissan e-POWER for close to 10 years, so when Nissan finally brought this e-POWER hybrid tech to the US in the 2027 Rogue Hybrid, I wanted to see it for myself. I recently…",
+      "body": "I&#8217;ve been hearing about the Nissan e-POWER for close to 10 years, so when Nissan finally brought this e-POWER hybrid tech to the US in the 2027 Rogue Hybrid, I wanted to see it for myself. I recently test drove it, and I&#8217;ll share my driving impressions below. First, I&#8217;ll ... [continued] The post The 2027 Nissan Rogue Hybrid Brings The Serial Hybrid To America. Good Choice? appeared first on CleanTechnica .",
+      "author": "Paul Fosse",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Hybrid"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://cleantechnica.com/2026/12/20/the-2027-nissan-rogue-hybrid-brings-the-serial-hybrid-to-america-good-choice/",
+      "image": "/images/feed/feed-f05b8d213023.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-7f1fb4fe1c06",
+      "title": "Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus",
+      "excerpt": "Following Matt Johnson and Jay McCarrol's hit film, the first Blu-ray set of the cult comedy series is giving their downtown semi-detached the Myst treatment",
+      "body": "Following Matt Johnson and Jay McCarrol's hit film, the first Blu-ray set of the cult comedy series is giving their downtown semi-detached the Myst treatment\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Zack Kotzer",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://kotaku.com/nirvanna-the-band-the-shows-next-plan-bringing-back-interactive-dvd-menus-2001011426",
+      "image": "/images/feed/feed-7f1fb4fe1c06.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-cb9557c1fd62",
+      "title": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
+      "excerpt": "iPhone Duo, because of its shorter form factor, doesn’t work with most MagSafe accessories on the market. Belkin, along with many other accessory makers, have started producing accessories made for th…",
+      "body": "iPhone Duo, because of its shorter form factor, doesn’t work with most MagSafe accessories on the market. Belkin, along with many other accessory makers, have started producing accessories made for th — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone, Hands-on. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Michael Burkhardt",
       "date": "2026-12-20",
       "readTime": "2 min",
       "section": "gadgets",
       "tags": [
-        "Iphone"
+        "Iphone",
+        "Hands-on"
       ],
       "featured": false,
-      "xpReward": 37,
-      "url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
-      "image": "/images/feed/feed-380ae27af34c.jpg",
+      "xpReward": 33,
+      "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on/",
+      "image": "/images/feed/feed-cb9557c1fd62.jpg",
       "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-246c0dc7721f",
+      "title": "Which automakers are planning to use CarPlay Ultra?",
+      "excerpt": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.",
+      "body": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Robin Bea)",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
+      "image": "/images/feed/feed-246c0dc7721f.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-eecee8af7dc7",
+      "title": "Avengers: Doomsday's Russo Brothers Would Contradict Each Other While Directing, Stars Say",
+      "excerpt": "Avengers: Doomsday directors Joe and Anthony Russo would sometimes contradict each other while giving instructions to the actors, according to a few veteran Marvel stars.",
+      "body": "Avengers: Doomsday directors Joe and Anthony Russo would sometimes contradict each other while giving instructions to the actors, according to a few veteran Marvel stars. If you&#39;re wondering what it&#39;s like to be part of a production for a movie that could feature a laundry list of A-listers in any given scene, it sounds like, at least in Marvel&#39;s case, it can be a bit inconsistent. That&#39;s according to Winter Soldier actor Sebastian Stan, Black Panther actress Letitia Wright, and Ant-Man actor Paul Rudd, who showed up to tell BBC Radio 1 what it was like to work with the Russo Brothers.",
+      "author": "Michael Cripe",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 41,
+      "url": "https://www.ign.com/articles/avengers-doomsdays-russo-brothers-would-contradict-each-other-while-directing-stars-say",
+      "image": "/images/feed/feed-eecee8af7dc7.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-a2d4b3a2961d",
+      "title": "Why Windows updates take so long (and how to make the next one faster)",
+      "excerpt": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.",
+      "body": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Roger Fingas)",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/",
+      "image": "/images/feed/feed-a2d4b3a2961d.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-8203da0fbe86",
+      "title": "Mixture-of-Loops Transformer",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Transformer. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "frozenseven",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Transformer"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://arxiv.org/abs/2611.34923",
+      "image": "/images/feed/feed-8203da0fbe86.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-b5db1a1d753f",
+      "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+      "excerpt": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
+      "body": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Erin Carson)",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+      "image": "/images/feed/feed-b5db1a1d753f.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-897e679ea1a5",
+      "title": "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
+      "excerpt": "From Florence to Oxenfree, these eight short story games deliver a full emotional arc in a single evening, no 60-hour commitment required",
+      "body": "In the April 1846 issue of Graham's Magazine , Edgar Allan Poe explained how he built \"The Raven.\" He started with length. A poem, he decided, should run about a hundred lines. Any work too long to finish in one sitting loses something vital, he argued. That’s because the moment you set it down, daily life barges in and the spell breaks. His rule was written for poems and prose tales. It also fits a certain genre of video game with uncanny precision.",
+      "author": "Rebecca Corgan",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.polygon.com/short-story-games-real-life-schedules/",
+      "image": "/images/feed/feed-897e679ea1a5.png",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-3792bb1d9ee3",
+      "title": "The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More",
+      "excerpt": "The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More",
+      "body": "A new weekend brings great new savings on games, anime, and more. Today, you can save big on Metroid Prime 4: Beyond, Hyrule Warriors: Age of Imprisonment, Lego Batman: Legacy of the Dark Knight, AirPods Pro 3, Metaphor: ReFantazio, and more. Check out our top picks below for Sunday, December 20. Metroid Prime 4: Beyond for $29.99 Metroid Prime 4: Beyond is on sale for $29.99 at Target today. In our 8/10 review , we wrote, &quot;Metroid Prime 4: Beyond is an excellent, if relatively uneven, revival that reaches heights worthy of the Metroid name in its best moments.&quot; Save $10 on The Legend of Zelda: Ocarina of Time Physical Copies The Legend of Zelda: Ocarina of Time remake is one of the best games of 2026.",
+      "author": "Noah Hunter",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://www.ign.com/articles/best-deals-for-december-20-2026",
+      "image": "/images/feed/feed-3792bb1d9ee3.png",
+      "source": "IGN",
       "isLive": true
     },
     {
@@ -166,10 +395,29 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 35,
       "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
       "image": "/images/feed/feed-29cc34080e66.jpg",
       "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-c7aa9f767c49",
+      "title": "Denis Villeneuve Says 'I Don't Judge Filmmakers Who Are Using AI,' Confirms None Was Used in Dune: Part 3",
+      "excerpt": "Although director Denis Villeneuve didn't use AI to help make Dune: Part 3, he doesn't \"judge filmmakers who are using AI\" for their movies – just as long as it doesn't replace \"human creativity.\"",
+      "body": "Although director Denis Villeneuve didn&#39;t use AI to help make Dune: Part 3 , he doesn&#39;t &quot;judge filmmakers who are using AI&quot; for their movies – just as long as it doesn&#39;t replace &quot;human creativity.&quot; The mind behind one half of this weekend&#39;s &#39;Dunesday&#39; double feature expanded on his stance regarding artificial intelligence when speaking to the Los Angeles Times . After praising human creativity over AI prompts just last month, his new interview saw him clarify his stance. &quot;I don&#39;t judge filmmakers who are using AI,&quot; Villeneuve said. &quot;There&#39;s no good or bad or anything. As long as it is a tool, an extension of human creativity, that&#39;s OK.",
+      "author": "Michael Cripe",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.ign.com/articles/denis-villeneuve-says-i-dont-judge-filmmakers-who-are-using-ai-confirms-none-was-used-in-dune-part-3",
+      "image": "/images/feed/feed-c7aa9f767c49.webp",
+      "source": "IGN",
       "isLive": true
     },
     {
@@ -186,29 +434,10 @@
         "Starship"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 49,
       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
       "image": "/images/feed/feed-49605abf7fb5.jpg",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-ca0994958077",
-      "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
-      "excerpt": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…",
-      "body": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "9to5Google",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Iphone"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
-      "image": "/images/feed/feed-ca0994958077.jpg",
-      "source": "9to5Mac",
       "isLive": true
     },
     {
@@ -224,201 +453,29 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 36,
       "url": "https://www.polygon.com/peanuts-sally-brown-best-quotes-charlie-brown/",
       "image": "/images/feed/feed-9c77f73cdd1c.jpg",
       "source": "Polygon",
       "isLive": true
     },
     {
-      "id": "feed-54ff01ca50ed",
-      "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
-      "excerpt": "Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology.",
-      "body": "Epic Games has begun sending out email notices about changes to its Terms of Service taking effect in January. These terms will apply to all of its games, such as Fortnite , Rocket League , and Fall Guys . Most fans usually brush off Terms of Service update, but these might be of interest.",
-      "author": "Ashely Claudino",
+      "id": "feed-a0f842c22a60",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "sdko",
       "date": "2026-12-20",
       "readTime": "2 min",
-      "section": "gaming",
+      "section": "ai",
       "tags": [
-        "Gaming"
+        "Gemini"
       ],
       "featured": false,
-      "xpReward": 54,
-      "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
-      "image": "/images/feed/feed-54ff01ca50ed.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-41d064f6e384",
-      "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
-      "excerpt": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.",
-      "body": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Filipe Espósito)",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Iphone"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
-      "image": "/images/feed/feed-41d064f6e384.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-141fb77148e8",
-      "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
-      "excerpt": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
-      "body": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Yoni Yardeni)",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
-      "image": "/images/feed/feed-141fb77148e8.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-49cb9ed64a69",
-      "title": "The 10 Most Exciting Anime Trailers And Announcements From Jump Festa 2027",
-      "excerpt": "My Hero Academia, Spy x Family, and Dandadan were among some of the featured announcements at this years Jump Festa",
-      "body": "My Hero Academia, Spy x Family, and Dandadan were among some of the featured announcements at this years Jump Festa\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Lewis Parker",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://kotaku.com/the-10-most-exciting-anime-trailers-and-announcements-from-jump-festa-2027-2001011415",
-      "image": "/images/feed/feed-49cb9ed64a69.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-59344cc94afd",
-      "title": "5 signs you need to replace your home security camera",
-      "excerpt": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.",
-      "body": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Jack Whitcombe)",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
-      "image": "/images/feed/feed-59344cc94afd.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-970aae1b9d8e",
-      "title": "Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’",
-      "excerpt": "While getting a read on the silent majority is tough, Max Nichols says creating a successful multiplayer experience is a delicate art of balancing reality and perception",
-      "body": "While getting a read on the silent majority is tough, Max Nichols says creating a successful multiplayer experience is a delicate art of balancing reality and perception\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zack Kotzer",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419",
-      "image": "/images/feed/feed-970aae1b9d8e.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-d8ee4fc0897d",
-      "title": "5 underrated Xbox Series X features you'll want to use",
-      "excerpt": "The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.",
-      "body": "The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Filipe Espósito)",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
-      "image": "/images/feed/feed-d8ee4fc0897d.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-d9c8260c709b",
-      "title": "3 cool AI features you can try on your Apple Watch",
-      "excerpt": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
-      "body": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Apple Watch. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Erin Carson)",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Apple Watch"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
-      "image": "/images/feed/feed-d9c8260c709b.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-a2c92cd09b5f",
-      "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
-      "excerpt": "If you're a fan of video games about video games and have a strong tolerance for horror, this cult classic is well worth checking out.",
-      "body": "More often than not, video games with a dating mechanic are an all-you-can-eat buffet. Picture it: you're the aloof transfer student who's somehow managed to mesmerize everyone from the class president to the captain of the basketball team in a matter of days. Or the hero who's out to save the world from mortal peril with the power of stunning good looks and friendship.",
-      "author": "Jen Glennon",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Xbox",
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
-      "image": "/images/feed/feed-a2c92cd09b5f.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-29beeeaba6c4",
-      "title": "You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price",
-      "excerpt": "There's a good chance the PS6 and Xbox Helix are officially revealed in 2027. There's an even bigger chance that you'll absolutely hate their price tags.",
-      "body": "In so many ways, 2026 was a nightmare for gaming hardware , pretty much across the board. And while there’s likely going to be some cool shit arriving in 2027, it’s important to remember that a lot of the forces that made buying any kind of gaming hardware expensive over the past 12 months are still going to be there in the new year. High prices through 2026 had a huge impact on things like the Steam Machine. Valve’s little mini-PC-console-hybrid was always going to be a bit of a niche device, but when it launched for $1,049 – mostly on the back of ludicrous RAM prices – it quickly faded into obscurity, as much as I love the little thing. In 2027, a lot of the gaming hardware we’re going to see will be much more mainstream than Steam’s odd cube.",
-      "author": "Matt Purslow",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Xbox"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://www.ign.com/articles/you-might-see-the-ps6-and-xbox-helix-in-2027-but-youll-absolutely-hate-the-price",
-      "image": "/images/feed/feed-29beeeaba6c4.jpg",
-      "source": "IGN",
+      "xpReward": 39,
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "image": "/images/feed/feed-a0f842c22a60.png",
+      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -434,7 +491,7 @@
         "Hacker"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 32,
       "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
       "image": "/images/feed/feed-63d960f59687.jpg",
       "source": "BleepingComputer",
@@ -453,7 +510,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 37,
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
       "image": "/images/feed/feed-d8f7bc240a1c.jpg",
       "source": "Space.com",
@@ -472,7 +529,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 41,
+      "xpReward": 33,
       "url": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy/",
       "image": "/images/feed/feed-f48d1dbaf4fb.png",
       "source": "CleanTechnica",
@@ -491,7 +548,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 48,
       "url": "https://cleantechnica.com/2026/12/20/fervos-geothermal-pilot-recovered-70-of-its-water-cape-targets-more-than-99/",
       "image": "/images/feed/feed-7a610ec0ea40.png",
       "source": "CleanTechnica",
@@ -510,7 +567,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 46,
       "url": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/",
       "image": "/images/feed/feed-2f417931d9e7.jpg",
       "source": "Electrek",
@@ -529,7 +586,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 51,
+      "xpReward": 49,
       "url": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die",
       "image": "/images/feed/feed-d224dac0525c.jpg",
       "source": "Space.com",
@@ -548,10 +605,29 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 53,
       "url": "https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/",
       "image": "/images/feed/feed-dc2a6bfe808e.jpg",
       "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-e639f4ce2008",
+      "title": "Block Anthropic traffic from your websites",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "ashbreaker",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Anthropic"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://github.com/LEXUGE/robotic",
+      "image": "/images/feed/feed-e639f4ce2008.png",
+      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -567,10 +643,29 @@
         "Openai"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 48,
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "image": "/images/feed/feed-e3c49bf4f529.jpg",
       "source": "The Verge",
+      "isLive": true
+    },
+    {
+      "id": "feed-a1e9b1f441ab",
+      "title": "Survey Sunday: what are YOU hoping to unwrap this holiday season?",
+      "excerpt": "Originally posted to coincide with November’s Black Friday and Cyber Monday shopping insanity, the latest Electrek survey asked readers what kind of holiday goodies they were hoping to unwrap. Hundred…",
+      "body": "Originally posted to coincide with November’s Black Friday and Cyber Monday shopping insanity, the latest Electrek survey asked readers what kind of holiday goodies they were hoping to unwrap. Hundred — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Jo Borrás",
+      "date": "2026-12-20",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/",
+      "image": "/images/feed/feed-a1e9b1f441ab.png",
+      "source": "Electrek",
       "isLive": true
     },
     {
@@ -586,7 +681,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 51,
       "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
       "image": "/images/feed/feed-0f1e1c55a5c7.jpg",
       "source": "Space.com",
@@ -605,7 +700,7 @@
         "Openai"
       ],
       "featured": false,
-      "xpReward": 41,
+      "xpReward": 40,
       "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
       "image": "/images/feed/feed-0b30e2651afa.jpg",
       "source": "Wired",
@@ -624,7 +719,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 46,
       "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
       "image": "/images/feed/feed-8416e6bbe843.jpg",
       "source": "NASA Breaking News",
@@ -644,7 +739,7 @@
         "Starship"
       ],
       "featured": false,
-      "xpReward": 44,
+      "xpReward": 38,
       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
       "image": "/images/feed/feed-552f8ef7b325.jpg",
       "source": "Space.com",
@@ -663,48 +758,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 52,
       "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
       "image": "/images/feed/feed-5b640f983156.jpg",
       "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-b1dcef18d62f",
-      "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
-      "excerpt": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals val…",
-      "body": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals val — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Jo Borrás",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
-      "image": "/images/feed/feed-b1dcef18d62f.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-00acf760649f",
-      "title": "XPENG P7: An Almost Perfect EV That US Politicians Won’t Let You Buy",
-      "excerpt": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing, but the most recent drive reinforced m…",
-      "body": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing, but the most recent drive reinforced my initial impressions and made me want it even more. Starting with ... [continued] The post XPENG P7: An Almost Perfect EV That US Politicians Won&#8217;t Let You Buy appeared first on CleanTechnica .",
-      "author": "Larry Evans",
-      "date": "2026-12-20",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Ev"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/",
-      "image": "/images/feed/feed-00acf760649f.jpg",
-      "source": "CleanTechnica",
       "isLive": true
     },
     {
@@ -720,7 +777,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 48,
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
       "source": "TechCrunch",
@@ -739,7 +796,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 47,
       "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
       "image": "/images/feed/feed-34ee20fe1b9b.jpg",
       "source": "9to5Mac",
@@ -759,7 +816,7 @@
         "Starship"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 38,
       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
       "image": "/images/feed/feed-3edcdefe57c7.jpg",
       "source": "Space.com",
@@ -778,7 +835,7 @@
         "Malware"
       ],
       "featured": false,
-      "xpReward": 30,
+      "xpReward": 31,
       "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "image": "/images/feed/feed-40dc573059c2.jpg",
       "source": "BleepingComputer",
@@ -797,7 +854,7 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 38,
       "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "image": "/images/feed/feed-ecd0fad2c987.jpg",
       "source": "BleepingComputer",
@@ -816,7 +873,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 44,
+      "xpReward": 43,
       "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
       "image": "/images/feed/feed-5ba3bfdccb9f.png",
       "source": "The Hacker News",
@@ -835,7 +892,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 44,
       "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
       "image": "/images/feed/feed-3168de08d3d1.png",
       "source": "The Hacker News",
@@ -855,7 +912,7 @@
         "Hacker"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 39,
       "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
       "image": "/images/feed/feed-ad8422c48c22.jpg",
       "source": "The Hacker News",
@@ -874,81 +931,24 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 46,
       "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
       "source": "TechCrunch",
       "isLive": true
-    },
-    {
-      "id": "feed-3cd878e18162",
-      "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
-      "excerpt": "The big AI brands are pulling out all the stops before the end of the year.",
-      "body": "The big AI brands are pulling out all the stops before the end of the year.\n\nThis report, published by CNET, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Openai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to CNET using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Blake Stimac",
-      "date": "2026-12-18",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Openai"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/",
-      "image": "/images/feed/feed-3cd878e18162.jpg",
-      "source": "CNET",
-      "isLive": true
-    },
-    {
-      "id": "feed-0e0621b8ee3c",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode…",
-      "body": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode — a development drawing significant attention in the artificial intelligence and machine learning space.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Rebecca Bellan",
-      "date": "2026-12-18",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Anthropic"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
-      "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-7fd6c68d18be",
-      "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
-      "excerpt": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
-      "body": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.\n\nThis report, published by ZDNet, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Chatgpt. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to ZDNet using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Maria Diaz",
-      "date": "2026-12-18",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Chatgpt"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/openaiabstractGettyImages-2280120585.jpg",
-      "source": "ZDNet",
-      "isLive": true
     }
   ],
   "breakingNews": [
-    "DEV.TO: Multi-GPU Local LLM Scaling Without NVLink: PCIe AllReduce Math, Tensor vs. Pipeline Parallelism & Exact Flags",
-    "DEV.TO: Why We Replaced 27 Security MCP Servers With One Zero-Dependency MCP Server (+ Live Rug-Pull Probe)",
-    "TECHCRUNCH: ‘Dune’ director says ‘there’s no AI in the film’",
-    "DEV.TO: Ollama Modelfile Syntax Errors: How to Validate FROM, PARAMETER, and TEMPLATE Directives Before Running ollama create",
-    "DEV.TO: Designing a Missed-Call Recovery Workflow That Does Not Overpromise",
-    "DEV.TO: Exactly one true claim: brute-forcing a truth-and-lies lamp puzzle in 128 states",
-    "DEV.TO: Stop processing events out of order: per-key ordering on RabbitMQ in .NET",
-    "9TO5MAC: Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
-    "KOTAKU: Physical Disc Sales Are Surging All Over… Except For Gaming",
-    "SPACE.COM: Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)"
+    "DEV.TO: 10 Days Until Germany's Jan 2027 E-Invoice Mandate: Generating Hybrid ZUGFeRD 2.3 PDFs in Pure Node.js (Zero JVM)",
+    "DEV.TO: A $200,000 California equipment year: the December laser is exactly 40% of the test, and $1 more flips the year",
+    "DEV.TO: How We Verify Long Grocery Receipt Totals and Line Discounts Against the Original Photo in SwiftUI",
+    "DEV.TO: Snapping furniture rectangles to a scaled 2D floor plan with clearance checks in JavaScript",
+    "DEV.TO: Checking siding-and-trim paint contrast in JavaScript with relative luminance and undertone checks",
+    "DEV.TO: Building a 6-second multiplication fluency drill in JavaScript without repeating the same facts back-to-back",
+    "DEV.TO: MarketPilot: Beyond Market Monitoring — Building an Autonomous AI Financial Intelligence Platform for NSE/BSE",
+    "ENGADGET: How you can give your old Apple Watch a new purpose around your home",
+    "ENGADGET: 8 popular '90s gadgets you can still experience today",
+    "ENGADGET: How to back up your Android phone files to a USB flash drive"
   ],
   "sectionVideos": {}
 }
