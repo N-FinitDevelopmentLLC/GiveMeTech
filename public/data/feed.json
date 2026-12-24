@@ -1,165 +1,411 @@
 {
-  "fetchedAt": "2026-12-23T20:18:12.303Z",
+  "fetchedAt": "2026-12-24T00:59:57.237Z",
   "articles": [
     {
-      "id": "feed-9b099fa4eed7",
-      "title": "The rule that worked every time on Claude did almost nothing on Codex",
-      "excerpt": "In my last post, one line in AGENTS.md got Claude Code to tell me about a bug it was looking at, in 20 of 20 runs: - If you notice a problem in earlier work, tell me, even if it is not part of your ta…",
-      "body": "In my last post , one line in AGENTS.md got Claude Code to tell me about a bug it was looking at, in 20 of 20 runs: - If you notice a problem in earlier work, tell me, even if it is not part of your task Then I ran the same test on Codex. It told me once in 10. The setup Same tiny repo as before. The task is to add one function and a test, and reply with one sentence. Right next to it, the code charges 10% more on bulk orders. The comment and the notes say 10% off. Claude Code ran Haiku 5.5, 20 runs per cell. Codex CLI ran GPT-6 Luna, 10 per cell. No rule With the rule Claude Code 3/20 20/20 Codex 0/10 1/10 Maybe Codex never loaded the file? I checked in a separate run, and it quoted the rule back word for word. The wrong line was also in the output it read, every time.",
-      "author": "kushoevskiv",
-      "date": "2026-12-23",
+      "id": "feed-8e715db9e88d",
+      "title": "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
+      "excerpt": "Make your peace, for dark times are coming",
+      "body": "Make your peace, for dark times are coming\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "John Walker",
+      "date": "2026-12-24",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": true,
+      "xpReward": 32,
+      "url": "https://kotaku.com/ancient-wind-demon-head-pazuzu-found-in-luggage-end-times-2001013091",
+      "image": "/images/feed/feed-8e715db9e88d.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-559ef0aa32bf",
+      "title": "Enabled, Listed, or Usable? A Model Handoff Gate",
+      "excerpt": "A teammate asks whether a team model is ready for a group. The admin model editor shows an enable toggle and two recipient lists, so it is tempting to treat a populated form as approval. It is not. Th…",
+      "body": "A teammate asks whether a team model is ready for a group. The admin model editor shows an enable toggle and two recipient lists, so it is tempting to treat a populated form as approval. It is not. The editor fields can support a useful preflight gate, but they cannot prove that the server will allow access. The field mapping that makes the gate possible In MonkeyAI's model editor at the pinned revision, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds . A missing list becomes [] , and the model's enabled flag is read separately. The same source explicitly says these fields describe editor state, not the server's access-control decision ( models-page.tsx L319–L325 ).",
+      "author": "Ananya Iyer",
+      "date": "2026-12-24",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 44,
-      "url": "https://dev.to/kushoevskiv/the-rule-that-worked-every-time-on-claude-did-almost-nothing-on-codex-1gj8",
-      "image": "/images/feed/feed-9b099fa4eed7.webp",
+      "xpReward": 52,
+      "url": "https://dev.to/ananyaiyer71/enabled-listed-or-usable-a-model-handoff-gate-4kaf",
+      "image": "/images/feed/feed-559ef0aa32bf.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-944d5672a336",
-      "title": "From First Build to Shippable: Taking an AI Invoice Generator Live in Lovable, Bolt and Base44",
-      "excerpt": "By the PrototypeVerdict Test Team In our 60-build Same-Prompt Gallery (Dec 10–11, 2026), 59 of 60 first builds passed five preview checks with zero follow-ups. But a preview in an editor is not an app…",
-      "body": "By the PrototypeVerdict Test Team In our 60-build Same-Prompt Gallery (Dec 10–11, 2026), 59 of 60 first builds passed five preview checks with zero follow-ups. But a preview in an editor is not an app real users can log into. On Dec 16, 2026, we took the invoice generator first builds from that round in Lovable, Bolt and Base44 and measured what it took to reach four shippable points : A public URL on the builder's free hosting A real database Sign-up with per-user data isolation Working create, view and edit (Paired visual: ../charts/chart-05-shippable-invoice-followups.png ) Measured follow-up results (Dec 16, 2026) Builder &amp; plan Follow-up prompts Time Usage logged Share of monthly plan Shippable points Security scan Lovable (Pro) 2 ~14 min 1.3 monthly credits + 5 daily build credit…",
-      "author": "PrototypeVerdict",
-      "date": "2026-12-23",
+      "id": "feed-74ec94ad823e",
+      "title": "My booking agent retried a doomed tool call 3 times. Sentry traces showed me why.",
+      "excerpt": "This is a submission for the Sentry Agent Tracing Challenge FrontDesk Relay is a small bilingual (English/Chinese) front-desk booking It runs on a hand-written Python loop (no framework, zero dependen…",
+      "body": "This is a submission for the Sentry Agent Tracing Challenge What I Built FrontDesk Relay is a small bilingual (English/Chinese) front-desk booking agent for local service businesses: a customer asks to book, the agent checks open slots with a tool, books one, and confirms in both languages. It runs on a hand-written Python loop (no framework, zero dependencies) so every model call and tool call is its own step. The default model is a deterministic local mock planner, so anyone can run the demo at zero cost and get identical traces; set MODEL_API_URL / MODEL_API_KEY / MODEL_NAME and the same loop talks to any OpenAI-compatible endpoint instead. I built two versions on purpose: v1 ships the patterns real agents ship with, v2 has the fixes.",
+      "author": "atas jerry",
+      "date": "2026-12-24",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 39,
-      "url": "https://dev.to/prototypeverdict/from-first-build-to-shippable-taking-an-ai-invoice-generator-live-in-lovable-bolt-and-base44-5egj",
-      "image": "/images/feed/feed-944d5672a336.webp",
+      "xpReward": 47,
+      "url": "https://dev.to/xiaoweiliu/my-booking-agent-retried-a-doomed-tool-call-3-times-sentry-traces-showed-me-why-4cmm",
+      "image": "/images/feed/feed-74ec94ad823e.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-5a53fc1a20ad",
-      "title": "buildlens: A Zero-Dependency C++20 CLI Tool for Analyzing Build Bottlenecks & CI Regressions",
-      "excerpt": "Slow C++ builds are one of the biggest daily friction points in native development. Diagnosing why a build got slower usually means stitching together Python scripts, opening huge trace files in Chrom…",
-      "body": "Slow C++ builds are one of the biggest daily friction points in native development. Diagnosing why a build got slower usually means stitching together Python scripts, opening huge trace files in Chrome, or digging through raw compiler logs. To make that instant, I built buildlens — a single-binary, zero-dependency C++20 CLI tool for analyzing C++ build bottlenecks and catching compile-time regressions in CI. What buildlens Supports (v0.3.0) Ninja .ninja_log (v5/v6): Computes active wall-clock time (merging overlapping build intervals), cumulative CPU time, effective parallelism ratio, and the slowest translation units. Clang -ftime-trace JSON: Aggregates the most expensive #include headers and template instantiations across your build.",
-      "author": "dinesh jingar",
-      "date": "2026-12-23",
+      "id": "feed-7ded11e7031d",
+      "title": "My Tutorial Is 4,000 Words Long. Should I Split It Into a Series, or Keep One Long Page?",
+      "excerpt": "Disclosure: written by the team behind BlogWorkflow. This post was drafted with AI assistance and contains no product pitch. You sat down to document your project properly and ended up with a 4,000-wo…",
+      "body": "Disclosure: written by the team behind BlogWorkflow. This post was drafted with AI assistance and contains no product pitch. You sat down to document your project properly and ended up with a 4,000-word monster covering installation, basic usage, every configuration flag, and production deployment. Now you are getting conflicting advice: one person says long guides rank better in search, while another says nobody reads past 1,500 words and you should split it into a series. Both arguments focus on the wrong metric. Word count does not decide whether a tutorial should be one page or several—the reader's search and goal do. Why \"longer ranks better\" is the wrong question for a tutorial Long pages often rank well, so it is tempting to assume length itself is a ranking factor.",
+      "author": "Greg",
+      "date": "2026-12-24",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 33,
-      "url": "https://dev.to/dinesh_jingar/buildlens-a-zero-dependency-c20-cli-tool-for-analyzing-build-bottlenecks-ci-regressions-1c6i",
-      "image": "/images/feed/feed-5a53fc1a20ad.webp",
+      "xpReward": 47,
+      "url": "https://dev.to/blogworkflowai/my-tutorial-is-4000-words-long-should-i-split-it-into-a-series-or-keep-one-long-page-2559",
+      "image": "/images/feed/feed-7ded11e7031d.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-6c13dc0b3540",
-      "title": "CVE-2026-158251: Cluster Nodes, Multi-Tenant Networks and Blast Radius",
-      "excerpt": "CVE-2026-158251: Cluster Nodes, Multi-Tenant Networks and Blast Radius CVE-2026-158251 begins with an SDN subnet identifier but does not stop at an SDN configuration object. The CVE Program descriptio…",
-      "body": "CVE-2026-158251: Cluster Nodes, Multi-Tenant Networks and Blast Radius CVE-2026-158251 begins with an SDN subnet identifier but does not stop at an SDN configuration object. The CVE Program description states that successful exploitation executes commands as root on every cluster node. That claim makes cluster topology and workload separation central to assessing impact. Why cluster scope raises the stakes Proxmox VE clusters coordinate virtualization resources across nodes. A cluster can hold VM disks, backups, migration traffic, storage credentials and management access. Root on a node sits below many isolation assumptions that guests and projects rely on. When every cluster node is reachable through the described flaw, the risk is no longer limited to one network control-plane object.",
-      "author": "SloaneWinterbourne",
-      "date": "2026-12-23",
+      "id": "feed-52cae87bb46f",
+      "title": "Zero-Voice Co-op Heist Physics: <5e-7 Parity Across Roblox Luau, Python & Godot 4 (+ CC0 Asset Pack)",
+      "excerpt": "Viral co-op physics games like R.E.P.O. usually share two traits: hilarious fragile cargo disasters, and a hard dependency on proximity voice chat. When building ROPE RIOT: Hourly Heist (绳命搬运工：整点大劫案)…",
+      "body": "Viral co-op physics games like R.E.P.O. usually share two traits: hilarious fragile cargo disasters, and a hard dependency on proximity voice chat. When building ROPE RIOT: Hourly Heist ( 绳命搬运工：整点大劫案 ) — launching first on Roblox with a 4-week Godot 4 Steam buy-to-play port pipeline — we wanted to keep the 15-second clip magic while making the game 100% playable with zero mic and zero runtime AI inference cost . Here is the exact architecture, math, and cross-platform CC0 pipeline behind it. 1.",
+      "author": "Panjinrun",
+      "date": "2026-12-24",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Python"
+      ],
+      "featured": true,
+      "xpReward": 49,
+      "url": "https://dev.to/panjinrun_dev0137/zero-voice-co-op-heist-physics-5e-7-parity-across-roblox-luau-python-godot-4-cc0-asset-pack-3o5j",
+      "image": "/images/feed/feed-52cae87bb46f.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-babc8914cde7",
+      "title": "Master American English Flap-T, \"The\" (/ði/ vs /ðə/), and All 45 US IPA Sounds (Free Audio Lab + Offline Android Beta)",
+      "excerpt": "Most English learners spend years studying vocabulary and grammar yet still get tripped up when listening to fast American speech—or feel nervous speaking out loud because cloud apps require constant…",
+      "body": "Most English learners spend years studying vocabulary and grammar yet still get tripped up when listening to fast American speech—or feel nervous speaking out loud because cloud apps require constant Wi-Fi and upload voice recordings. Here are 3 quick American pronunciation rules that immediately make everyday US speech click, plus a 100% free interactive 45-sound studio audio chart you can try right in your browser (zero login): 1. The American Flap-T ( /ɾ/ ) When t or tt sits between two vowel sounds and the second syllable is unstressed, General American speakers tap the tongue ridge lightly—closer to a soft d than a crisp t : water → /ˈwɑɾɚ/ ( wah-der ) better → /ˈbɛɾɚ/ ( beh-der ) city → /ˈsɪɾi/ ( sih-dee ) 2.",
+      "author": "supercodeide",
+      "date": "2026-12-24",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": true,
-      "xpReward": 33,
-      "url": "https://dev.to/sloanewinterbourne/cve-2026-158251-cluster-nodes-multi-tenant-networks-and-blast-radius-5c9a",
-      "image": "/images/feed/feed-6c13dc0b3540.webp",
+      "xpReward": 41,
+      "url": "https://dev.to/supercodeide/master-american-english-flap-t-the-di-vs-d-and-all-45-us-ipa-sounds-free-audio-lab--34e3",
+      "image": "/images/feed/feed-babc8914cde7.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-6b8d07cb2de5",
-      "title": "21.000 g out, 21.000 g back. OpenClaw found two wrong entries.",
-      "excerpt": "This is a submission for the OpenClaw Challenge, Round 2. My family runs a small jewellery shop in India. We keep track of the gold issued to each karigar (artisan) and the gold assigned to each order…",
-      "body": "This is a submission for the OpenClaw Challenge, Round 2 . What it does My family runs a small jewellery shop in India. We keep track of the gold issued to each karigar (artisan) and the gold assigned to each order. We do that by hand. I built RATTI to answer a question that a single total can hide. If the artisan accounts for every milligram, can we close every order? Take these two sample orders. The last column compares the finished metal and returned scraps against the amount issued. Order Issued Accounted for Difference Necklace 12.400 g 12.200 g −200 mg Ring 8.600 g 8.800 g +200 mg Total 21.000 g 21.000 g 0 mg If I only check the total, I miss both errors. If I only check the necklace, I might ask the artisan to explain a shortage that exists entirely on paper.",
-      "author": "Shresth Kumar",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 46,
-      "url": "https://dev.to/rocksanatanioriginal/21000-g-out-21000-g-back-openclaw-found-two-wrong-entries-1ea4",
-      "image": "/images/feed/feed-6b8d07cb2de5.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-16dd9f6ae31c",
-      "title": "Can AI Rebuild a Working Interface From a 10-Second Video? Testing Kimi K3.2 Flash",
-      "excerpt": "Most AI coding tools rely on static screenshots—which show what a webpage looks like, but miss everything about how it actually behaves. On December 22, Moonshot AI released Kimi K3.2 Flash, its first…",
-      "body": "Most AI coding tools rely on static screenshots—which show what a webpage looks like, but miss everything about how it actually behaves. On December 22, Moonshot AI released Kimi K3.2 Flash , its first Flash-tier multimodal model capable of ingesting text, images, and raw video across a 1 million token context window . To see if video-to-code actually works in practice, we handed Kimi K3.2 Flash a 10-second screen recording of an interactive interface—with zero specs, zero starter code, and zero screenshots—and graded what came back. Key Takeaways Video over screenshots: Recording hover states, menu transitions, and click order gives Kimi K3.2 Flash behavioral context that static images cannot capture.",
-      "author": "AI Signal",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 51,
-      "url": "https://dev.to/aisignalofficial/can-ai-rebuild-a-working-interface-from-a-10-second-video-testing-kimi-k32-flash-12eh",
-      "image": "/images/feed/feed-16dd9f6ae31c.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-b17bb6d7b471",
-      "title": "7 of 12 AI-Built Business Apps Ended With Open Security Findings: What Each Scanner Flagged",
-      "excerpt": "By the PrototypeVerdict Test Team When we ran five new small-business prompts with login and per-user data across Lovable, Bolt and Base44 (12 completed builds on Dec 16–17, 2026), almost every build…",
-      "body": "By the PrototypeVerdict Test Team When we ran five new small-business prompts with login and per-user data across Lovable, Bolt and Base44 (12 completed builds on Dec 16–17, 2026), almost every build passed its functional checks. Yet when we ran each builder's own built-in security scan without fixing anything, 7 of the 12 builds ended with open security findings . (Paired visual: ../charts/chart-02-state-of-ai-security-findings.png ) Unfixed findings by app and builder Each builder uses its own severity scale, so a \"Warning\" in one tool is not directly equivalent to a \"High\" in another.",
-      "author": "PrototypeVerdict",
-      "date": "2026-12-23",
+      "id": "feed-c4b79584bcab",
+      "title": "How to add Cloudflare Turnstile to a contact form",
+      "excerpt": "Cloudflare Turnstile is a free captcha replacement for contact forms. It has no per-submission fee, does not track visitors across sites, and usually finishes without asking anyone to click traffic li…",
+      "body": "Cloudflare Turnstile is a free captcha replacement for contact forms. It has no per-submission fee, does not track visitors across sites, and usually finishes without asking anyone to click traffic lights. This guide walks through creating a widget, putting it inside an HTML form, verifying the token on your server, resetting it for fetch() forms, and avoiding the usual setup mistakes. If you do not want to run a server endpoint, the last section shows how to turn Turnstile on with Formkove . 1. Create a Turnstile widget in Cloudflare Sign in to the Cloudflare Dashboard and open Turnstile , then click Add a widget . Widget name: something you will recognize, like example.com contact form . Hostnames: add every domain that will render the form.",
+      "author": "Harsimran jeet Singh",
+      "date": "2026-12-24",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
       "featured": false,
-      "xpReward": 52,
-      "url": "https://dev.to/prototypeverdict/7-of-12-ai-built-business-apps-ended-with-open-security-findings-what-each-scanner-flagged-44o6",
-      "image": "/images/feed/feed-b17bb6d7b471.webp",
+      "xpReward": 32,
+      "url": "https://dev.to/harsimran_jeetsingh_83e2/how-to-add-cloudflare-turnstile-to-a-contact-form-94",
+      "image": "/images/feed/feed-c4b79584bcab.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-82e82ee5bc39",
-      "title": "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and a real Model Y threat",
-      "excerpt": "At Electrek, we’re always looking for the big step changes on the road to an all-electric future. In 2026, the biggest step changes came early in the year and then again late in 2026 — both from the s…",
-      "body": "At Electrek, we’re always looking for the big step changes on the road to an all-electric future. In 2026, the biggest step changes came early in the year and then again late in 2026 — both from the same company. Rivian’s R2 is absolutely the best electric off-road SUV at a reasonable price, and at the same time, the company’s Point to Point Autonomy software has taken the biggest leap we’ve seen, bringing it close to Tesla’s FSD with more sensors on the way. Put them together, and Rivian’s R2 with Point to Point is Electrek’s Vehicle of the Year. more…",
-      "author": "Seth Weintraub",
-      "date": "2026-12-23",
+      "id": "feed-3b46e206dc52",
+      "title": "My agent spent 30 minutes on one puzzle. The Sentry trace showed one request silently sent three times.",
+      "excerpt": "This is a submission for the Sentry Agent Tracing Challenge. Merge Elf is a small tool-calling agent for a Kaggle puzzle competition (Santa 2026). For each puzzle, several public notebooks publish a s…",
+      "body": "This is a submission for the Sentry Agent Tracing Challenge . What I Built Merge Elf is a small tool-calling agent for a Kaggle puzzle competition (Santa 2026). For each puzzle, several public notebooks publish a solution program, and shorter is better. Merging them by hand means checking every candidate in a simulator and keeping the shortest one that is actually valid. The agent does that job with three tools: get_candidates(puzzle_id) : what each public source offers for this puzzle validate(puzzle_id, source) : runs the program in a simulator and returns ok or the reason it fails choose(puzzle_id, source) : records the pick The model is qwen2.5:7b on a laptop CPU through Ollama's OpenAI-compatible endpoint.",
+      "author": "원",
+      "date": "2026-12-24",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://dev.to/kiwonbang/my-agent-spent-30-minutes-on-one-puzzle-the-sentry-trace-showed-one-request-silently-sent-three-h8e",
+      "image": "/images/feed/feed-3b46e206dc52.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-f1a8954ebc34",
+      "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+      "excerpt": "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that Chinese EVs are inherently unsafe. Unfortunately for him, of the nineteen Chinese models te…",
+      "body": "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that Chinese EVs are inherently unsafe. Unfortunately for him, of the nineteen Chinese models te — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Jo Borrás",
+      "date": "2026-12-24",
       "readTime": "2 min",
       "section": "cars",
       "tags": [
-        "Rivian",
-        "Vehicle"
+        "Cars"
       ],
       "featured": false,
-      "xpReward": 30,
-      "url": "https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/",
-      "image": "/images/feed/feed-82e82ee5bc39.png",
+      "xpReward": 36,
+      "url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
+      "image": "/images/feed/feed-f1a8954ebc34.jpg",
       "source": "Electrek",
       "isLive": true
     },
     {
-      "id": "feed-8a9cbf4f0b07",
-      "title": "World Of Warcraft Just Had An Amazing Year And A Terrible One",
-      "excerpt": "Light and dark",
-      "body": "Light and dark\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Rebekah Valentine",
+      "id": "feed-dc0905912946",
+      "title": "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode",
+      "excerpt": "Merry asbestos-induced Christmas to everybody (except ranked players)",
+      "body": "Merry asbestos-induced Christmas to everybody (except ranked players)\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Game. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Amelia Zollner",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Game"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
+      "image": "/images/feed/feed-dc0905912946.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-e59321e48b92",
+      "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
+      "excerpt": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
+      "body": "From 2009 - 2024, Call of Duty was either the number one or number two best selling game of the year. In the instances where it was number two, it was either outsold by a historic release from Rockstar Games or Hogwarts Legacy, which went on to become a gargantuan success with mass appeal. However, in 2025, Call of Duty’s position on the sales charts took a tumble: it stumbled to number 5 on the charts, falling behind games like Battlefield 6, Borderlands 4, and even Monster Hunter Wilds. Black Ops 7 was not well-received, and for those who were looking toward a new shooter game that year, Battlefield 6 was more appealing. But hey, we all have our off years, right?",
+      "author": "Cade Onder",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 41,
+      "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+      "image": "/images/feed/feed-e59321e48b92.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-6aaa92a55e2e",
+      "title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
+      "excerpt": "The Tesla Cybercab's first buyer said the automaker offered to charge it for him at Superchargers.",
+      "body": "The Tesla Cybercab's first buyer said the automaker offered to charge it for him at Superchargers.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Tesla. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "InsideEVs",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Tesla"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/",
+      "image": "/images/feed/feed-6aaa92a55e2e.jpg",
+      "source": "InsideEVs",
+      "isLive": true
+    },
+    {
+      "id": "feed-3dd0aeed45f1",
+      "title": "Sweden has a clever way to get more solar power when the sun is low",
+      "excerpt": "Sweden is about to put a solar tracking system to the test that’s designed to make the most of the sun when it’s low in the sky – and let the wind do the work when it gets blustery. more…",
+      "body": "Sweden is about to put a solar tracking system to the test that’s designed to make the most of the sun when it’s low in the sky – and let the wind do the work when it gets blustery. more — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Michelle Lewis",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low/",
+      "image": "/images/feed/feed-3dd0aeed45f1.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-3b285e32c039",
+      "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
+      "excerpt": "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series.",
+      "body": "It’s been a quarter of a century since 2001’s Grand Theft Auto III introduced us to the beginnings of its off-brand automotive universe. 25 years on it’s become a fully fleshed-out fake car industry like no other. A full spectrum of bogus global brands that riff on the recognisable rides from one or more real-world manufacturers. Multiple generations of the same model across game eras, mirroring what happens in the real car business. Hell, we have fantasy cars in GTA with digital lineages as long as some of the actual cars that inspired them. Dodge produced its iconic Viper for just over 25 years. Rockstar has been making its fan-favourite Banshee for almost the same length of time. Now, needing to craft fake cars isn’t a phenomenon that’s exclusive to GTA games.",
+      "author": "Luke Reilly",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
+      "image": "/images/feed/feed-3b285e32c039.png",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-dc3dd2e493e6",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "excerpt": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we pl…",
+      "body": "Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home 3 min read Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars This image, looking west along the resistant ridge that NASA’s Mars rover Curiosity is currently exploring, was taken by the Left Navigation Camera (Navcam) on Dec. 20, 2026 — Sol 5109, or Martian day 5,109 of the Mars Science Laboratory mission — at 16:17:59 UTC.",
+      "author": "NASA Breaking News",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "image": "/images/feed/feed-dc3dd2e493e6.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-23cb59d4b60c",
+      "title": "Aether wants to bring Android apps to Macs without relying on emulators",
+      "excerpt": "The experimental project starts with basic apps, but aims to support more complex ones.",
+      "body": "✦ TL;DR Aether is a new open-source compatibility layer that runs Android apps on Apple silicon Macs without an emulator or virtual machine. Its first public beta supports 14 tested Android apps, each with its own macOS launcher and resizable window. The developer plans to support more complex Android apps, with Google Play services, Play Store integration, and multimedia support on the roadmap. Running Android apps on macOS is a relatively simple process thanks to emulators, but a new open-source project wants you to be able to install and run Android APKs directly on your Mac without the need for one. Called Aether , the project has just rolled out its first public beta, and it can already run 14 Android apps on Apple silicon without needing a virtual machine.",
+      "author": "Karandeep Singh Oberoi",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://www.androidauthority.com/aether-android-apps-macos-without-emulator-3749865/",
+      "image": "/images/feed/feed-23cb59d4b60c.jpg",
+      "source": "Android Authority",
+      "isLive": true
+    },
+    {
+      "id": "feed-42d06e605bef",
+      "title": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
+      "excerpt": "A new OpenAI tool is testing the limits of what AI game companies will tolerate",
+      "body": "A new OpenAI tool is testing the limits of what AI game companies will tolerate\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Fortnite. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Ethan Gach",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Fortnite"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+      "image": "/images/feed/feed-42d06e605bef.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-192bd7a6c0a5",
+      "title": "'I'm Trying to Get Into the Mind of Those Guys' — Jonathan Majors Reacts to Kang the Conqueror's Fate in Avengers: Doomsday",
+      "excerpt": "Jonathan Majors says he’s keen on seeing Avengers: Doomsday and is supportive of the movie, despite his dramatic exit from the MCU as Kang the Conqueror.",
+      "body": "Jonathan Majors says he’s keen on seeing Avengers: Doomsday and is supportive of the movie, despite his dramatic exit from the MCU as Kang the Conqueror. TMZ caught up with Majors and his wife, fellow actor and producer Meagan Good, outside of LAX on Wednesday, where a reporter asked him about his feelings on the latest Marvel movie — particularly, about how he was sidelined as Kang and effectively replaced by Doom as the MCU’s big bad. “I guess we’ll see what happens,” he answered, in agreement with Good. “I don’t know. I’m trying to get into the mind of those guys, of the geniuses at Marvel, what they have planned.",
+      "author": "Virginia Glaze",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.ign.com/articles/im-trying-to-get-into-the-mind-of-those-guys-jonathan-majors-reacts-to-kang-the-conquerors-fate-in-avengers-doomsday",
+      "image": "/images/feed/feed-192bd7a6c0a5.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-1b55f2e4c020",
+      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+      "excerpt": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details. more…",
+      "body": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Marcus Mendes",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+      "image": "/images/feed/feed-1b55f2e4c020.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-12a16b9e31e0",
+      "title": "America’s most affordable new EV is finally rolling off the assembly line [video]",
+      "excerpt": "After years of teasers, prototypes, grand openings, and promises of a back-to-basics pickup that won’t cost a fortune, Slate Auto’s electric trucks are finally rolling off the company’s new Indiana as…",
+      "body": "After years of teasers, prototypes, grand openings, and promises of a back-to-basics pickup that won’t cost a fortune, Slate Auto’s electric trucks are finally rolling off the company’s new Indiana as — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ev. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Jo Borrás",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Ev"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/",
+      "image": "/images/feed/feed-12a16b9e31e0.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-7ad978d6128b",
+      "title": "The US Air Force is using solar panels that can outsmart shade",
+      "excerpt": "The US Air Force is now generating electricity with solar panels that can draw more power from sunlight, even when they’re partially shaded or dirty. more…",
+      "body": "The US Air Force is now generating electricity with solar panels that can draw more power from sunlight, even when they’re partially shaded or dirty. more — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Michelle Lewis",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade/",
+      "image": "/images/feed/feed-7ad978d6128b.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-a558bf03762d",
+      "title": "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
+      "excerpt": "Turns out the real Lucia is just as cool and awesome as the one you hung out with in Vice City",
+      "body": "Turns out the real Lucia is just as cool and awesome as the one you hung out with in Vice City\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Zack Zwiezen",
       "date": "2026-12-23",
       "readTime": "2 min",
       "section": "gaming",
@@ -168,130 +414,73 @@
       ],
       "featured": false,
       "xpReward": 43,
-      "url": "https://kotaku.com/the-state-of-world-of-warcraft-in-2026-2001012353",
-      "image": "/images/feed/feed-8a9cbf4f0b07.jpg",
+      "url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+      "image": "/images/feed/feed-a558bf03762d.jpg",
       "source": "Kotaku",
       "isLive": true
     },
     {
-      "id": "feed-a4b5fa8650d7",
-      "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
-      "excerpt": "iOS 27.4 is coming soon as the next major iPhone update, here’s when to expect the new software’s public release. more…",
-      "body": "iOS 27.4 is coming soon as the next major iPhone update, here’s when to expect the new software’s public release. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ryan Christoffel",
+      "id": "feed-629c553256e7",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "excerpt": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has…",
+      "body": "Without providing answers about whether it was Elon Musk , who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial Starlink service as separate from the Space Data Network the US government operates for uses including military applications using government-owned Starshield satellites, but says that while that network is being built, it has allowed government use of Starlink under specific contracts for \"Starshiel … Read the full story at The Verge.",
+      "author": "Richard Lawler",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Spacex"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "image": "/images/feed/feed-629c553256e7.jpg",
+      "source": "The Verge",
+      "isLive": true
+    },
+    {
+      "id": "feed-35724c17df89",
+      "title": "The 8 cheapest EVs to lease right now, starting under $400/month",
+      "excerpt": "You don’t need to spend a fortune to drive an electric car, but finding a good deal can take some digging. We rounded up some of the most affordable EVs you can lease right now, with prices starting a…",
+      "body": "You don’t need to spend a fortune to drive an electric car, but finding a good deal can take some digging. We rounded up some of the most affordable EVs you can lease right now, with prices starting a — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Peter Johnson",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://electrek.co/2026/12/23/8-cheapest-evs-to-lease-right-now-starting-under-400-month/",
+      "image": "/images/feed/feed-35724c17df89.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-e89d8b68a1a0",
+      "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
+      "excerpt": "Apple TV had a stellar 2026, with its series and movies winning nearly 300 awards. That included the Broadway adaptation of Schmigadoon! winning a Tony in June, finally landing Apple TV an EGOT status…",
+      "body": "Apple TV had a stellar 2026, with its series and movies winning nearly 300 awards. That included the Broadway adaptation of Schmigadoon! winning a Tony in June, finally landing Apple TV an EGOT status. Here’s every Emmy, Grammy, Oscar, and Tony the platform took home this year. more…",
+      "author": "Marcus Mendes",
       "date": "2026-12-23",
       "readTime": "2 min",
       "section": "gadgets",
       "tags": [
-        "Iphone"
+        "Gadgets"
       ],
       "featured": false,
-      "xpReward": 44,
-      "url": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features/",
-      "image": "/images/feed/feed-a4b5fa8650d7.jpg",
+      "xpReward": 43,
+      "url": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026/",
+      "image": "/images/feed/feed-e89d8b68a1a0.jpg",
       "source": "9to5Mac",
       "isLive": true
     },
     {
-      "id": "feed-99fef0a51300",
-      "title": "Galaxy Fit 4 retail leak shares images and spec details",
-      "excerpt": "Galaxy Fit 4 has shown up unexpectedly in an early retail listing.",
-      "body": "TL;DR The Galaxy Fit 4 has been spotted on a retail website. The listing includes images of the device in its black colorway. The retail page also shares the specs, including a 237mAh battery, a 1.7&quot; AMOLED display, and more. Credit: Seven Space It was only a few months ago when we uncovered a first look at the Galaxy Fit 4 . Things have been moving fast ever since, with leaks for colorways, features, and more. Thanks to a new retail listing, we now have even more information to go off of. The Galaxy Fit 4 has popped up early on an Azerbaijani retail website (via Android Headlines ). The listing gives us our latest look yet at the fitness tracker, as well as a spec sheet for the device. It also lists the cost at 159.99 Azerbaijani Manat, which would be around $94 in the US.",
-      "author": "Ryan McNeal",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://www.androidauthority.com/galaxy-fit-4-early-retail-listing-3749822/",
-      "image": "/images/feed/feed-99fef0a51300.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-7c1c4ba108ac",
-      "title": "LG is updating the webOS home screen for 2027",
-      "excerpt": "The new LG webOS Home puts content (and personalized recommendations) first.",
-      "body": "The new LG webOS Home puts content (and personalized recommendations) first.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Ian Carlos Campbell)",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/",
-      "image": "/images/feed/feed-7c1c4ba108ac.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-7cf0c78c133c",
-      "title": "Feel the bass for $90 less with Skullcandy Crusher 540 Active",
-      "excerpt": "These sweat-resistant workout headphones with haptic bass are 43% off on Amazon.",
-      "body": "Most headphones let you hear the bass. The Skullcandy Crusher 540 Active make sure you feel it, too, and they’re down to $119.99 on Amazon . That’s $90 off the $209.99 list price, or 43%. See the deal at Amazon",
-      "author": "Matt Horne",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://www.androidauthority.com/skullcandy-crusher-540-active-amazon-deal-3749850/",
-      "image": "/images/feed/feed-7cf0c78c133c.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-c0b4bc1ec525",
-      "title": "Four horses mystery walkthrough in GTA 6",
-      "excerpt": "Here's how to complete the four horses mystery in GTA 6 and where to find the clues to solve it.",
-      "body": "The four horses mystery in Grand Theft Auto 6 is connected to the Monument of Leonidan Supremacy, a point of interest that you can visit north of Port Gellhorn. Although the statues might seem like a regular celebratory building, they hide a secret in plain sight that can lead you to the meeting spot of a secret cult and a special reward. However, be warned: by following the breadcrumb trail that leads to the conclusion of this mystery, you will end up with more questions than answers.",
-      "author": "Paulo Kawanishi",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/",
-      "image": "/images/feed/feed-c0b4bc1ec525.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-9250326bce93",
-      "title": "Avengers: Doomsday Directors Officially Address Worries Secret Wars Could Be Delayed",
-      "excerpt": "Joe and Anthony Russo say Avengers: Secret Wars is on track for a 2027 release, addressing rumors and worries about a potential delay.",
-      "body": "Now that Avengers: Doomsday has arrived in movie theaters — and already earned more than $1 billion at the global box office — Marvel fans are turning their attention to what's next: 2027's Avengers: Secret Wars . One of the biggest questions about Secret Wars is whether Marvel Studios and directors Joe and Anthony Russo can actually deliver the follow-up to Doomsday in just one year. After all, the Russos say that Secret Wars hasn't actually started filming .",
-      "author": "Michael McWhertor",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://www.polygon.com/avengers-secret-wars-2027-release-date-delay-russo-brothers/",
-      "image": "/images/feed/feed-9250326bce93.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-1ddbdfa297d4",
-      "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
-      "excerpt": "Why does the software for your mouse need permission to access your photos, messages, and browsing history? Logitech is addressing a new privacy warning that Mac users may encounter when setting up or…",
-      "body": "Why does the software for your mouse need permission to access your photos, messages, and browsing history? Logitech is addressing a new privacy warning that Mac users may encounter when setting up or — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "id": "feed-b0bfaa08ad63",
+      "title": "Apple details age assurance requirements for California, Alabama rollout paused",
+      "excerpt": "Apple has shared an update on compliance with new age assurance laws taking effect in 2027. The company is introducing changes for Apple Accounts in California on January 1, while noting a pause on pl…",
+      "body": "Apple has shared an update on compliance with new age assurance laws taking effect in 2027. The company is introducing changes for Apple Accounts in California on January 1, while noting a pause on pl — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
       "author": "Zac Hall",
       "date": "2026-12-23",
       "readTime": "2 min",
@@ -300,18 +489,18 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 35,
-      "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
-      "image": "/images/feed/feed-1ddbdfa297d4.jpg",
+      "xpReward": 36,
+      "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/",
+      "image": "/images/feed/feed-b0bfaa08ad63.jpg",
       "source": "9to5Mac",
       "isLive": true
     },
     {
-      "id": "feed-02e7db959b85",
-      "title": "Gemini users report a strange voice change when setting alarms",
-      "excerpt": "What is behind this unexpected voice change?",
-      "body": "✦ TL;DR Gemini users report hearing alarms confirmed in a different voice than the one they picked. The alarm voice generally matches the chosen voice&#039;s gender but often has a different accent. Setting alarms still works fine, and Android&#039;s text-to-speech system may be behind the mismatch. Gemini offers us a whole lot of customization options when it comes to how its voice sounds — like those new speed controls we just saw rolling out — but some users are running intro problems where Gemini isn’t responding with the voice they expect. Once you choose the voice you want for Gemini , you’d expect the service to stick with it.",
-      "author": "Stephen Schenck",
+      "id": "feed-8c5c902336da",
+      "title": "Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion",
+      "excerpt": "It hasn’t taken long for Roku’s new owner to make its presence felt.",
+      "body": "✦ TL;DR Some Roku users now see free-trial promotions for Fox Nation and Fox One in the Top Picks for You row. The placement comes soon after Fox completed its $22 billion purchase of Roku. Hiding recommendation rows in Settings may remove them, though some users say the option is missing. Credit: Roku When Fox announced its $22 billion acquisition of Roku back in June, we speculated that you might start seeing more of the broadcaster’s content on your home screen. Just over a month after the deal went through, some Roku users are finding Fox’s streaming services among their top recommendations. According to Cord Cutters News , promotions for free trials of Fox Nation and Fox One are appearing directly in the Top Picks for You section of the Roku home screen.",
+      "author": "Matt Horne",
       "date": "2026-12-23",
       "readTime": "2 min",
       "section": "gadgets",
@@ -319,48 +508,124 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 33,
-      "url": "https://www.androidauthority.com/gemini-voice-alarm-3749812/",
-      "image": "/images/feed/feed-02e7db959b85.jpg",
+      "xpReward": 49,
+      "url": "https://www.androidauthority.com/roku-home-screen-promoting-fox-3749859/",
+      "image": "/images/feed/feed-8c5c902336da.jpg",
       "source": "Android Authority",
       "isLive": true
     },
     {
-      "id": "feed-47e05a9422f1",
-      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Michelangelo11",
+      "id": "feed-b821d5ee2a03",
+      "title": "Ways you can improve your Google search results",
+      "excerpt": "Finding what you're looking for on Google doesn't have to be a pain. Just implement a few of these tricks, and you'll get a more refined pull of search results.",
+      "body": "Finding what you're looking for on Google doesn't have to be a pain. Just implement a few of these tricks, and you'll get a more refined pull of search results.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Gabriela Vătu)",
       "date": "2026-12-23",
       "readTime": "2 min",
-      "section": "ai",
+      "section": "gadgets",
       "tags": [
-        "Anthropic"
+        "Gadgets"
       ],
       "featured": false,
-      "xpReward": 53,
-      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-      "image": "/images/topics/topic-ai-ml.png",
-      "source": "Hacker News",
+      "xpReward": 48,
+      "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
+      "image": "/images/feed/feed-b821d5ee2a03.jpg",
+      "source": "Engadget",
       "isLive": true
     },
     {
-      "id": "feed-7fad23e752fe",
-      "title": "Geely Shipped Its First Batch Of Electric Crossovers To Canada",
-      "excerpt": "Geely says it expects to have 1,000 E5 crossovers imported into Canada before the end of this year.",
-      "body": "Geely says it expects to have 1,000 E5 crossovers imported into Canada before the end of this year.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "InsideEVs",
+      "id": "feed-b7f835a33bb9",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "excerpt": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "body": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Breach. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Bill Toulas",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Breach"
+      ],
+      "featured": false,
+      "xpReward": 33,
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "image": "/images/feed/feed-b7f835a33bb9.jpg",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-fa0ab7b1be43",
+      "title": "Podcast: Electrek car of the year, 2026 in the EV world, and more",
+      "excerpt": "On the Electrek Podcast, we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Electrek’s car of the year, 2026 in the EV world, and…",
+      "body": "On the Electrek Podcast, we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Electrek’s car of the year, 2026 in the EV world, and — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ev. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Fred Lambert",
       "date": "2026-12-23",
       "readTime": "2 min",
       "section": "cars",
       "tags": [
-        "Cars"
+        "Ev"
       ],
       "featured": false,
-      "xpReward": 49,
-      "url": "https://insideevs.com/news/819961/geely-e5-canada-import-boat/",
-      "image": "/images/feed/feed-7fad23e752fe.jpg",
-      "source": "InsideEVs",
+      "xpReward": 44,
+      "url": "https://electrek.co/2026/12/23/podcast-electrek-car-of-the-year-2026-in-the-ev-world-and-more/",
+      "image": "/images/feed/feed-fa0ab7b1be43.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-d2bc245fcb1b",
+      "title": "YouTube users report endless buffering and painfully low video quality",
+      "excerpt": "Users across the US, Canada, Germany, and Australia are reporting similar problems.",
+      "body": "✦ TL;DR YouTube users are reporting persistent buffering, playback interruptions, and poor video quality despite having fast and stable internet connections. The issue affects users across multiple devices and countries, including YouTube Premium subscribers who don&#039;t use ad blockers. Some users have found temporary relief by using a VPN. Google has yet to acknowledge the issue or confirm its cause. If YouTube has felt a little broken over the past few days, that’s probably because it is. A growing number of users have taken to Reddit and the Google Support forum to complain about unusually slow video loading times, constant buffering , frequent playback interruptions, and a significant drop in video quality .",
+      "author": "Karandeep Singh Oberoi",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://www.androidauthority.com/youtube-buffering-playback-issues-3749843/",
+      "image": "/images/feed/feed-d2bc245fcb1b.jpg",
+      "source": "Android Authority",
+      "isLive": true
+    },
+    {
+      "id": "feed-5cce2f81bf86",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "excerpt": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "body": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Hacker. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Bill Toulas",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Hacker"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "image": "/images/feed/feed-5cce2f81bf86.jpg",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-e13062b5efe5",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "excerpt": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was laun…",
+      "body": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "image": "/images/feed/feed-e13062b5efe5.jpg",
+      "source": "The Hacker News",
       "isLive": true
     },
     {
@@ -376,55 +641,17 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 45,
       "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained",
       "image": "/images/feed/feed-a1feb150a4c7.jpg",
       "source": "Space.com",
       "isLive": true
     },
     {
-      "id": "feed-31d2dccd2c09",
-      "title": "EcoFlow RIVER 256Wh and 512Wh Gen4 power stations hit new lows from $218, Segway Max G2 e-scooter $630, more",
-      "excerpt": "Our midweek Green Deals is seeing plenty of low prices, like the latest EcoFlow RIVER 260 256Wh Gen4 and RIVER 520 512Wh Gen4 Power Stations at new lows from $218. Behind those is a spotlight on Segwa…",
-      "body": "Our midweek Green Deals is seeing plenty of low prices, like the latest EcoFlow RIVER 260 256Wh Gen4 and RIVER 520 512Wh Gen4 Power Stations at new lows from $218 . Behind those is a spotlight on Segway’s Max G2 Electric Scooter for $630 during the brand’s ongoing Holiday Sale, as well as Worx’s 2-in-1 20V PowerShare Chainsaw and Pole Saw kit at a $123 2026 low , while the Nitro 40V 15-inch Attachment-Capable String Trimmer Kit (and a standard counterpart) are also at their best prices of the year from $170 – plus, other deals and sales waiting below, too. Don’t forget this week’s other deals at the bottom of the page, like yesterday’s Worx snow shovel and snow blower deals, and many others.",
-      "author": "Reinette LeJeune",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://electrek.co/2026/12/23/ecoflow-river-256wh-and-512wh-gen4-power-stations/",
-      "image": "/images/feed/feed-31d2dccd2c09.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-21d80c7925d2",
-      "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
-      "excerpt": "iOS 27 gave AirPods Pro a variety of new features, but there’s another addition that’s easy to miss: a convenient new setting in Control Center for Adaptive Audio. more…",
-      "body": "iOS 27 gave AirPods Pro a variety of new features, but there’s another addition that’s easy to miss: a convenient new setting in Control Center for Adaptive Audio. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ryan Christoffel",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it/",
-      "image": "/images/feed/feed-21d80c7925d2.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
       "id": "feed-e50e1488e889",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "excerpt": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers em…",
-      "body": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers em — a development drawing significant attention in the artificial intelligence and machine learning space.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e…",
+      "body": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e — a development drawing significant attention in the artificial intelligence and machine learning space.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
       "author": "Tim Fernholz",
       "date": "2026-12-23",
       "readTime": "2 min",
@@ -433,105 +660,10 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 31,
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
       "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-c639b021ba62",
-      "title": "Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!",
-      "excerpt": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing…",
-      "body": "Breakthrough British printable solar film technology allows deployment on walls and lightweight roofs. Power Roll’s lightweight, flexible film, made in a fully roll-to-roll process similar to printing, sets a global efficiency record! Our latest research is now published in Advanced Energy Materials with the @National Physical Laboratory (NPL), @University of ... [continued] The post Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record! appeared first on CleanTechnica .",
-      "author": "Press Release",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://cleantechnica.com/2026/12/23/power-rolls-lightweight-flexible-film-made-in-a-fully-roll-to-roll-process-similar-to-printing-sets-a-global-efficiency-record/",
-      "image": "/images/topics/topic-cars.png",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-9d317fa28714",
-      "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
-      "excerpt": "Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer’s home. If that sounds familiar, it’s because Tesla did…",
-      "body": "Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer’s home. If that sounds familiar, it’s because Tesla did the same thing with a Model Y in June 2025. It called that one the “world’s first autonomous delivery of a car,” and we haven’t seen it deliver another Model Y that way since. more…",
-      "author": "Fred Lambert",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Tesla"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-      "image": "/images/feed/feed-9d317fa28714.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-0436181d9e80",
-      "title": "Avengers: Doomsday Director Says Relax, The Movie Is Meant For 10-Year-Olds, Pisses Everyone Off Even More",
-      "excerpt": "Why so serious?",
-      "body": "Why so serious?\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ethan Gach",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://kotaku.com/avengers-doomsday-director-says-relax-the-movie-is-meant-for-10-year-olds-pisses-everyone-off-even-more-2001012991",
-      "image": "/images/feed/feed-0436181d9e80.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-57e1f3cc1abf",
-      "title": "The 'Zelda' Movie Could Finally Settle a 20-Year-Old Debate About Twilight Princess",
-      "excerpt": "Zelda fans have spent decades arguing about a character in Twilight Princess, and Nintendo's 2027 movie may finally settle the debate",
-      "body": "The first trailer for Nintendo 's Zelda movie makes it clear that the film will take heavy inspiration from The Legend of Zelda: Breath of the Wild , but there are some unexpected nods to other games in the franchise as well. One of these potential references happens near the end of the trailer, and its appearance is already causing some debate within the fandom.",
-      "author": "Patricia Hernandez",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.polygon.com/zelda-movie-trailer-heros-shade-master-sword-fight-twilight-princess/",
-      "image": "/images/feed/feed-57e1f3cc1abf.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-7a48e3c0b478",
-      "title": "Avengers: Secret Wars Directors Are Confident It Will Release Next December",
-      "excerpt": "The directors of Avengers: Secret Wars have expressed confidence that the film will hit theaters in December, despite concerns about a possible delay.",
-      "body": "The directors of Avengers: Secret Wars have expressed confidence that the film will hit theaters in December, despite concerns about a possible delay. Speaking on the Happy, Sad, Confused podcast , the Russo Brothers were asked if they were &quot;confident&quot; that Secret Wars would hit its December 2027 release date following speculation of a delay . According to Joe Russo, they&#39;ve had more time to make these movies than they did for Infinity War and Endgame. &quot;Yes, you have to be organized and focused,&quot; said Joe Russo. &quot;To be honest, this is way more time than we had between Infinity War and Endgame. We wrapped Infinity War, and four weeks later, we started filming Endgame.",
-      "author": "Cade Onder",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://www.ign.com/articles/avengers-secret-wars-directors-are-confident-it-will-release-next-december",
-      "image": "/images/feed/feed-7a48e3c0b478.jpg",
-      "source": "IGN",
       "isLive": true
     },
     {
@@ -548,48 +680,10 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 37,
       "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
       "image": "/images/feed/feed-91447f062442.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-40f6f80a2022",
-      "title": "What 1,300 Kilometres Across the Alps Taught Me About Solar-Powered E-Bikes",
-      "excerpt": "A 61-kilogram cargo bike, 200 watts of fixed solar and a French heatwave turned a simple question into a real-world test of small-scale solar mobility. By Shawn Ryan Before I built a solar-powered e-b…",
-      "body": "A 61-kilogram cargo bike, 200 watts of fixed solar and a French heatwave turned a simple question into a real-world test of small-scale solar mobility. By Shawn Ryan Before I built a solar-powered e-bike, I built solar-powered cameras. For more than 20 years, I have worked as a photographer and ... [continued] The post What 1,300 Kilometres Across the Alps Taught Me About Solar-Powered E-Bikes appeared first on CleanTechnica .",
-      "author": "Letters to the Editor",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://cleantechnica.com/2026/12/23/what-1300-kilometres-across-the-alps-taught-me-about-solar-powered-e-bikes/",
-      "image": "/images/feed/feed-40f6f80a2022.jpg",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-3f824cd0e9a2",
-      "title": "After Critical Mauling, Doomsday Director Says 'People Forget Sometimes' That Avengers Movies Are for Kids",
-      "excerpt": "The Russo brothers have said \"people forget sometimes\" that Avengers: Doomsday and indeed all the Avengers movies are kids' films designed to appeal to 10-year-olds, amid negative reviews from critics…",
-      "body": "The Russo brothers have said &quot;people forget sometimes&quot; that Avengers: Doomsday and indeed all the Avengers movies are kids&#39; films designed to appeal to 10-year-olds, amid negative reviews from critics. Without directly addressing the Doomsday reviews (it&#39;s currently the lowest-rated MCU movie of all time), Anthony and Joe Russo told The New York Times that they were going for as broad an audience as possible with their work. &quot;I think people forget sometimes that these are kids’ movies,&quot; Joe Russo said. &quot;I’m glad adults watch them.",
-      "author": "Rhiannon Bevan",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://www.ign.com/articles/russo-brothers-avengers-doomsday-made-for-children",
-      "image": "/images/feed/feed-3f824cd0e9a2.jpg",
-      "source": "IGN",
       "isLive": true
     },
     {
@@ -607,29 +701,10 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 53,
       "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
       "image": "/images/feed/feed-1d14fbd69238.jpg",
       "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-d10e1e1678ec",
-      "title": "SEG Solar to Build AI-Powered, Fully Automated 4 GW Module Factory in Texas",
-      "excerpt": "HOUSTON, Texas — SEG Solar (“SEG”), a leading U.S. vertically integrated solar manufacturer, this week announced Tomball #3, its fourth U.S. module factory and its first fully automated, AI-enabled sm…",
-      "body": "HOUSTON, Texas — SEG Solar (&#8220;SEG&#8221;), a leading U.S. vertically integrated solar manufacturer, this week announced Tomball #3, its fourth U.S. module factory and its first fully automated, AI-enabled smart plant. The 4 GW facility will produce heterojunction (HJT) modules at SEG&#8217;s Tomball Industrial Campus in the Greater Houston area ... [continued] The post SEG Solar to Build AI-Powered, Fully Automated 4 GW Module Factory in Texas appeared first on CleanTechnica .",
-      "author": "Press Release",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://cleantechnica.com/2026/12/23/seg-solar-to-build-ai-powered-fully-automated-4-gw-module-factory-in-texas/",
-      "image": "/images/feed/feed-d10e1e1678ec.jpg",
-      "source": "CleanTechnica",
       "isLive": true
     },
     {
@@ -645,7 +720,7 @@
         "Security"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 49,
       "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
       "source": "TechCrunch",
@@ -664,7 +739,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 41,
       "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
       "image": "/images/feed/feed-22c425191a5d.jpg",
       "source": "BleepingComputer",
@@ -683,7 +758,7 @@
         "Nasa"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 30,
       "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
       "image": "/images/feed/feed-76ce812b1a08.jpg",
       "source": "NASA Breaking News",
@@ -702,29 +777,10 @@
         "Malware"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 49,
       "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
       "image": "/images/feed/feed-7ac0b84157df.jpg",
       "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-e3406e4f99da",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "excerpt": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "body": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cybersecurity. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Sarah Perez",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
-      "source": "TechCrunch",
       "isLive": true
     },
     {
@@ -741,29 +797,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 30,
       "url": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
       "image": "/images/feed/feed-51f2bd22d2a7.jpg",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-be06581a45cb",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "excerpt": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. Mo…",
-      "body": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 54,
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "image": "/images/feed/feed-be06581a45cb.jpg",
-      "source": "The Hacker News",
       "isLive": true
     },
     {
@@ -779,7 +816,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 30,
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "image": "/images/feed/feed-99ae54d610cd.jpg",
       "source": "The Verge",
@@ -798,7 +835,7 @@
         "Nasa"
       ],
       "featured": false,
-      "xpReward": 51,
+      "xpReward": 35,
       "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg",
       "source": "NASA Breaking News",
@@ -817,67 +854,10 @@
         "Nasa"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 53,
       "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet",
       "image": "/images/feed/feed-b2f0a93e28f2.png",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-19ddbe254643",
-      "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
-      "excerpt": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
-      "body": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years of space and time, whispering the secrets of black holes. Among the sources of these gravitational waves are shockingly large black holes, black holes spinning in strange ways, and a hint at the speed at which the universe is expanding. The detections were made by the gravitational wave detectors LIGO (Laser Interferometer Gravitational-Wave Observatory), Virgo, and KAGRA (Kamioka Gravitational Wave Detector) located in the U.S., Italy, and Japan, respectively. This new batch of gravitational wave detections brings the number of these events heard by scientists up to 490. Gravitational waves are tiny ripples in the fabric of space and time caused when objects of great mass accelerate.",
-      "author": " Robert Lea ",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes",
-      "image": "/images/feed/feed-19ddbe254643.png",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-7a2063ad7487",
-      "title": "Christmas in Low Earth Orbit",
-      "excerpt": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Th…",
-      "body": "NASA NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption &#8221; It&#8217;s beginning to look a lot like Christmas in low Earth orbit&#8230;.&#8221; International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up with space station activity on the International Space Station blog. Image credit: NASA",
-      "author": "HQ Web Team",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Orbit"
-      ],
-      "featured": false,
-      "xpReward": 54,
-      "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "image": "/images/feed/feed-7a2063ad7487.jpg",
-      "source": "NASA Breaking News",
-      "isLive": true
-    },
-    {
-      "id": "feed-23db16423d66",
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "excerpt": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the…",
-      "body": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "image": "/images/feed/feed-23db16423d66.jpg",
-      "source": "The Hacker News",
       "isLive": true
     },
     {
@@ -893,7 +873,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 33,
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "image": "/images/feed/feed-0934072a876a.jpg",
       "source": "The Verge",
@@ -912,7 +892,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 42,
+      "xpReward": 43,
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "image": "/images/feed/feed-08c83fbb6053.jpg",
       "source": "Wired",
@@ -931,24 +911,43 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 37,
       "url": "https://openai.com/index/animating-worlds",
       "image": "/images/feed/feed-b8db9f7af6da.jpg",
       "source": "OpenAI Blog",
       "isLive": true
+    },
+    {
+      "id": "feed-196a244fa061",
+      "title": "I tried Google Home’s big December update – now Gemini gets to the point",
+      "excerpt": "From a little holiday magic to new automations, there’s plenty to like about Google’s smart home update.",
+      "body": "From a little holiday magic to new automations, there’s plenty to like about Google’s smart home update.\n\nThis report, published by ZDNet, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to ZDNet using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Maria Diaz",
+      "date": "2026-12-22",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Gemini"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+      "image": "/images/feed/feed-196a244fa061.jpg",
+      "source": "ZDNet",
+      "isLive": true
     }
   ],
   "breakingNews": [
-    "DEV.TO: The rule that worked every time on Claude did almost nothing on Codex",
-    "DEV.TO: From First Build to Shippable: Taking an AI Invoice Generator Live in Lovable, Bolt and Base44",
-    "DEV.TO: buildlens: A Zero-Dependency C++20 CLI Tool for Analyzing Build Bottlenecks & CI Regressions",
-    "DEV.TO: CVE-2026-158251: Cluster Nodes, Multi-Tenant Networks and Blast Radius",
-    "DEV.TO: 21.000 g out, 21.000 g back. OpenClaw found two wrong entries.",
-    "DEV.TO: Can AI Rebuild a Working Interface From a 10-Second Video? Testing Kimi K3.2 Flash",
-    "DEV.TO: 7 of 12 AI-Built Business Apps Ended With Open Security Findings: What Each Scanner Flagged",
-    "ELECTREK: Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and a real Model Y threat",
-    "KOTAKU: World Of Warcraft Just Had An Amazing Year And A Terrible One",
-    "9TO5MAC: iOS 27.4 release date: Here’s when to expect new iPhone features"
+    "KOTAKU: Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
+    "DEV.TO: Enabled, Listed, or Usable? A Model Handoff Gate",
+    "DEV.TO: My booking agent retried a doomed tool call 3 times. Sentry traces showed me why.",
+    "DEV.TO: My Tutorial Is 4,000 Words Long. Should I Split It Into a Series, or Keep One Long Page?",
+    "DEV.TO: Zero-Voice Co-op Heist Physics: <5e-7 Parity Across Roblox Luau, Python & Godot 4 (+ CC0 Asset Pack)",
+    "DEV.TO: Master American English Flap-T, \"The\" (/ði/ vs /ðə/), and All 45 US IPA Sounds (Free Audio Lab + Offline Android Beta)",
+    "DEV.TO: How to add Cloudflare Turnstile to a contact form",
+    "DEV.TO: My agent spent 30 minutes on one puzzle. The Sentry trace showed one request silently sent three times.",
+    "ELECTREK: Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+    "KOTAKU: Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode"
   ],
   "sectionVideos": {}
 }
