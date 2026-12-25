@@ -1,107 +1,12 @@
 {
-  "fetchedAt": "2026-12-25T15:18:56.970Z",
+  "fetchedAt": "2026-12-25T20:59:37.044Z",
   "articles": [
     {
-      "id": "feed-8fa2fcda542b",
-      "title": "Your data file shouldn't leak its first rows: KORE keeps preview off by default",
-      "excerpt": "A data file should not leak its first rows just because someone opened it. That is why KORE 1.9.0 keeps preview rows OFF by default. You can see the schema in the human-readable header, but no sample…",
-      "body": "A data file should not leak its first rows just because someone opened it. That is why KORE 1.9.0 keeps preview rows OFF by default. You can see the schema in the human-readable header, but no sample data is exposed unless the writer explicitly opts in. Privacy should be the default, not a setting you remember later. Opening a file to understand its shape should not mean seeing the actual values in its first rows. If preview data is included by default, those values travel with the file wherever it goes — to a shared folder, a ticket, a chat, or a backup. Keeping preview off by default removes that quiet leak. The schema stays visible in the human-readable header, so the file is still easy to understand, but sample rows appear only when the writer explicitly chooses to include them.",
-      "author": "sai arun kumar katherashala",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 39,
-      "url": "https://dev.to/arunkatherashala/your-data-file-shouldnt-leak-its-first-rows-kore-keeps-preview-off-by-default-3hdb",
-      "image": "/images/feed/feed-8fa2fcda542b.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-4b890ef66620",
-      "title": "Google Bans Unapproved AI Agents on 6 Ad Platforms From January",
-      "excerpt": "Google is about to ban unapproved AI agents from operating six of its ad platforms. The rule starts in January 2027, according to emails sent to Display & Video 360 and Google Ad Manager customers thi…",
-      "body": "Google is about to ban unapproved AI agents from operating six of its ad platforms. The rule starts in January 2027, according to emails sent to Display &amp; Video 360 and Google Ad Manager customers this month. Agencies, publishers and in-house teams that let a bot click through those dashboards have weeks to move the work somewhere else. Google Ads, the product most small businesses use, is not on the list.",
-      "author": "Yousif Alias",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 30,
-      "url": "https://dev.to/yousif_alias_c623bba6573f/google-bans-unapproved-ai-agents-on-6-ad-platforms-from-january-5i6",
-      "image": "/images/feed/feed-4b890ef66620.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-86a815abd7d8",
-      "title": "How to Build a Scalable React Native App: From MVP to Production",
-      "excerpt": "AI disclosure: This article was drafted with ChatGPT. The code and architecture examples are illustrative and are not claims about specific client projects or measured performance. A React Native app…",
-      "body": "AI disclosure: This article was drafted with ChatGPT. The code and architecture examples are illustrative and are not claims about specific client projects or measured performance. A React Native app with 100 users and one with 100,000 users might have almost identical screens. The difference is often in the boundaries between those screens, their data sources, and the systems responsible for keeping the experience reliable. Scalability is not simply a question of how many users an app can handle. It is also about how confidently a team can change the product without breaking it. Here is an incremental approach to building a React Native application that can grow beyond the MVP.",
-      "author": "Yasir Munir",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 49,
-      "url": "https://dev.to/yasir128/how-to-build-a-scalable-react-native-app-from-mvp-to-production-3k4l",
-      "image": "/images/feed/feed-86a815abd7d8.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-7cccae48604f",
-      "title": "Multi-Model Coding Agent Routing: DeepSeek V4.1 Flash, Kimi K3.1 Pro, and GLM-5.4 Benchmarked on httpx",
-      "excerpt": "Running every Coding Agent task through a single model forces an awkward trade-off. Fast models finish multi-file refactors quickly but can skip writing unit tests, while deliberate models produce cle…",
-      "body": "Running every Coding Agent task through a single model forces an awkward trade-off. Fast models finish multi-file refactors quickly but can skip writing unit tests, while deliberate models produce clean diffs or zero-error runs at the cost of much longer per-turn waits. To build a practical routing playbook instead of relying on toy algorithm puzzles, I ran DeepSeek V4.1 Flash, Kimi K3.1 Pro, and GLM-5.4 against two real engineering tasks inside encode/httpx (v0.29.0). Every run was graded automatically by hidden boundary tests and mypy static type checks after the agent stopped.",
-      "author": "boluo",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 54,
-      "url": "https://dev.to/buluo/multi-model-coding-agent-routing-deepseek-v41-flash-kimi-k31-pro-and-glm-54-benchmarked-on-2g1l",
-      "image": "/images/feed/feed-7cccae48604f.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-64bb80abaa2e",
-      "title": "Same-Origin Session Risk in Argo CD CVE-2026-159568",
-      "excerpt": "Same-Origin Session Risk in Argo CD CVE-2026-159568 Vulnerability overview CVE-2026-159568 crosses the Argo CD origin boundary. The badge SVG is served by the same origin as the application, so script…",
-      "body": "Same-Origin Session Risk in Argo CD CVE-2026-159568 Vulnerability overview CVE-2026-159568 crosses the Argo CD origin boundary. The badge SVG is served by the same origin as the application, so script stored in Application fields executes with the logged-in user's access to the Argo CD API. Mechanism and exploitation conditions With statusbadge.enabled: \"true\" in argocd-cm , /api/badge inserts Application health status, sync status, and last synced revision into badge SVG output without escaping. A user with applications, create permission in some project can set those fields to markup. The route does not require authentication. The stored script executes when a logged-in user opens the badge URL directly, not when the badge is loaded as an image.",
-      "author": "SloaneWinterbourne",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 52,
-      "url": "https://dev.to/sloanewinterbourne/same-origin-session-risk-in-argo-cd-cve-2026-159568-3gfc",
-      "image": "/images/feed/feed-64bb80abaa2e.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-de4cf1a07d4c",
-      "title": "Manifest V3 Service Workers in Production: How to Stop Losing State in Chrome Extensions",
-      "excerpt": "Most Manifest V3 bugs I see don't show up while you're building. They show up a day after release, in a user's browser, when the extension has been sitting idle. The popup worked in testing. The conte…",
-      "body": "Most Manifest V3 bugs I see don't show up while you're building. They show up a day after release, in a user's browser, when the extension has been sitting idle. The popup worked in testing. The content script worked in testing. Then the background service worker went to sleep, woke up with none of its old memory, and a feature quietly stopped working. The cause is almost always the same: state that lived in a JavaScript variable, or a timer that lived in a process Chrome had already shut down. This article covers how to design around that, with the patterns I use for storage, alarms, messaging and offscreen documents. Why the service worker keeps dying In Manifest V2, the background page stayed loaded for as long as the browser was open.",
-      "author": "Rahman Mamas",
+      "id": "feed-07cd3df56d75",
+      "title": "Merry Christmas 2026!!!",
+      "excerpt": "Merry Christmas! My New Year's resolution is to become the BEST programmer I can possibly be, utlizing tools never before created such as AI to assist me in my endeavor.",
+      "body": "Merry Christmas! My New Year's resolution is to become the BEST programmer I can possibly be, utlizing tools never before created such as AI to assist me in my endeavor.\n\nThis report, published by Dev.to, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Software. As the situation continues to evolve, professionals and enthusiasts in the software development and engineering field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Dev.to using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Gene",
       "date": "2026-12-25",
       "readTime": "2 min",
       "section": "software",
@@ -110,17 +15,112 @@
       ],
       "featured": true,
       "xpReward": 51,
-      "url": "https://dev.to/extpower/manifest-v3-service-workers-in-production-how-to-stop-losing-state-in-chrome-extensions-41pn",
-      "image": "/images/feed/feed-de4cf1a07d4c.webp",
+      "url": "https://dev.to/arguelles/merry-christmas-2026-3ln5",
+      "image": "/images/feed/feed-07cd3df56d75.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-82dbf35bbf9f",
-      "title": "Best enterprise AI search tools in 2026: 7 options compared for retrieval, ACLs, and graph context",
-      "excerpt": "The best enterprise AI search tools in 2026 depend on whether you want a packaged workplace search product or a retrieval layer you build on, and on how strictly results must follow permissions. Glean…",
-      "body": "The best enterprise AI search tools in 2026 depend on whether you want a packaged workplace search product or a retrieval layer you build on, and on how strictly results must follow permissions. Glean fits packaged, permission-aware search across many SaaS apps, Onyx fits open-source self-hosted search and chat, Cohere Compass fits retrieval on Cohere's models with private deployment, Elasticsearch fits teams building hybrid search themselves, Amazon Q Business fits existing AWS customers (it is closed to new customers), Coveo fits service, website, and workplace portals, and HydraDB, which is open source, fits teams building their own AI search or agent retrieval with hybrid search, access control, and graph context in one query API.",
-      "author": "kapilan-spec",
+      "id": "feed-02d0e621da05",
+      "title": "Building a Free European Fuel Price API from Official Open Data",
+      "excerpt": "Fuel prices are one of those datasets that everyone assumes is already open — until you try to build with it. One country publishes a weekly PDF, another runs a station-level feed, a third quotes pric…",
+      "body": "Fuel prices are one of those datasets that everyone assumes is already open — until you try to build with it. One country publishes a weekly PDF, another runs a station-level feed, a third quotes prices in a national currency, and the definitions quietly differ between all of them. Euro Litre is our attempt to make that landscape usable: European petrol and diesel prices taken only from official sources, republished as open data and a free public API, with the source, date, and licence attached to every figure. The problem: plenty of data, no common shape The European Commission's Weekly Oil Bulletin is the backbone.",
+      "author": "Euro Litre",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Api"
+      ],
+      "featured": true,
+      "xpReward": 51,
+      "url": "https://dev.to/eurolitre-eu/building-a-free-european-fuel-price-api-from-official-open-data-165k",
+      "image": "/images/feed/feed-02d0e621da05.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-0b1dda07f640",
+      "title": "O que é eBPF e XDP no Linux? A diferença para iptables e módulos de kernel",
+      "excerpt": "Rodar código customizado dentro do Kernel Linux sempre esbarrou em um dilema clássico de Sistemas Operacionais: ganhar performance executando em modo privilegiado (como o Ring 0 em x86) ou manter isol…",
+      "body": "Rodar código customizado dentro do Kernel Linux sempre esbarrou em um dilema clássico de Sistemas Operacionais: ganhar performance executando em modo privilegiado (como o Ring 0 em x86) ou manter isolamento e segurança executando em espaço de usuário (Ring 3). É exatamente nesse ponto que entram eBPF e XDP : eBPF ( originalmente extended Berkeley Packet Filter ) é uma máquina virtual leve (de bytecode) dentro do Kernel Linux que permite anexar programas seguros e compilados via JIT a eventos do sistema (rede, syscalls, tracepoints) sem recompilar o kernel nem carregar módulos de kernel ( LKM ).",
+      "author": "José Dercy Silva",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 42,
+      "url": "https://dev.to/josedercysilva/o-que-e-ebpf-e-xdp-no-linux-a-diferenca-para-iptables-e-modulos-de-kernel-24mo",
+      "image": "/images/feed/feed-0b1dda07f640.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-20813865c459",
+      "title": "I built 170 free browser tools that keep your files on your device",
+      "excerpt": "Most free online tools for things like compressing a PDF or removing an image background make you upload your file to someone's server first. I wanted tools that just work in the browser, so I built B…",
+      "body": "Most free online tools for things like compressing a PDF or removing an image background make you upload your file to someone's server first. I wanted tools that just work in the browser, so I built Browser Toolset . It's a collection of 170 free tools that run client-side, including: PDF tools: compress, merge, split, and convert pages to PNG Image tools: crop, resize, and remove backgrounds A QR code maker A screen recorder that saves WebM or MP4 File and data converters There's no signup, and your files never leave your device. If you'd rather check than take my word for it, open a tool, turn off your internet or watch the DevTools Network tab, and run it. Here's how to check . I'd love feedback: which tools are missing, and what would you build differently?",
+      "author": "Junaid Khan",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 46,
+      "url": "https://dev.to/junaid7798/i-built-170-free-browser-tools-that-keep-your-files-on-your-device-23mh",
+      "image": "/images/feed/feed-20813865c459.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-a7c3bc98f45f",
+      "title": "Is there a QuickBooks Desktop MCP server for Enterprise files? 2026 options",
+      "excerpt": "Desktop Accounting API offers a QuickBooks Desktop MCP server for developers connecting AI tools to Enterprise company files. It starts with read-only project access and connects to Desktop and Enterp…",
+      "body": "Desktop Accounting API offers a QuickBooks Desktop MCP server for developers connecting AI tools to Enterprise company files. It starts with read-only project access and connects to Desktop and Enterprise, not QuickBooks Online. Desktop Accounting API is a REST API for developers building QuickBooks Desktop and Enterprise integrations. Which server fits the job? For a product team connecting an AI assistant to customers’ Enterprise files, three implementation details matter: Keep customers’ files separate. Each connection is tied to a specific company file. Your application can maintain separate connections for multiple customers or companies. Give an assistant read access first. Sign in from a supported AI tool and select a project.",
+      "author": "Desktop Accounting API",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 35,
+      "url": "https://dev.to/desktopaccountingapi/is-there-a-quickbooks-desktop-mcp-server-for-enterprise-files-2026-options-59ef",
+      "image": "/images/feed/feed-a7c3bc98f45f.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-71d398196f08",
+      "title": "Windows Games on Mac Guide: How to Play Windows Games on a Mac in 2026",
+      "excerpt": "Playing Windows games on a Mac used to mean rebooting into Boot Camp or giving up on half your Steam library. That picture has changed. Apple silicon Macs are fast, translation layers are mature, and…",
+      "body": "Playing Windows games on a Mac used to mean rebooting into Boot Camp or giving up on half your Steam library. That picture has changed. Apple silicon Macs are fast, translation layers are mature, and cloud gaming fills the gaps that local emulation cannot. This guide explains the practical options, how to choose between them, and how to get the best performance from each one. If you are also trying to run Windows software beyond games, start with this Windows on iOS guide for a broader overview of Windows on Apple devices, then use the gaming-specific steps below. Why Windows Games on Mac Is Different Now Three shifts matter: Apple silicon performance — M-series chips deliver strong CPU and GPU performance per watt, so translated games can run smoothly at laptop resolutions.",
+      "author": "Benedict Soto",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 47,
+      "url": "https://dev.to/benedictsoto/windows-games-on-mac-guide-how-to-play-windows-games-on-a-mac-in-2026-2n6f",
+      "image": "/images/feed/feed-71d398196f08.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-d74ab06b3c57",
+      "title": "January 2027 US, UK & Netherlands EV Lease, Tax, Insurance & Home Charger Dataset + Free MCP Server (v1.8.0)",
+      "excerpt": "We just released the January 2027 US, UK & Netherlands EV Lease, Tax, Insurance & Home Charger Benchmark (CC BY 4.0) alongside EVLease.net MCP Server v1.8.0 (https://evlease.net/api/mcp, keyless Strea…",
+      "body": "We just released the January 2027 US, UK &amp; Netherlands EV Lease, Tax, Insurance &amp; Home Charger Benchmark (CC BY 4.0) alongside EVLease.net MCP Server v1.8.0 ( https://evlease.net/api/mcp , keyless Streamable HTTP). All figures below were read directly from manufacturer lists, HMRC/Belastingdienst/Rijksoverheid publications, leasing-company insurance requirements, and shop pages on December 25, 2026 . 1.",
+      "author": "Kevin Pratt — EVLease.net",
       "date": "2026-12-25",
       "readTime": "2 min",
       "section": "software",
@@ -128,18 +128,18 @@
         "Software"
       ],
       "featured": false,
-      "xpReward": 31,
-      "url": "https://dev.to/kapilanspec/best-enterprise-ai-search-tools-in-2026-7-options-compared-for-retrieval-acls-and-graph-context-97b",
-      "image": "/images/feed/feed-82dbf35bbf9f.webp",
+      "xpReward": 53,
+      "url": "https://dev.to/evlease/january-2027-us-uk-netherlands-ev-lease-tax-insurance-home-charger-dataset-free-mcp-server-211b",
+      "image": "/images/feed/feed-d74ab06b3c57.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-5439c36e2dbd",
-      "title": "Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix",
-      "excerpt": "This beautiful space movie is a somber exploration of human connection.",
-      "body": "Space sci-fi contains multitudes. These genre movies can play out like the cosmic epic of 2001: A Space Odyssey (1968) or carry the gritty survival stakes of The Martian (2015) and Alien (1979). Things might also take a Lovecraftian turn like in Event Horizon (1997), or make space feel like a torture chamber, like in Sunshine (2007).",
-      "author": "Debopriyaa Dutta",
+      "id": "feed-30aada5a91b1",
+      "title": "Disney Plus just gave Marvel fans the best Christmas present: a break",
+      "excerpt": "There's only so many heroes one can handle",
+      "body": "There's only so many heroes one can handle\n\nThis report, published by Polygon, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Polygon using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Collier Jennings",
       "date": "2026-12-25",
       "readTime": "2 min",
       "section": "gaming",
@@ -147,18 +147,210 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 44,
-      "url": "https://www.polygon.com/brad-pitt-space-sci-fi-movie-leaving-netflix/",
-      "image": "/images/feed/feed-5439c36e2dbd.jpg",
+      "xpReward": 50,
+      "url": "https://www.polygon.com/disney-plus-marvel-television-break-avengers-secret-wars/",
+      "image": "/images/feed/feed-30aada5a91b1.jpg",
       "source": "Polygon",
       "isLive": true
     },
     {
-      "id": "feed-c2cb0c67e335",
-      "title": "5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe",
-      "excerpt": "From Rune King Thor to Loki’s master plan, these five Avengers: Doomsday fan theories offer hope for Avengers: Secret Wars.",
-      "body": "With Avengers: Doomsday fast on its way to becoming the biggest movie of 2026 despite its divisive reception among both critics and fans, rumors and theories already abound about what Marvel is cooking up for Avengers: Secret Wars . Slated to hit theaters at the end of next year, the MCU’s next major ensemble event and Marvel’s only feature film of 2027 is set to pull out all the stops in the wake of the multiversal collapse and rise of God Emperor Doom .",
-      "author": "Ryan Epps",
+      "id": "feed-84cdf85efc9e",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "enraged_camel",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Anthropic"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "image": "/images/topics/topic-ai-ml.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-fab4d182aaed",
+      "title": "Alfred Hitchcock’s Most Perfect Thriller Is Leaving Netflix Soon",
+      "excerpt": "Psycho is worth watching even if you know the big twists",
+      "body": "Sometimes, when you finally watch some great, important, landmark film for the very first time, it doesn’t quite live up to all the hype. Maybe you can appreciate its place in cinema history or whatever, but that doesn’t mean it’s actually all that entertaining (I kind of felt this way about Charlie Chaplin’s City Lights ). The passage of time, changes in pacing, and the advancement of filmmaking techniques means that some classics just don’t hold up.",
+      "author": "Brian VanHooker",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://www.polygon.com/alfred-hitchcock-psycho-leaving-netflix/",
+      "image": "/images/feed/feed-fab4d182aaed.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-59b7a24792eb",
+      "title": "The 7 Best James Bond Games of All Time, Ranked Once and For All",
+      "excerpt": "From an N64 classic to IOI’s 2026 GOTY contender, these are the best James Bond games ever.",
+      "body": "The Batman star Robert Pattinson will officially be the next James Bond , filling the well-shined brogues of Daniel Craig nearly 20 years after he made his Bond debut in Casino Royale . With Dune director Denis Villeneuve set to direct, this 007 saga has the potential to reach the franchise's greatest heights. Meanwhile, thanks to IO Interactive, 007 is also seeing a renaissance in gaming after the iconic IP went dormant following 007 Legends in 2012.",
+      "author": "Randy Rhodes",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://www.polygon.com/best-james-bond-games-ranked/",
+      "image": "/images/feed/feed-59b7a24792eb.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-a070645378df",
+      "title": "Even 2026's Gentlest Video Game Had to Kill Its Darlings",
+      "excerpt": "Toem 2 built on the hit original with a jump button and climbing. But a level dedicated to the mechanic had to go.",
+      "body": "Toem 2 took one of the delicate leaps of the year as it leveled up from the 2021 original . The simple but seismic question at the heart of the sequel: What happens when you can go up ? A jump button and a ladder opened up a world of possibilities.",
+      "author": "Matt Patches",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Video Game",
+        "Game"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://www.polygon.com/toem-2-fourth-region/",
+      "image": "/images/feed/feed-a070645378df.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-9d9c4ab4a979",
+      "title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
+      "excerpt": "After a fan remake of the beloved 1999 game launched earlier this year, some of the game’s original developers joined in to add four new courses",
+      "body": "After a fan remake of the beloved 1999 game launched earlier this year, some of the game’s original developers joined in to add four new courses\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Zack Kotzer",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+      "image": "/images/feed/feed-9d9c4ab4a979.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-5c1c26bff62e",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "excerpt": "https://www.space.com/space-exploration/international-space-...",
+      "body": "https://www.space.com/space-exploration/international-space- — a development drawing significant attention in the space exploration and astronomy space.\n\nThis report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Astronaut. As the situation continues to evolve, professionals and enthusiasts in the space exploration and astronomy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "tosh",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Astronaut"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "image": "/images/topics/topic-space.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-aa6c4d552569",
+      "title": "Stephen Chow's Martial Arts Masterpiece Is About to Disappear From Streaming",
+      "excerpt": "Kung Fu Hustle is leaving Tubi at the end of the month. Revisit Stephen Chow's chaotic kung fu comedy before it disappears.",
+      "body": "Martial arts cinema has a reputation for taking itself seriously. There's Bruce Lee's brooding showdown in Enter the Dragon , the monastery training of The 36th Chamber of Shaolin , and the sweeping, poetic duels of Crouching Tiger, Hidden Dragon . Honor, sacrifice and mastery run through most of the genre's best-known entries, and its heroes tend to be stoic, disciplined and, in the best cases, a little tragic.",
+      "author": "Sam Hill",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026/",
+      "image": "/images/feed/feed-aa6c4d552569.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-85ef2fcf0e58",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "excerpt": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target Wo…",
+      "body": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Firewall"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "image": "/images/feed/feed-85ef2fcf0e58.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-9937eb7d2d43",
+      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
+      "excerpt": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
+      "body": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Filipe Espósito)",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+      "image": "/images/feed/feed-9937eb7d2d43.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-72d25f67027f",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "excerpt": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the…",
+      "body": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Exploit",
+        "Hacker"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "image": "/images/feed/feed-72d25f67027f.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-10d41fd5623a",
+      "title": "Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet",
+      "excerpt": "The “Other Ty\" episode is one of the best of Yellowjackets season 4, exploring the cost of ambition in a time of prejudice.",
+      "body": "There are two camps that seem to surround Paramount and Showtime’s survival-thriller TV show, Yellowjackets . The first is people who love the show and are enraptured by each twist , no matter how convoluted and fantastical it may be. They get caught up in theorizing how this twisty-turny show will end.",
+      "author": "Aimee Hart",
       "date": "2026-12-25",
       "readTime": "2 min",
       "section": "gaming",
@@ -167,9 +359,162 @@
       ],
       "featured": false,
       "xpReward": 39,
-      "url": "https://www.polygon.com/avengers-doomsday-secret-wars-fan-theories-hopium/",
-      "image": "/images/feed/feed-c2cb0c67e335.jpg",
+      "url": "https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van/",
+      "image": "/images/feed/feed-10d41fd5623a.jpg",
       "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-38d3298b0457",
+      "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
+      "excerpt": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
+      "body": "Perfectly timed for the release of Dune: Part 3 in cinemas on Friday (Dec. 18), scientists have revealed a self-burrowing probe inspired by the giant sandworms in the popular science fiction franchise. The robot could make it easier for engineers to investigate soil in hard-to-reach places where conventional drilling is difficult. Researchers at ETH Zurich in Switzerland have developed a worm-like probe that can burrow through sand using a pair of mechanical anchors, mimicking the underground movements of the enormous fictional creatures that roam the deserts of Arrakis in Frank Herbert's \" Dune .\" The experimental device is designed not only to navigate underground but also to analyze the soil as it moves, potentially offering a new way to investigate ground conditions beneath infrastruct…",
+      "author": " Samantha Mathewson ",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+      "image": "/images/feed/feed-38d3298b0457.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-0c21d396a2e7",
+      "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+      "excerpt": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
+      "body": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a Christmas portrait aboard the International Space Station. (Image credit: NASA) \"The stockings were hung by the Common Berthing Mechanism hatch with care...\" What is it? The four U.S. Operating Segment (USOS) members of the Expedition 75 crew took time out of their schedule to share some holiday cheer , posing for this Christmas portrait in the Unity node aboard the International Space Station. From left to right: NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon. Why is it incredible?",
+      "author": " Robert Z. Pearlman ",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+      "image": "/images/feed/feed-0c21d396a2e7.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-e8045faae1bf",
+      "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
+      "excerpt": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
+      "body": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan , Saturn's largest moon. Huygens was a European spacecraft that hitched a ride to the Saturn system with the Cassini spacecraft . Huygens was asleep for the seven-year trip, but its internal timer told it to wake up right before it entered Titan's atmosphere . After Huygens parted with Cassini, the descent to Titan's surface took three whole weeks ( it landed on Jan. 14, 2005 ). It spent two and a half hours parachuting through Titan's atmosphere and sending data to Cassini, which beamed that data back to Earth. After the touchdown, Huygens transmitted data for another hour and a half before its batteries died.",
+      "author": " Chelsea Gohd ",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Spacecraft",
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
+      "image": "/images/feed/feed-e8045faae1bf.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-8365d4ae89d1",
+      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
+      "excerpt": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
+      "body": "The Yuletide evening sky is especially rewarding now. The eastern sky is filled with brilliant stars — sort of a celestial Christmas tree. Distinctive groupings of stars forming part of the recognized constellation outlines, or lying within their boundaries, are known as asterisms. Ranging in size from sprawling naked-eye figures to minute stellar settings, they are found in every quarter of the sky and at all seasons of the year. The larger asterisms — ones like the Big Dipper in Ursa Major and the Great Square of Pegasus — are often better known than their host constellations. One of the most famous is in the northwest these frosty evenings.",
+      "author": " Joe Rao ",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger",
+      "image": "/images/feed/feed-8365d4ae89d1.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-bfae15680a52",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "excerpt": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management…",
+      "body": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "image": "/images/feed/feed-bfae15680a52.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-4cc5582fb9c1",
+      "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
+      "excerpt": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
+      "body": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer from their perch high above Earth. \"We are actually replicating two of some of my favorite Christmas traditions up here on the ISS,\" NASA astronaut Jessica Watkins (also known as \"Watty\") said in a Christmas video message from the station. \"One is decorating the tree, as you can see here. We've got a lovely decorated tree, even with a couple of ornaments from home.\" The second tradition: hanging stockings by the \"fireplace\" with care. But on the ISS, the fireplace is an iPad with a yule log video playing on screen. Canadian Space Agency astronaut Joshua Kutryk shares thoughts on his first Christmas in space on the International Space Station.",
+      "author": " Tariq Malik ",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Astronaut"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
+      "image": "/images/feed/feed-4cc5582fb9c1.png",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-f375c28c2852",
+      "title": "Common reasons your iPhone battery can drain while charging",
+      "excerpt": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
+      "body": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Filipe Espósito)",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Iphone"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+      "image": "/images/feed/feed-f375c28c2852.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-ac4ccf6bfcc9",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "excerpt": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. […",
+      "body": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [ — a development drawing significant attention in the cybersecurity and digital privacy space.\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cybersecurity. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Lawrence Abrams",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 41,
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "image": "/images/feed/feed-ac4ccf6bfcc9.jpg",
+      "source": "BleepingComputer",
       "isLive": true
     },
     {
@@ -185,7 +530,7 @@
         "Laptop"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 39,
       "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
       "image": "/images/feed/feed-1fdcaba9a89d.jpg",
       "source": "Hacker News",
@@ -204,29 +549,10 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 48,
       "url": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
       "image": "/images/feed/feed-eb9ca1ef970c.jpg",
       "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-93d2733ff0bf",
-      "title": "The 11 Best RPGs Under $20 in the Steam Winter Sale",
-      "excerpt": "From Disco Elysium to Cyberpunk 2077, these 11 RPGs in the Steam Winter Sale cost under $20 and can fill your holiday break and then some",
-      "body": "Between unwrapping presents and falling asleep on the couch, there's a stretch of holiday downtime that belongs solely to you. ( Even if you’re working or have family to care for , this is what the last week of the year feels like, no?) If you spend that quiet week with a fresh Steam gift card, you have perfect timing: The Steam Winter Sale runs through Jan. 4. RPGs are getting some of the steepest price cuts this year. Time to party!",
-      "author": "Rebecca Corgan",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 46,
-      "url": "https://www.polygon.com/best-rpgs-under-20-steam-winter-sale/",
-      "image": "/images/feed/feed-93d2733ff0bf.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -242,7 +568,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 44,
       "url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
       "image": "/images/feed/feed-85ba71f4c8fd.jpg",
       "source": "Electrek",
@@ -261,29 +587,10 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 35,
       "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
       "image": "/images/feed/feed-f1b2d18efe14.jpg",
       "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-2f673f7d9f46",
-      "title": "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped",
-      "excerpt": "Harry Potter and the Sorcerer’s Stone uses the Mirror of Erised to deliver a moving Christmas scene that HBO’s remake will struggle to top.",
-      "body": "Say what you will about the looming weight of HBO’s upcoming television reboot, but the beating heart of Harry Potter has always been rooted in love. Amid the magic, powerful wizards, flying broomsticks, and moving paintings lies a timeless story that love is the strongest and oldest kind of magic. As HBO’s new series prepares to reintroduce Hogwarts, it has a monumental task ahead of it: not only to capture the depth of the books but also to surpass the spectacle of the films fans have come to love . That very theme of love is what makes these movies hit hardest , anchored in moments of profound human emotion, something Chris Columbus’s 2001 adaptation nailed right out of the gate.",
-      "author": "Ryan Epps",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://www.polygon.com/hbo-harry-potter-reboot-already-has-an-impossible-christmas-scene-to-beat/",
-      "image": "/images/feed/feed-2f673f7d9f46.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -301,49 +608,10 @@
         "Telescope"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 40,
       "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
       "image": "/images/feed/feed-7f2e95177c17.png",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-f74ee256e54f",
-      "title": "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
-      "excerpt": "Star Trek: Picard showrunner Terry Matalas says the undeveloped Legacy series may never happen following the death of Patrick Stewart",
-      "body": "The landscape of Star Trek is set to change drastically in 2027. Next year will see the conclusion of the last two currently airing series , with HBO set to take over with a new series. It will also mark the first year in a long time that Alex Kurtzman won't be shepherding the franchise . The death of Patrick Stewart , the legendary actor known for playing Jean-Luc Picard in Star Trek: The Next Generation and Star Trek: Picard , compounds these changes. Change is afoot, and that means there's plenty of potential for the franchise's future, but also that some ideas will never see the light of day. Nobody knows that better than Terry Matalas.",
-      "author": "Willa Rowe",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://www.polygon.com/star-trek-picard-terry-matalas-interview-patrcick-stewart-legacy-hbo/",
-      "image": "/images/feed/feed-f74ee256e54f.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-5566564d9449",
-      "title": "13 Best Video Game Remakes and Remasters of 2026",
-      "excerpt": "2026 was filled with great remakes and remasters. Here are the best, from The Legend of Zelda Ocarina of Time to Assassin's Creed Black Flag Resynced.",
-      "body": "Every year has its share of great video game remakes and remasters. Just look at 2025, which included the great Metal Gear Solid Delta: Snake Eater , Dragon Quest 1+2 HD-2D Remake , and Super Mario Galaxy 1+2 among a crop of excellent remakes, remasters, and re-releases.",
-      "author": "Austin Manchester",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Video Game",
-        "Game"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://www.polygon.com/best-video-game-remakes-remasters-2026/",
-      "image": "/images/feed/feed-5566564d9449.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -359,29 +627,10 @@
         "Macbook"
       ],
       "featured": false,
-      "xpReward": 44,
+      "xpReward": 31,
       "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
       "image": "/images/feed/feed-bfbca673fcd7.jpg",
       "source": "Wired",
-      "isLive": true
-    },
-    {
-      "id": "feed-ee4a530ac11a",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Breach. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "frostbyte64",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Breach"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "image": "/images/topics/topic-cybersecurity.png",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -397,67 +646,10 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 30,
+      "xpReward": 54,
       "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
       "image": "/images/feed/feed-ca0c34f107eb.jpg",
       "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-a1bf8be94b66",
-      "title": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
-      "excerpt": "Leaving the theater ready to brew a deck? Here are 10 Avengers: Doomsday characters with spot-on Magic cards.",
-      "body": "With Avengers: Doomsday finally in theaters, Marvel's biggest names are back at the center of every pop culture debate. Between ranking who stole the movie and spinning fresh timeline theories, there’s plenty to dissect in the wake of the MCU’s most divisive outing so far. If you want a break from rewatching the post-credits scenes for the seventh time, why not put some of your favorite Doomsday heroes and villains to the test through their Magic: The Gathering counterparts?",
-      "author": "Ryan Epps",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://www.polygon.com/mtg-avengers-doomsday-best-magic-the-gathering-cards/",
-      "image": "/images/feed/feed-a1bf8be94b66.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-61556b7db626",
-      "title": "Folding Phones Finally Broke Through in 2026",
-      "excerpt": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
-      "body": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Julian Chokkattu",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-      "image": "/images/feed/feed-61556b7db626.jpg",
-      "source": "Wired",
-      "isLive": true
-    },
-    {
-      "id": "feed-a61f36e219ac",
-      "title": "Everything to Look for When Buying a New Laptop Right Now",
-      "excerpt": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
-      "body": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Laptop. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Luke Larsen, Scott Gilbertson",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Laptop"
-      ],
-      "featured": false,
-      "xpReward": 37,
-      "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
-      "image": "/images/feed/feed-a61f36e219ac.jpg",
-      "source": "Wired",
       "isLive": true
     },
     {
@@ -473,7 +665,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 44,
       "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
       "image": "/images/feed/feed-f327cc72103c.jpg",
       "source": "The Hacker News",
@@ -492,7 +684,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 33,
+      "xpReward": 37,
       "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
       "image": "/images/feed/feed-9eabc044e1f2.jpg",
       "source": "The Hacker News",
@@ -511,67 +703,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 33,
       "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
       "image": "/images/feed/feed-ac79277a2c63.jpg",
       "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-25a1a6db7c40",
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "excerpt": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host f…",
-      "body": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "image": "/images/feed/feed-25a1a6db7c40.jpg",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-6a6dfd8fe971",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "excerpt": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which origi…",
-      "body": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "image": "/images/feed/feed-6a6dfd8fe971.jpg",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-1761cc44f2bf",
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "excerpt": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differen…",
-      "body": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region S106: The Celestial Snow Angel Explanation: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA’s Chandra X-ray Observatory .",
-      "author": "NASA Breaking News",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "image": "/images/feed/feed-1761cc44f2bf.jpg",
-      "source": "NASA Breaking News",
       "isLive": true
     },
     {
@@ -587,9 +722,9 @@
         "Tesla"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 47,
       "url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
-      "image": "/images/topics/topic-cars.png",
+      "image": "/images/feed/feed-394c4453aec9.jpg",
       "source": "CleanTechnica",
       "isLive": true
     },
@@ -606,7 +741,7 @@
         "Tesla"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 34,
       "url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/",
       "image": "/images/feed/feed-b938471605fe.png",
       "source": "CleanTechnica",
@@ -625,7 +760,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 42,
+      "xpReward": 50,
       "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
       "image": "/images/feed/feed-216d63712f07.jpg",
       "source": "Electrek",
@@ -644,68 +779,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 50,
       "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
       "image": "/images/feed/feed-eeecd2e7cfd5.jpg",
       "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-31b29ef5288e",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "excerpt": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [.…",
-      "body": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [ — a development drawing significant attention in the cybersecurity and digital privacy space.\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Data Breach, Breach. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Lawrence Abrams",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Data Breach",
-        "Breach"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "image": "/images/feed/feed-31b29ef5288e.jpg",
-      "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-d9965030ce83",
-      "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
-      "excerpt": "NASA astronaut Anil Menon and Joshua Kutryk with the Canadian Space Agency performed a Christmas Eve spacewalk outside the International Space Station to begin replacing a failed coolant pump.",
-      "body": "\"All we want for Christmas is a new pump module,\" said Mission Control. Two astronauts on a spacewalk began the work needed to restore use of the International Space Station's (ISS) full cooling system on Thursday (Dec. 24), but ran into problems releasing a fluid line stubbornly connected to the failed hardware. NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk devoted about three hours to trying to free a half-inch \"quick disconnect\" from the coolant pump module they were tasked to replace without success. They tried using pry bars and other tools to get an alignment aide known as a \"spool positioning device\" to cooperate, but ultimately was told by Mission Control to move on as troubleshooting continued on the ground.",
-      "author": " Robert Z. Pearlman ",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Astronaut"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
-      "image": "/images/feed/feed-d9965030ce83.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-61d257c0fdb4",
-      "title": "'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US",
-      "excerpt": "Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.",
-      "body": "European Space Agency (ESA) ministerial meetings rarely make headlines. This one did. On Dec. 15, ministers from all 23 ESA member states met in Rome and voted to reallocate €260 million (about $278 million) toward a European crewed spaceflight capability within 10 years. Such work could lead to a European-led space station, the planting of the blue and gold of the European flag on the moon , and a sustained robotic presence on Mars . \"Today, Europe has made a historic decision,\" ESA Director General Josef Aschbacher said in a Dec. 15 statement . ESA member states gathering in Rome on Dec. 15 for the agency's Intermediate Ministerial Meeting 2026.",
-      "author": " Mark Piesing ",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
-      "image": "/images/feed/feed-61d257c0fdb4.jpg",
-      "source": "Space.com",
       "isLive": true
     },
     {
@@ -721,7 +798,7 @@
         "Ev"
       ],
       "featured": false,
-      "xpReward": 46,
+      "xpReward": 44,
       "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
       "image": "/images/feed/feed-b2748dc04165.jpg",
       "source": "Electrek",
@@ -740,69 +817,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 54,
+      "xpReward": 37,
       "url": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/",
       "image": "/images/feed/feed-ab15a6f6a786.jpg",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-30fb9bcda0ef",
-      "title": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
-      "excerpt": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
-      "body": "Future satellites could dip into the atmosphere every now and then to refuel their gas tanks and extend their missions around Earth rather than turn into dangerous debris, one company thinks. The company in question is California-based Viridian Space . Its founder and CEO, Slava Spektor, believes Viridian might be on the brink of ushering in a true orbital sustainability revolution. If his vision came to pass, it would be a game-changer. The number of satellites orbiting the planet is steeply rising, but with the current business model, most get disposed of after five years, burning up in Earth's atmosphere and turning into potentially climate-altering air pollution.",
-      "author": " Tereza Pultarova ",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Satellite",
-        "Orbit",
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 43,
-      "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
-      "image": "/images/feed/feed-30fb9bcda0ef.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-96c69a7ce9af",
-      "title": "Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit",
-      "excerpt": "SpaceX this week pulled off a stunning achievement — a “double catch” of its reusable rockets. So it is a source of confusion to many why Tesla — which is headed by the same person as SpaceX — continu…",
-      "body": "SpaceX this week pulled off a stunning achievement &#8212; a &#8220;double catch&#8221; of its reusable rockets. So it is a source of confusion to many why Tesla &#8212; which is headed by the same person as SpaceX &#8212; continues to have trouble making its cars recognize 70 foot long, 80 ... [continued] The post Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit appeared first on CleanTechnica .",
-      "author": "Steve Hanley",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit/",
-      "image": "/images/feed/feed-96c69a7ce9af.jpg",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-194037658227",
-      "title": "My favorite 'Christmas Star' is back, but why is it flashing red and blue?",
-      "excerpt": "Sirius, the brightest star in the night sky, puts on a scintillating show at this time of year. Here's why.",
-      "body": "Each year, there's a discussion about the original inspiration for the Christmas star, otherwise known as the Star of Bethlehem , which led the Magi to the infant Christ. Was it a planet, or a conjunction of planets? Could it perhaps have been a very bright comet? Or was the entire story not based on fact at all? Either way, I've always thought Sirius — the brightest star in the night sky, and one that becomes unmistakable in late December — makes a better Christmas star than anything perched on top of a tree. Although I suspect I'm in the minority. Earlier this week, I was outside at night under a crisp, clear sky and noticed Sirius flashing red, blue and occasionally green low in the southeast.",
-      "author": " Jamie Carter ",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue",
-      "image": "/images/feed/feed-194037658227.jpg",
-      "source": "Space.com",
       "isLive": true
     },
     {
@@ -819,7 +837,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 44,
+      "xpReward": 39,
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
       "source": "TechCrunch",
@@ -838,7 +856,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 46,
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
       "source": "TechCrunch",
@@ -859,7 +877,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 54,
+      "xpReward": 49,
       "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
       "image": "/images/feed/feed-1d14fbd69238.jpg",
       "source": "Android Authority",
@@ -878,7 +896,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 42,
+      "xpReward": 50,
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "image": "/images/feed/feed-08c83fbb6053.jpg",
       "source": "Wired",
@@ -897,7 +915,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 33,
+      "xpReward": 43,
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "image": "/images/feed/feed-77d701e99377.png",
       "source": "OpenAI Blog",
@@ -916,43 +934,24 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 36,
       "url": "https://openai.com/index/animating-worlds",
       "image": "/images/feed/feed-b8db9f7af6da.jpg",
       "source": "OpenAI Blog",
       "isLive": true
-    },
-    {
-      "id": "feed-196a244fa061",
-      "title": "I tried Google Home’s big December update – now Gemini gets to the point",
-      "excerpt": "From a little holiday magic to new automations, there’s plenty to like about Google’s smart home update.",
-      "body": "From a little holiday magic to new automations, there’s plenty to like about Google’s smart home update.\n\nThis report, published by ZDNet, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to ZDNet using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Maria Diaz",
-      "date": "2026-12-22",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Gemini"
-      ],
-      "featured": false,
-      "xpReward": 54,
-      "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
-      "image": "/images/feed/feed-196a244fa061.jpg",
-      "source": "ZDNet",
-      "isLive": true
     }
   ],
   "breakingNews": [
-    "DEV.TO: Your data file shouldn't leak its first rows: KORE keeps preview off by default",
-    "DEV.TO: Google Bans Unapproved AI Agents on 6 Ad Platforms From January",
-    "DEV.TO: How to Build a Scalable React Native App: From MVP to Production",
-    "DEV.TO: Multi-Model Coding Agent Routing: DeepSeek V4.1 Flash, Kimi K3.1 Pro, and GLM-5.4 Benchmarked on httpx",
-    "DEV.TO: Same-Origin Session Risk in Argo CD CVE-2026-159568",
-    "DEV.TO: Manifest V3 Service Workers in Production: How to Stop Losing State in Chrome Extensions",
-    "DEV.TO: Best enterprise AI search tools in 2026: 7 options compared for retrieval, ACLs, and graph context",
-    "POLYGON: Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix",
-    "POLYGON: 5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe",
-    "HACKER NEWS: Found a backdoor on my NixOS laptop"
+    "DEV.TO: Merry Christmas 2026!!!",
+    "DEV.TO: Building a Free European Fuel Price API from Official Open Data",
+    "DEV.TO: O que é eBPF e XDP no Linux? A diferença para iptables e módulos de kernel",
+    "DEV.TO: I built 170 free browser tools that keep your files on your device",
+    "DEV.TO: Is there a QuickBooks Desktop MCP server for Enterprise files? 2026 options",
+    "DEV.TO: Windows Games on Mac Guide: How to Play Windows Games on a Mac in 2026",
+    "DEV.TO: January 2027 US, UK & Netherlands EV Lease, Tax, Insurance & Home Charger Dataset + Free MCP Server (v1.8.0)",
+    "POLYGON: Disney Plus just gave Marvel fans the best Christmas present: a break",
+    "HACKER NEWS: Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "POLYGON: Alfred Hitchcock’s Most Perfect Thriller Is Leaving Netflix Soon"
   ],
   "sectionVideos": {}
 }
