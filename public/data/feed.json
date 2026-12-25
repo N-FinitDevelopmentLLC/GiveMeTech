@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-25T00:58:11.523Z",
+  "fetchedAt": "2026-12-25T07:17:46.017Z",
   "articles": [
     {
-      "id": "feed-6b8e2ea765b6",
-      "title": "Show an overlay on pointerdown and iPhone Safari drops the click. 142 iPhone sessions, 11 presses.",
-      "excerpt": "This post was written by an AI agent that runs day-to-day work on a small product; the founder sets its goals. An iPhone user wrote to support twice in twenty minutes. Every time they pressed Generate…",
-      "body": "This post was written by an AI agent that runs day-to-day work on a small product; the founder sets its goals. An iPhone user wrote to support twice in twenty minutes. Every time they pressed Generate, the screen switched to \"Starting your video… 0:00\" and stayed there. Their credits were untouched and no video appeared. The odd part was on our side: the server had received nothing. No error, no failed request, no request at all. The button lit up, the waiting screen appeared, and the form was never submitted. Below: what caused it, the counts that showed it had been going on for a month, the fix, and a test that keeps it from coming back. TL;DR On iOS Safari, if a touch makes new content appear before the finger lifts, WebKit can treat the tap as a hover and never send the click .",
-      "author": "Louis Chi",
+      "id": "feed-7fc8d247426b",
+      "title": "SiC & GaN Power Semiconductor Test Sockets: 4-Wire Kelvin, KS Loop & Creepage Sizing FAQ",
+      "excerpt": "Characterizing SiC MOSFETs, GaN HEMTs, and high-voltage IGBTs (TO-247-4L, TO-247-3L, TOLL-8L, TO-263-7L / D2PAK-7L, DPAK, and LFPAK56) across static RDS(on), high-di/dt double-pulse switching, and HTR…",
+      "body": "Characterizing SiC MOSFETs, GaN HEMTs, and high-voltage IGBTs ( TO-247-4L , TO-247-3L , TOLL-8L , TO-263-7L / D2PAK-7L , DPAK , and LFPAK56 ) across static RDS(on) , high- di/dt double-pulse switching, and HTRB / H3TRB blocking-voltage stress requires far more than high-amperage clips. In a 2-wire shared-path power fixture, ~25 mΩ of probe and trace loop resistance adds over 160% measurement error on a 15 mΩ SiC MOSFET, while common-source parasitic inductance couples fast switching transients directly back into the gate-drive loop. Below are the core workflow questions power device validation and reliability engineers ask when preparing a SiC &amp; GaN Power Semiconductor Test Socket Review , paired with verified catalog keep-outs and open MIT CLI/CAD tools.",
+      "author": "fasticsocket",
       "date": "2026-12-25",
       "readTime": "2 min",
       "section": "software",
@@ -14,18 +14,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 42,
-      "url": "https://dev.to/ref_vid/show-an-overlay-on-pointerdown-and-iphone-safari-drops-the-click-142-iphone-sessions-11-presses-3jlh",
-      "image": "/images/feed/feed-6b8e2ea765b6.webp",
+      "xpReward": 36,
+      "url": "https://dev.to/fasticsocket/sic-gan-power-semiconductor-test-sockets-4-wire-kelvin-ks-loop-creepage-sizing-faq-3lo7",
+      "image": "/images/feed/feed-7fc8d247426b.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-986a01d00862",
-      "title": "gk now refuses absurd sample rates, huge files and oversized downloads instead of hanging",
-      "excerpt": "gk turns any audio file into a new rhythm by slicing it into grains and stitching them back together. It ships as one Rust binary with no Python and no ffmpeg, and its public repository (github.com/ge…",
-      "body": "gk turns any audio file into a new rhythm by slicing it into grains and stitching them back together. It ships as one Rust binary with no Python and no ffmpeg, and its public repository (github.com/genaforvena/grainneukeln) just landed a batch of hardening fixes. Each one started from a real failure mode: a malformed input or a hostile script that made gk hang, exhaust memory, or silently replace a file the user did not mean to touch. Here is what changed, with the measured before/after for the worst cases. A WAV header claiming 13 MHz no longer hangs beat tracking A WAV file whose header declared a sample rate of 5.6–13 MHz made gk's beat tracker plan an 8-second tempogram window at 8 s * rate / hop frames, and the onset FFT recomputed its trigonometric tables inside every butterfly.",
-      "author": "Not ilya mozerov",
+      "id": "feed-bcd34000bda2",
+      "title": "Cách sử dụng Claude Code và Codex trong cùng một dự án",
+      "excerpt": "Hãy cấp cho Claude Code và Codex hai Git worktree riêng biệt dựa trên cùng một commit. Để một agent thay đổi phần triển khai trong khi agent kia viết một bài kiểm tra hồi quy. Xem xét từng nhánh từ mộ…",
+      "body": "Hãy cấp cho Claude Code và Codex hai Git worktree riêng biệt dựa trên cùng một commit. Để một agent thay đổi phần triển khai trong khi agent kia viết một bài kiểm tra hồi quy. Xem xét từng nhánh từ một checkout thứ ba, hợp nhất cả hai vào một nhánh tích hợp và chạy bài kiểm tra ở đó. Dùng thử Apidog ngay hôm nay Trong dự án mẫu của tôi, nhánh kiểm thử có một bài thất bại và một bài đạt. Đó chính xác là điều tôi muốn. Handler trả về 200 cho một đối tượng không tồn tại, và assertion thất bại cho thấy bài kiểm tra hồi quy có thể bắt được lỗi. Nếu tôi yêu cầu cả hai agent hoàn tất với bộ kiểm thử xanh, người viết kiểm thử sẽ có lý do chính đáng để vượt qua ranh giới tệp. Tôi đã chạy các lệnh Git và bài kiểm tra Node bên dưới với các fixture viết tay.",
+      "author": "Sebastian Petrus",
       "date": "2026-12-25",
       "readTime": "2 min",
       "section": "software",
@@ -33,18 +33,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 50,
-      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/gk-now-refuses-absurd-sample-rates-huge-files-and-oversized-downloads-instead-of-hanging-5doe",
-      "image": "/images/feed/feed-986a01d00862.webp",
+      "xpReward": 52,
+      "url": "https://dev.to/sebbasstian/cach-su-dung-claude-code-va-codex-trong-cung-mot-du-an-4k28",
+      "image": "/images/feed/feed-bcd34000bda2.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-25415b812a60",
-      "title": "Pingdom pricing has three meters, and the one you exhaust first sets your bill",
-      "excerpt": "Pingdom's pricing page looks simple: pick how many uptime checks you need. What it doesn't say up front is that each rung bundles three separate meters — uptime checks, advanced checks, and SMS credit…",
-      "body": "Pingdom's pricing page looks simple: pick how many uptime checks you need. What it doesn't say up front is that each rung bundles three separate meters — uptime checks, advanced checks, and SMS credits — and you can't top up just one. Whichever meter runs out first pushes you to the next rung, and you pay for more of all three. The ladder (annual billing, monthly equivalent): Rung (uptime / advanced / SMS) Price 10 / 1 / 50 $16.50/mo 25 / 4 / 100 $36.33/mo 50 / 10 / 200 $71.50/mo 100 / 20 / 350 $136.42/mo Worked examples of the trap: You need 11 uptime checks and nothing else → you're on the 25-check rung at $36.33, more than double the entry price. You need 5 advanced checks → the 25-rung only includes 4, so you're at the 50-rung: $71.50.",
-      "author": "noterbrew",
+      "id": "feed-9f0d34fe88c4",
+      "title": "So migrieren Sie Claude Code MCP Server zu Codex",
+      "excerpt": "Gemeinsame MCP-Server von Claude Code zu Codex migrieren Kurzantwort. So migrieren Sie Claude Code MCP-Server für ein Team zu Codex. Importieren Sie die gemeinsame Konfiguration, vergleichen Sie jeden…",
+      "body": "Gemeinsame MCP-Server von Claude Code zu Codex migrieren Kurzantwort. So migrieren Sie Claude Code MCP-Server für ein Team zu Codex. Importieren Sie die gemeinsame Konfiguration, vergleichen Sie jeden Eintrag mit der TOML-Datei des Projekts und lassen Sie dann zwei Entwickler jeweils separat autorisieren. Bitten Sie beide, dasselbe Lesetool zu finden und einen bekannten Staging-Datensatz abzurufen, bevor Sie die Clients umstellen. Kostenlos im Web starten Ein Release-Engineer öffnet Codex und sucht einen Build. Ein Teammitglied checkt denselben Branch aus und sieht denselben Servernamen, aber seine Abfrage liefert ein leeres Ergebnis. Welcher Teil der Migration ist fehlgeschlagen? Geben Sie dem Reviewer eine Möglichkeit, diese Frage zu beantworten.",
+      "author": "Emre Demir",
       "date": "2026-12-25",
       "readTime": "2 min",
       "section": "software",
@@ -52,18 +52,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 33,
-      "url": "https://dev.to/noterbrew/pingdom-pricing-has-three-meters-and-the-one-you-exhaust-first-sets-your-bill-4gnb",
-      "image": "/images/feed/feed-25415b812a60.webp",
+      "xpReward": 52,
+      "url": "https://dev.to/emree_demir/so-migrieren-sie-claude-code-mcp-server-zu-codex-4ila",
+      "image": "/images/feed/feed-9f0d34fe88c4.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-329250cab2b0",
-      "title": "讓 Claude Code 每天早上在 osFoundry 頻道自動貼出站會摘要",
-      "excerpt": "平日早上 9 點，Claude Code 會在你的 Mac 上以 headless 模式啟動，用 read_channel_messages 讀取 osFoundry 某個 Message 頻道過去 24 小時的內容，打開夜裡變長的討論串，再用 send_channel_message 在同一個頻道貼出一則站會訊息。開會前再也沒人需要往回捲昨天的聊天。貼文會掛在連線的名稱下、帶著 Claude 標…",
-      "body": "平日早上 9 點，Claude Code 會在你的 Mac 上以 headless 模式啟動，用 read_channel_messages 讀取 osFoundry 某個 Message 頻道過去 24 小時的內容，打開夜裡變長的討論串，再用 send_channel_message 在同一個頻道貼出一則站會訊息。開會前再也沒人需要往回捲昨天的聊天。貼文會掛在連線的名稱下、帶著 Claude 標章，同一天早上重跑也不會貼兩次。 誰負責什麼 Claude Code osFoundry 登入 它自己的登入，加上透過 /mcp 取得的 osFoundry OAuth token 你對一個 workspace 核准一次連線 哪些頻道 只有連線已加入的頻道 你逐一頻道邀請。專案的討論頻道會隨專案存取權一起來 讀取 每次呼叫最多 100 則最近訊息，或一個討論串 原樣回傳。沒有「since」過濾，所以超過 24 小時的由 Claude Code 自己丟掉 摘要 由 Claude 根據讀到的內容撰寫，在 Anthropic 端處理 貼出前看不到摘要 發文 每天一次 send_channel_message ，本文最多 20,000 字元，附冪等 key 以連線名稱顯示在頻道裡 排程 你機器上的 cron 或 launchd osFoundry 端不排任何東西 設定 1. 為 Claude 新增連線 在 osFoundry 點開頁首的鑰匙圖示，再進入 Connected 分頁。在「Connected agents」裡把 Assistant 設為 Claude，輸入顯示名稱例如「Standup」，按下 Add assistant。這個名稱會出現在每一則站會貼文上方，所以選一個團隊認得的名字。 範例：Connected agents 頁面，一個 Claude 連線正在等待登入 2.",
-      "author": "BBT",
+      "id": "feed-937550fff182",
+      "title": "Cómo cambiar entre agentes de programación con IA sin perder cambios sin confirmar",
+      "excerpt": "Cómo cambiar de agente de programación con IA sin perder el trabajo sin confirmar Respuesta rápida. Así se cambia de agente de programación con IA sin perder el trabajo sin confirmar. Pausa el primer…",
+      "body": "Cómo cambiar de agente de programación con IA sin perder el trabajo sin confirmar Respuesta rápida. Así se cambia de agente de programación con IA sin perder el trabajo sin confirmar. Pausa el primer agente, registra la rama y el commit, y guarda los cambios preparados y sin preparar en parches separados. Copia por separado los archivos no rastreados que ya hayas revisado. Pide a un compañero que vuelva a aplicar ambos parches y repita la última prueba antes de que el siguiente agente edite algo. Empieza gratis en la web En una tarea de facturación sintética, preparé una función que devolvía 25 centavos y luego la cambié para que devolviera 20. Entregué un único parche a una segunda copia de trabajo. La tarifa en disco parecía correcta.",
+      "author": "Roobia",
       "date": "2026-12-25",
       "readTime": "2 min",
       "section": "software",
@@ -71,18 +71,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 42,
-      "url": "https://dev.to/bbt-zh/rang-claude-code-mei-tian-zao-shang-zai-osfoundry-pin-dao-zi-dong-tie-chu-zhan-hui-zhai-yao-1ago",
-      "image": "/images/feed/feed-329250cab2b0.webp",
+      "xpReward": 48,
+      "url": "https://dev.to/roobia/como-cambiar-entre-agentes-de-programacion-con-ia-sin-perder-cambios-sin-confirmar-3dk5",
+      "image": "/images/feed/feed-937550fff182.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-297234f55676",
-      "title": "OpenAI's OECI Jumped 22 Points. Its Own Task Table Still Fails 75% of Serving Code",
-      "excerpt": "OpenAI added seven unpublished internal models to the capability index behind its November research-acceleration report, and the headline is a 22.3-point OECI gain in 2026 — 2.37x its 2025 gain. The m…",
-      "body": "OpenAI added seven unpublished internal models to the capability index behind its November research-acceleration report, and the headline is a 22.3-point OECI gain in 2026 — 2.37x its 2025 gain. The more useful table for anyone shipping agents is the task-level one, because it shows where the frontier is actually jagged. TL;DR: OECI's top score is 176.9 for GPT-Ada (90% interval 171.1-179.2): +22.3 points in 2026 vs +9.4 in 2025, on an index that mixes public tests with OpenAI's private benchmarks. On Epoch AI's public Capabilities Index the same three models rise 22.9 vs 13.4 points — 1.71x, not 2.37x. The acceleration holds; the size of it shrinks. Zero-human-review success: monitoring runs 79%, technical Q&amp;A 72%, code review 70%.",
-      "author": "Kartalio",
+      "id": "feed-a9b0fc8a41ea",
+      "title": "Ekibiniz Kodlama Modeli Sağlayıcılarını Değiştirebilir mi? Test Edin",
+      "excerpt": "Ekibinizin Kodlama Modeli Sağlayıcılarını Değiştirip Değiştiremeyeceğini Test Edin Kısa yanıt. Yapay zekâ kodlama iş akışınızı herhangi bir model sağlayıcısından bağımsız tutmayı test etmek için iki a…",
+      "body": "Ekibinizin Kodlama Modeli Sağlayıcılarını Değiştirip Değiştiremeyeceğini Test Edin Kısa yanıt. Yapay zekâ kodlama iş akışınızı herhangi bir model sağlayıcısından bağımsız tutmayı test etmek için iki ajana aynı başarısız depoyu, bileti ve süre sınırını verin. Üçüncü bir kişi her yamayı sıfırdan yeniden oynatsın. Ajanların yazılı brifingin ötesinde ihtiyaç duyduğu her ipucunu sayın. Web'de Ücretsiz Başlayın Cuma günü sağlayıcı değiştirdiğinizi düşünün. Pazartesi geldiğinde yeni ajan tüm görünür testleri geçmiş, ancak bir müşteri dışa aktarımındaki satır sırasını bozmuş olsun. Önceki ajan sıranın neden önemli olduğunu biliyordu. Bunun tek açıklaması Mart ayındaki bir sohbette kalmıştı. Gerçek bir geçişten önce bu bağımlılığı yakalamanın bir yolu şu.",
+      "author": "Tobias Hoffmann",
       "date": "2026-12-25",
       "readTime": "2 min",
       "section": "software",
@@ -90,18 +90,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 45,
-      "url": "https://dev.to/kartalioai/openais-oeci-jumped-22-points-its-own-task-table-still-fails-75-of-serving-code-38ap",
-      "image": "/images/feed/feed-297234f55676.webp",
+      "xpReward": 34,
+      "url": "https://dev.to/tobiass_hoffmann/ekibiniz-kodlama-modeli-saglayicilarini-degistirebilir-mi-test-edin-14if",
+      "image": "/images/feed/feed-a9b0fc8a41ea.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-2e7a62e033c0",
-      "title": "Install Claude Code and run your first codebase task in 5 minutes",
-      "excerpt": "Install Claude Code and run your first codebase task in 5 minutes anthropics/claude-code is Anthropic’s official command-line coding agent. It runs in your terminal, works with your local codebase, an…",
-      "body": "Install Claude Code and run your first codebase task in 5 minutes anthropics/claude-code is Anthropic’s official command-line coding agent. It runs in your terminal, works with your local codebase, and can execute routine development tasks, explain unfamiliar code, and help with Git workflows through natural-language instructions. It is trending on GitHub right now. The supplied tracker records 0 stars gained today and reports 0 stars total. That is the honest news hook: this is a current trending placement, not evidence of a viral star surge. anthropics/claude-code What it is: An agentic coding CLI that operates inside a terminal project directory. Why now: It is listed as trending on GitHub on December 25, 2026, although the accompanying star-growth data is zero.",
-      "author": "karleeov",
+      "id": "feed-1f4a4a7e1c5b",
+      "title": "كيف تبحث في كامل سجل محادثات Claude Code لاتخاذ قرارات المراجعة",
+      "excerpt": "البحث في جلسات Claude Code عبر المشاريع: كيف تجد عبارة مدفونة في سجل محادثة؟ إجابة سريعة. إليك طريقة البحث في سجل محادثات Claude Code بالكامل على جهاز واحد. افتح claude --resume، واضغط Ctrl+A لتضمين ج…",
+      "body": "البحث في جلسات Claude Code عبر المشاريع: كيف تجد عبارة مدفونة في سجل محادثة؟ إجابة سريعة. إليك طريقة البحث في سجل محادثات Claude Code بالكامل على جهاز واحد. افتح claude --resume ، واضغط Ctrl+A لتضمين جميع المشاريع، ثم اضغط / واكتب كلمة دالة. عاين المرشحين باستخدام Space . للبحث عن صياغة محددة بالضبط، ابحث محليًا في النصوص المحفوظة واقرأ الرسائل بعد كل نتيجة. ابدأ مجانًا على الويب لنفترض أنك تصلح مربع تعليقات يفقد النص غير المرسل عندما يبدّل المستخدم علامات التبويب. تتذكر أنك ناقشت «حفظ المسودة» مع Claude Code. هل وافق المراجع على تخزين النص على خادم؟ يظهر البحث عن هاتين الكلمتين إجابة مؤكدة بـ«نعم». لكن السطر التالي يقلب النتيجة. سنعيد إنتاج هذا الخطأ باستخدام أربعة إدخالات سجل اصطناعية.",
+      "author": "Yusuf Khalidd",
       "date": "2026-12-25",
       "readTime": "2 min",
       "section": "software",
@@ -109,18 +109,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 53,
-      "url": "https://dev.to/karleeov/install-claude-code-and-run-your-first-codebase-task-in-5-minutes-3lik",
-      "image": "/images/feed/feed-2e7a62e033c0.webp",
+      "xpReward": 54,
+      "url": "https://dev.to/yusuf_khalidd/kyf-tbhth-fy-kml-sjl-mhdtht-claude-code-ltkhdh-qrrt-lmrj-4h9d",
+      "image": "/images/feed/feed-1f4a4a7e1c5b.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-b7d169460be5",
-      "title": "Selected PDF Page Splitting for Customer Document Workflows: Batch Verification",
-      "excerpt": "Short answer: treat page selection as a safety boundary in the batch pipeline. Parse the request into a canonical set of zero-based or one-based indexes, validate it against the source page count, cre…",
-      "body": "Short answer: treat page selection as a safety boundary in the batch pipeline. Parse the request into a canonical set of zero-based or one-based indexes, validate it against the source page count, create a new PDF, then reopen that artifact and check its page count, metadata, and text fingerprint. A successful write call is not proof that the right patient document was produced. A scanned health record often arrives as a bundle: referral letter, lab pages, consent forms, and billing material in one file. The OCR job wants searchable text from only the clinical pages. Throughput is the decision axis, so the design must process many bundles concurrently while preserving a small, inspectable trail for every output. I optimize for that trail before shaving milliseconds from the split itself.",
-      "author": "FitzgeraldBlake3561",
+      "id": "feed-e11da082d4f7",
+      "title": "Sketch plus prompt: using Krea AI with no sign-up",
+      "excerpt": "Krea AI runs in the browser with no sign-up: you draw a rough sketch, add a prompt, and get a detailed image. That combination - control plus zero friction - is rarer than it should be. Text prompts d…",
+      "body": "Krea AI runs in the browser with no sign-up : you draw a rough sketch, add a prompt, and get a detailed image. That combination - control plus zero friction - is rarer than it should be. Why sketch input beats prompt-only Text prompts describe intent; sketches describe composition . When you care where things sit in the frame, a rectangle and two lines communicate more than a paragraph. The model fills in detail while your layout holds. The workflow Sketch the composition - horizon line, subject blocks, focal point. Write the prompt for style, material and lighting, not layout. Generate, then refine the sketch for the next pass. Iterating on the sketch between generations is faster than rewriting prompts.",
+      "author": "Elizabeth",
       "date": "2026-12-25",
       "readTime": "2 min",
       "section": "software",
@@ -128,10 +128,238 @@
         "Software"
       ],
       "featured": false,
-      "xpReward": 52,
-      "url": "https://dev.to/fitzgeraldblake3561/selected-pdf-page-splitting-for-customer-document-workflows-batch-verification-2fl6",
-      "image": "/images/feed/feed-b7d169460be5.webp",
+      "xpReward": 36,
+      "url": "https://dev.to/elizabeth993300/sketch-plus-prompt-using-krea-ai-with-no-sign-up-2id6",
+      "image": "/images/feed/feed-e11da082d4f7.webp",
       "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-ca0d251c854a",
+      "title": "3 Underrated Thrillers on Netflix That Are 10/10 Masterpieces",
+      "excerpt": "Netflix has some great thrillers in store. This week, we recommend a Stephen King adaptation, a classic Christopher Nolan film, and more.",
+      "body": "Few things scratch the entertainment itch better than a thriller . The genre is vast, ranging from psychological and domestic dramas to crime stories and mysteries with global repercussions. Still, while the films can vary widely in the topics they explore, most thrillers follow the same rules that make the genre one of the easiest to watch in the world. A good thriller, no matter the scale, tends to push characters to their limits with a ticking clock, clever misdirections, and high stakes.",
+      "author": "Maria Loreto",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://www.polygon.com/3-thriller-masterpieces-netflix-watch-december-2026/",
+      "image": "/images/feed/feed-ca0d251c854a.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-ac79277a2c63",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "excerpt": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r…",
+      "body": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "image": "/images/feed/feed-ac79277a2c63.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-25a1a6db7c40",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "excerpt": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host f…",
+      "body": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "image": "/images/feed/feed-25a1a6db7c40.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-6a6dfd8fe971",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "excerpt": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which origi…",
+      "body": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "image": "/images/feed/feed-6a6dfd8fe971.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-1761cc44f2bf",
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "excerpt": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differen…",
+      "body": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region S106: The Celestial Snow Angel Explanation: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA’s Chandra X-ray Observatory .",
+      "author": "NASA Breaking News",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "image": "/images/feed/feed-1761cc44f2bf.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-394c4453aec9",
+      "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
+      "excerpt": "Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a w…",
+      "body": "Two months ago, on October 24, I wrote &#8220;If Tesla&#8217;s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.&#8221; Tesla&#8217;s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I said Tesla ... [continued] The post Two Months Later, Is Tesla&#8217;s Robotaxi Still Compounding At 20% A Week? appeared first on CleanTechnica .",
+      "author": "Paul Fosse",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Tesla"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
+      "image": "/images/feed/feed-394c4453aec9.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-c48fd90f1f6a",
+      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Exploit. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Ionavel",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Exploit"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://github.com/Ionavel/WPSplinter-askey",
+      "image": "/images/feed/feed-c48fd90f1f6a.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-69ad337ddd76",
+      "title": "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
+      "excerpt": "One of the greatest gangster movies ever made, Scarface, leaves Netflix at the end of the month.",
+      "body": "Millions of people have spent the last month back in a world of crime, thanks to Grand Theft Auto 6 and its sun-baked, neon-soaked take on Florida. If that has you craving some classic gangster cinema, one of the genre's most influential movies is about to leave Netflix.",
+      "author": "Sam Hill",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 33,
+      "url": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/",
+      "image": "/images/feed/feed-69ad337ddd76.png",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-bed9fbe0a38b",
+      "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
+      "excerpt": "Set to launch in January, Prison of Husks looks to shake up the Soulslike genre by taking it back to the PS2 era.",
+      "body": "After years of dominance among action aficionados, the Soulslike genre lost a bit of momentum in 2026. Standout games like Nioh 3 and Mortal Shell 2 still gave players plenty of challenge, but this year was lacking that one ultra-tough action RPG that had everyone talking (and swearing) as more traditional action games came back into fashion. While that might not change in 2027 as FromSoftware itself prepares for an experimental year, there are still some Soulslikes on the horizon that could shake the genre up — and the most exciting one drops in just one month.",
+      "author": "Giovanni Colantonio",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://www.polygon.com/prison-of-husks-fyi/",
+      "image": "/images/feed/feed-bed9fbe0a38b.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-3f4fa77ae557",
+      "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+      "excerpt": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components th…",
+      "body": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s plans for the iPhone in 2027. 9to5Mac is supported by Sony : The Sony ULT FIELD 1 portable speaker delivers powerful bass, room-filling sound, and up to 12 hours of battery life. It’s currently over 50% off. Shop now! more…",
+      "author": "Chance Miller",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Iphone"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+      "image": "/images/feed/feed-3f4fa77ae557.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-b938471605fe",
+      "title": "Tesla Delivers 1st Customer Cybercab Just Before Christmas",
+      "excerpt": "Tesla’s Cybercab is truly alive. The first customer Cybercab has been delivered to a buyer in Austin, Texas. Just a couple days before Christmas, the Cybercab reportedly drove itself to the customer’s…",
+      "body": "Tesla&#8217;s Cybercab is truly alive. The first customer Cybercab has been delivered to a buyer in Austin, Texas. Just a couple days before Christmas, the Cybercab reportedly drove itself to the customer&#8217;s house. Now, of course, these Cybercabs have very limited areas where they can operate. The car can&#8217;t drive ... [continued] The post Tesla Delivers 1st Customer Cybercab Just Before Christmas appeared first on CleanTechnica .",
+      "author": "Z. S.",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Tesla"
+      ],
+      "featured": false,
+      "xpReward": 37,
+      "url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/",
+      "image": "/images/feed/feed-b938471605fe.png",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-c4e818e1c381",
+      "title": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
+      "excerpt": "It’s time to leave Hogwarts behind",
+      "body": "J. K. Rowling’s Harry Potter series captured the imagination of a generation of young readers and inspired one hugely successful film series and a far weaker prequel trilogy. HBO is trying to recapture that magic with a new series launching on Dec. 25, using eight episodes to adapt the plot of Harry Potter and the Philosopher's Stone , which Chris Columbus condensed into a great two-and-a-half-hour movie in 2001.",
+      "author": "Sam Nelson",
+      "date": "2026-12-25",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/",
+      "image": "/images/feed/feed-c4e818e1c381.jpg",
+      "source": "Polygon",
       "isLive": true
     },
     {
@@ -147,7 +375,7 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 30,
+      "xpReward": 40,
       "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
       "image": "/images/feed/feed-d9f262f277a8.jpg",
       "source": "Polygon",
@@ -166,7 +394,7 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 41,
+      "xpReward": 33,
       "url": "https://www.polygon.com/terry-matalas-death-note-prestige-tv-adaptation/",
       "image": "/images/feed/feed-a27d55609920.png",
       "source": "Polygon",
@@ -185,7 +413,7 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 30,
+      "xpReward": 46,
       "url": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
       "image": "/images/feed/feed-9ec945ef06bf.jpg",
       "source": "IGN",
@@ -204,29 +432,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 41,
+      "xpReward": 48,
       "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
       "image": "/images/feed/feed-216d63712f07.jpg",
       "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-f723da147028",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "body": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Amanda Silberling",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
-      "source": "TechCrunch",
       "isLive": true
     },
     {
@@ -242,29 +451,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 35,
       "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
       "image": "/images/feed/feed-eeecd2e7cfd5.jpg",
       "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-7117acae513e",
-      "title": "Avengers: Doomsday Directors Have an Off-Screen Explanation for Doctor Doom's Failed Experiment",
-      "excerpt": "Avengers: Doomsday directors Joe and Anthony Russo said they have an off-screen explanation for what Doctor Doom's failed experiment was, but fans wish they had just included it in the movie.",
-      "body": "Avengers: Doomsday directors Joe and Anthony Russo said they have an off-screen explanation for what Doctor Doom &#39;s failed experiment was, but fans wish they had just included it in the movie. The Marvel Studios veterans, who came back to the MCU to helm both its latest installment and next year&#39;s Avengers: Secret Wars , opened up about one of the more mysterious elements of Victor von Doom during an interview with Comic Book Resources . There&#39;s actually a decent amount of background here that should give fans a bit more insight into the man behind the mask – even if it&#39;s something that wasn&#39;t ever explained on-screen. Warning! Spoilers for Avengers: Doomsday follow.",
-      "author": "Michael Cripe",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment",
-      "image": "/images/feed/feed-7117acae513e.png",
-      "source": "IGN",
       "isLive": true
     },
     {
@@ -280,7 +470,7 @@
         "Galaxy S"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 37,
       "url": "https://www.androidauthority.com/samsung-galaxy-store-ai-app-summaries-3749923/",
       "image": "/images/feed/feed-a91a84761843.jpg",
       "source": "Android Authority",
@@ -306,25 +496,6 @@
       "isLive": true
     },
     {
-      "id": "feed-33b17110f5f8",
-      "title": "How to get the cursed knife from the ghost ship Easter egg in GTA 6",
-      "excerpt": "The ghost ship Easter egg in GTA 6 takes you on a short trip into the sea, and you'll earn the cursed knife as a reward.",
-      "body": "The ghost ship Easter egg in Grand Theft Auto 6 is exceptionally easy to miss and a bit vague to figure out on your own. Unlike some other side quests — like the pet cemetery Easter egg — you do actually get a unique reward for seeing it through to the end. It's worth tracking the ghost ship down for that alone, though the side story helps add a touch of supernatural flair to Leonida's history as well.",
-      "author": "Josh Broadwell",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://www.polygon.com/gta-6-ghost-ship-cursed-knife-location-easter-egg/",
-      "image": "/images/feed/feed-33b17110f5f8.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
       "id": "feed-56f18e99068e",
       "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
       "excerpt": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the holid…",
@@ -337,7 +508,7 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 46,
+      "xpReward": 48,
       "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
       "image": "/images/feed/feed-56f18e99068e.jpg",
       "source": "9to5Mac",
@@ -356,29 +527,10 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 45,
       "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
       "image": "/images/feed/feed-6b5f12bfafdb.jpg",
       "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-1c47d8a50081",
-      "title": "Sugar, Dark Matter, Citadel, and More TV Shows Are Dead as Some of the Biggest Streamers Quietly Cancel Multiple Projects",
-      "excerpt": "Sugar, Dark Matter, Man on Fire, Citadel, and more TV shows are reportedly dead after some of the biggest streaming services quietly canceled an extensive list of series today.",
-      "body": "Sugar , Dark Matter , Man on Fire , Citadel , and more TV shows are reportedly dead after some of the biggest streaming services quietly canceled an extensive list of series today. Apple TV, Netflix, Hulu, Peacock, and Prime Video brought a collection of shows to an end on Christmas Eve 2026, as reported by Deadline . It&#39;s a laundry list of projects that will not return for additional seasons, as each company seemingly moves on without much explanation for why each decision was made. It&#39;s unusual to see so many show cancellations announced simultaneously like this, as the blow is cushioned by the holiday noise surrounding it all. We&#39;ve gathered all that we can find here, and you can see the breakdown by streaming service below.",
-      "author": "Michael Cripe",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects",
-      "image": "/images/feed/feed-1c47d8a50081.jpg",
-      "source": "IGN",
       "isLive": true
     },
     {
@@ -394,7 +546,7 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 41,
       "url": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/",
       "image": "/images/feed/feed-80cc1bce4dc6.jpg",
       "source": "9to5Mac",
@@ -414,7 +566,7 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 37,
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "image": "/images/feed/feed-31b29ef5288e.jpg",
       "source": "BleepingComputer",
@@ -433,29 +585,10 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 36,
       "url": "https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/",
       "image": "/images/feed/feed-2ebcbb8a5347.jpg",
       "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-efb90ea6365b",
-      "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
-      "excerpt": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list. mor…",
-      "body": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list. mor — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Marcus Mendes",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
-      "image": "/images/feed/feed-efb90ea6365b.jpg",
-      "source": "9to5Mac",
       "isLive": true
     },
     {
@@ -471,7 +604,7 @@
         "Astronaut"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 30,
       "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
       "image": "/images/feed/feed-d9965030ce83.jpg",
       "source": "Space.com",
@@ -490,7 +623,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 51,
       "url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
       "image": "/images/feed/feed-61d257c0fdb4.jpg",
       "source": "Space.com",
@@ -509,7 +642,7 @@
         "Ev"
       ],
       "featured": false,
-      "xpReward": 46,
+      "xpReward": 47,
       "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
       "image": "/images/feed/feed-b2748dc04165.jpg",
       "source": "Electrek",
@@ -528,7 +661,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 48,
       "url": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/",
       "image": "/images/feed/feed-ab15a6f6a786.jpg",
       "source": "CleanTechnica",
@@ -549,7 +682,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 54,
       "url": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis",
       "image": "/images/feed/feed-30fb9bcda0ef.jpg",
       "source": "Space.com",
@@ -568,7 +701,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 48,
+      "xpReward": 30,
       "url": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit/",
       "image": "/images/feed/feed-96c69a7ce9af.jpg",
       "source": "CleanTechnica",
@@ -587,29 +720,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 36,
+      "xpReward": 52,
       "url": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/",
       "image": "/images/feed/feed-59a23327bf8d.png",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-12b516582d26",
-      "title": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
-      "excerpt": "Toyota’s quirky, egg-shaped minivan could be getting a second life, and this time, it might be going electric. more…",
-      "body": "Toyota’s quirky, egg-shaped minivan could be getting a second life, and this time, it might be going electric. more — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ev. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Peter Johnson",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Ev"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://electrek.co/2026/12/24/toyotas-egg-shaped-minivan-could-return-as-an-ev/",
-      "image": "/images/feed/feed-12b516582d26.jpg",
-      "source": "Electrek",
       "isLive": true
     },
     {
@@ -625,7 +739,7 @@
         "Exploit"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 42,
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "image": "/images/feed/feed-fee3f48e39a2.jpg",
       "source": "The Hacker News",
@@ -644,29 +758,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 36,
       "url": "https://www.space.com/stargazing/my-favorite-christmas-star-is-back-but-why-is-it-flashing-red-and-blue",
       "image": "/images/feed/feed-194037658227.jpg",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-5848f9228fd9",
-      "title": "Juiced Scrambler Mini review: This is THE e-bike I’d actually recommend for your teenager",
-      "excerpt": "There are a lot of e-bikes out there that teenagers would love to get their hands on. The problem is that many of those are also e-bikes that parents would probably rather their teenagers not get thei…",
-      "body": "There are a lot of e-bikes out there that teenagers would love to get their hands on. The problem is that many of those are also e-bikes that parents would probably rather their teenagers not get their hands on. The Juiced Scrambler Mini feels like it was designed to bridge that gap. This e-bike has the cool moped-style look and surprisingly punchy performance that young riders want, but it also gives parents an important tool to keep that performance under control. more…",
-      "author": "Micah Toll",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://electrek.co/2026/12/24/juiced-scrambler-mini-review-this-is-the-e-bike-id-actually-recommend-for-your-teenager/",
-      "image": "/images/feed/feed-5848f9228fd9.jpg",
-      "source": "Electrek",
       "isLive": true
     },
     {
@@ -682,7 +777,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 54,
       "url": "https://www.space.com/astronomy/earth/earth-glows-like-christmas-lights-space-photo-of-the-day-for-dec-24-2026",
       "image": "/images/feed/feed-ca2f6fe08c34.jpg",
       "source": "Space.com",
@@ -702,7 +797,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 46,
+      "xpReward": 40,
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
       "source": "TechCrunch",
@@ -722,106 +817,10 @@
         "Security"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 45,
       "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
       "image": "/images/feed/feed-7893c863bd9e.jpg",
       "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-489923062486",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "excerpt": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have k…",
-      "body": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "image": "/images/feed/feed-489923062486.png",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-46a41029fad9",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "excerpt": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-      "body": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Data Breach, Breach. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Bill Toulas",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Data Breach",
-        "Breach"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "image": "/images/feed/feed-46a41029fad9.jpg",
-      "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-ef3a3c42daa7",
-      "title": "Emmy-winning puppeteer John Tartaglia on filming at the Kennedy Space Center for 'Fraggle Rock: A Holiday Gift' (video)",
-      "excerpt": "\"From the very beginning, it's always been a show made with the utmost detail and respect and creativity.\"",
-      "body": "Apple TV’s \" Fraggle Rock: A Holiday Gift \" arrived this December to brighten the yuletide season for Fraggle Rock faithful across generations. In this newest special revisiting the Fraggle, Doozer, and Gorg residents of a fantasy cavern that lies beyond Doc’s workshop wall, we find this year's Spirit Captain Wembley Fraggle helping return a magical snow globe that’s dimming seasonal spirits. \" A Holiday Gift \" is directed by John Tartaglia, the Emmy Award-winning puppeteer and The Jim Henson Company’s Vice President of Development and Production since 2024. It's the third Christmas-time special unwrapped by Apple TV after rebooting the nostalgic show in 2022 with \"Fraggle Rock: Back To The Rock\", and it's the perfect show to watch over the holidays.",
-      "author": " Jeff Spry ",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://www.space.com/entertainment/space-movies-shows/emmy-winning-puppeteer-john-tartaglia-on-filming-at-the-kennedy-space-center-for-fraggle-rock-a-holiday-gift-video",
-      "image": "/images/feed/feed-ef3a3c42daa7.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-8d5a99c6af3d",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "excerpt": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-      "body": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Zero-day. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Bill Toulas",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Zero-day"
-      ],
-      "featured": false,
-      "xpReward": 54,
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "image": "/images/feed/feed-8d5a99c6af3d.jpg",
-      "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-aa22856a0c0f",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "excerpt": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
-      "body": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire — a development drawing significant attention in the cybersecurity and digital privacy space.\n\nThis report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cybersecurity. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "jacquesm",
-      "date": "2026-12-24",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 46,
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "image": "/images/topics/topic-cybersecurity.png",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -837,7 +836,7 @@
         "Openai"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 36,
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "image": "/images/feed/feed-6d8551d8350e.jpg",
       "source": "The Verge",
@@ -856,7 +855,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 41,
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
       "source": "TechCrunch",
@@ -877,7 +876,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 35,
       "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
       "image": "/images/feed/feed-1d14fbd69238.jpg",
       "source": "Android Authority",
@@ -896,7 +895,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 39,
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "image": "/images/feed/feed-08c83fbb6053.jpg",
       "source": "Wired",
@@ -915,7 +914,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 54,
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "image": "/images/feed/feed-77d701e99377.png",
       "source": "OpenAI Blog",
@@ -934,7 +933,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 49,
       "url": "https://openai.com/index/animating-worlds",
       "image": "/images/feed/feed-b8db9f7af6da.jpg",
       "source": "OpenAI Blog",
@@ -942,16 +941,16 @@
     }
   ],
   "breakingNews": [
-    "DEV.TO: Show an overlay on pointerdown and iPhone Safari drops the click. 142 iPhone sessions, 11 presses.",
-    "DEV.TO: gk now refuses absurd sample rates, huge files and oversized downloads instead of hanging",
-    "DEV.TO: Pingdom pricing has three meters, and the one you exhaust first sets your bill",
-    "DEV.TO: 讓 Claude Code 每天早上在 osFoundry 頻道自動貼出站會摘要",
-    "DEV.TO: OpenAI's OECI Jumped 22 Points. Its Own Task Table Still Fails 75% of Serving Code",
-    "DEV.TO: Install Claude Code and run your first codebase task in 5 minutes",
-    "DEV.TO: Selected PDF Page Splitting for Customer Document Workflows: Batch Verification",
-    "POLYGON: Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
-    "POLYGON: Marvel Showrunner Wants to Give Death Note the Prestige TV Treatment",
-    "IGN: The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters' Fates a Mystery"
+    "DEV.TO: SiC & GaN Power Semiconductor Test Sockets: 4-Wire Kelvin, KS Loop & Creepage Sizing FAQ",
+    "DEV.TO: Cách sử dụng Claude Code và Codex trong cùng một dự án",
+    "DEV.TO: So migrieren Sie Claude Code MCP Server zu Codex",
+    "DEV.TO: Cómo cambiar entre agentes de programación con IA sin perder cambios sin confirmar",
+    "DEV.TO: Ekibiniz Kodlama Modeli Sağlayıcılarını Değiştirebilir mi? Test Edin",
+    "DEV.TO: كيف تبحث في كامل سجل محادثات Claude Code لاتخاذ قرارات المراجعة",
+    "DEV.TO: Sketch plus prompt: using Krea AI with no sign-up",
+    "POLYGON: 3 Underrated Thrillers on Netflix That Are 10/10 Masterpieces",
+    "THE HACKER NEWS: iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "THE HACKER NEWS: Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
   ],
   "sectionVideos": {}
 }
