@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-26T06:52:07.046Z",
+  "fetchedAt": "2026-12-26T13:53:05.983Z",
   "articles": [
     {
-      "id": "feed-7f5ae29c86c0",
-      "title": "One URL, Two TTLs: Why One CDN Edge Hits While Another Misses",
-      "excerpt": "You change a cache header, redeploy, and get a bug report from a region you cannot reproduce: the same /assets/app.js comes back from cache in Frankfurt with Age: 3500 and goes to the origin in Singap…",
-      "body": "You change a cache header, redeploy, and get a bug report from a region you cannot reproduce: the same /assets/app.js comes back from cache in Frankfurt with Age: 3500 and goes to the origin in Singapore in the same second. Neither edge is broken. RFC 9111 runs two separate tests on that response — is there a stored copy whose key matches, and is that copy still fresh — and the same four headers produce two different answers. TL;DR: A hit is a cache-key match before it is a freshness question: method, target URI, and every header named in Vary . Vary: Accept-Encoding means a node holding only a gzip variant has nothing to answer a br request with.",
-      "author": "Kartalio",
+      "id": "feed-841aabeb8646",
+      "title": "Searching 43,692 Collections Without a Search Server: Index Design Lessons From a Static Directory",
+      "excerpt": "Every static-site tutorial eventually hits the same wall: your content outgrows the page you put it on. At a few hundred entries, a filterable list is fine. At tens of thousands, \"just load a JSON fil…",
+      "body": "Every static-site tutorial eventually hits the same wall: your content outgrows the page you put it on. At a few hundred entries, a filterable list is fine. At tens of thousands, \"just load a JSON file and search in the browser\" stops being a shortcut and becomes an architecture decision you have to defend. I have been auditing 4444222.xyz, a Chinese cloud-drive resource index as a case study, because its numbers, checked on December 26, 2026, are exactly the awkward size where naive approaches break: 43,692 collections, 809.18 TB of referenced material, and 18,574,196 files across those collections. The full catalog paginates to 1,214 pages. Nobody browses 1,214 pages. Search is not a feature on a site like this; search is the site.",
+      "author": "San",
       "date": "2026-12-26",
       "readTime": "2 min",
       "section": "software",
@@ -14,18 +14,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 31,
-      "url": "https://dev.to/kartalioai/one-url-two-ttls-why-one-cdn-edge-hits-while-another-misses-44jb",
-      "image": "/images/feed/feed-7f5ae29c86c0.webp",
+      "xpReward": 33,
+      "url": "https://dev.to/san30/searching-43692-collections-without-a-search-server-index-design-lessons-from-a-static-directory-4974",
+      "image": "/images/feed/feed-841aabeb8646.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-abc2ddca9979",
-      "title": "Migrating a Neosync policy? Check what happens to phone numbers",
-      "excerpt": "A migration can preserve every rule and still leave a phone number exposed. Here’s a three-column example you can reproduce without a database. I work on pgveil. I tested the following input with our…",
-      "body": "A migration can preserve every rule and still leave a phone number exposed. Here’s a three-column example you can reproduce without a database. I work on pgveil. I tested the following input with our Neosync converter . It uses the converter’s simplified mapping format. public.users.id: transform_uuid public.users.email: transform_email public.users.phone: passthrough Three mappings, one warning Column Result What to check id hmac_uuid Do dependent tables use compatible rules? email hmac_email Can a staging notification reach a real mailbox? phone keep Does the destination need an unchanged phone number? The converter emitted one warning, passthrough_pii . The phone column is present in the policy, so a check that only looks for missing columns can miss this problem.",
-      "author": "Stefan Iricinschi",
+      "id": "feed-2a7ecbd08484",
+      "title": "Building a mock AI mentor in React",
+      "excerpt": "I worked on AB Talks, a tech talks learning platform built with React, TypeScript and Tailwind, along with @Raunak2223 and @jaiswalranjana. My part included integrating the AI features. We used AI pro…",
+      "body": "I worked on AB Talks, a tech talks learning platform built with React, TypeScript and Tailwind, along with @Raunak2223 and @jaiswalranjana. My part included integrating the AI features. We used AI prompts to help build it. One of these features is an \"AI mentor\" drawer. It doesn't call a real AI model yet. It simulates one with prewritten replies. Matching keywords The message is converted to lowercase and checked for certain words: const qLower = query . toLowerCase ( ) ; if ( qLower . includes ( 'day 12' ) || qLower . includes ( 'challenge' ) || qLower . includes ( 'hint' ) ) { // reply with a prewritten challenge hint } Making it feel like a chat A setTimeout waits one second before replying, while an isThinking state shows that a reply is on the way.",
+      "author": "ranutomar",
       "date": "2026-12-26",
       "readTime": "2 min",
       "section": "software",
@@ -33,18 +33,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 41,
-      "url": "https://dev.to/stefan_iricinschi_5379013/migrating-a-neosync-policy-check-what-happens-to-phone-numbers-1l5k",
-      "image": "/images/feed/feed-abc2ddca9979.webp",
+      "xpReward": 46,
+      "url": "https://dev.to/ranutomar/building-a-mock-ai-mentor-in-react-4ba3",
+      "image": "/images/feed/feed-2a7ecbd08484.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-a836803410f9",
-      "title": "Forward Deployed Engineer: Jobs, Salary, Skills and How to Become One",
-      "excerpt": "A forward deployed engineer is a customer-facing software engineer who embeds with a client, understands their messy production reality, and ships working systems in their environment instead of handi…",
-      "body": "A forward deployed engineer is a customer-facing software engineer who embeds with a client, understands their messy production reality, and ships working systems in their environment instead of handing over slides. I come from DevOps and platform engineering, and honestly this role feels like where our work has been heading for years: closer to the customer, accountable for outcomes, not just tickets. What does a forward deployed engineer actually do? In my experience the week is a mix of discovery calls, reading a customer's architecture, writing integration code, wiring APIs and data pipelines, deploying into restricted networks, and debugging with the customer's team on a shared screen.",
-      "author": "Naveed Ahmed",
+      "id": "feed-c0e641d770de",
+      "title": "81 İl 2025/9903 Yatırım Teşvik Verisini Açık Veri (CSV/JSON) ve Web Hesaplayıcıya Nasıl Dönüştürdük?",
+      "excerpt": "Türkiye’de özel anaokulu (MEB, NACE 85.10) veya özel kreş (ASHB, RG 33120) kurmayı planlayan yatırımcıların en sık karşılaştığı sorun, dağınık Resmî Gazete tablolarını kendi şehri ve yatırım bütçesiyl…",
+      "body": "Türkiye’de özel anaokulu ( MEB , NACE 85.10 ) veya özel kreş ( ASHB , RG 33120 ) kurmayı planlayan yatırımcıların en sık karşılaştığı sorun, dağınık Resmî Gazete tablolarını kendi şehri ve yatırım bütçesiyle hızlıca eşleştirememektir. Okul Danışmanlığı Hizmetleri (ODH) olarak 30 Mayıs 2025 tarihli RG 32915 ( 2025/9903 EK-2) kapsamındaki 81 ilin tamamını makinece okunabilir CC-BY-4.0 açık veri setine dönüştürdük ve bunu bağımlılıksız ( vanilla JS ) bir 81 İl Anaokulu Yatırım Teşvik Hesaplayıcı (2027) aracına bağladık. 1.",
+      "author": "Okul Danışmanlığı ",
       "date": "2026-12-26",
       "readTime": "2 min",
       "section": "software",
@@ -52,18 +52,37 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 37,
-      "url": "https://dev.to/naveed_ahmed_4772de1c0a96/forward-deployed-engineer-jobs-salary-skills-and-how-to-become-one-4j5j",
-      "image": "/images/feed/feed-a836803410f9.webp",
+      "xpReward": 39,
+      "url": "https://dev.to/okuldanismanligi/81-il-20259903-yatirim-tesvik-verisini-acik-veri-csvjson-ve-web-hesaplayiciya-nasil-donusturduk-43b9",
+      "image": "/images/feed/feed-c0e641d770de.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-1999a9830853",
-      "title": "Shopify launch checklist: what to check before you open your store",
-      "excerpt": "Most Shopify problems in the first week of a launch aren't design problems. They are a shipping rate that charges the wrong amount, an order email still showing the default text, or a payment method t…",
-      "body": "Most Shopify problems in the first week of a launch aren't design problems. They are a shipping rate that charges the wrong amount, an order email still showing the default text, or a payment method that was never tested. This is the list I go through before taking the password off a store. Payments and checkout Set up your payment provider fully, including payouts to your bank, not only the connection Place a test order with the payment provider's test mode, then place one real order and refund it Check the checkout on a phone, since most orders will come from one Decide whether customers need an account to check out.",
-      "author": "Ayaz Ahmed",
+      "id": "feed-586a17a32e97",
+      "title": "How to Validate XML Inventory Feeds in Python Without Losing Leading Zeros",
+      "excerpt": "A supplier sends two rows for the same linen shirt. Size M has two units left. Size L has sold out. The XML parses successfully, but your storefront still offers size L. One line of Python can explain…",
+      "body": "A supplier sends two rows for the same linen shirt. Size M has two units left. Size L has sold out. The XML parses successfully, but your storefront still offers size L. One line of Python can explain why. barcode = str ( int ( \"002\" ) ) # \"2\" Your catalog knows the large shirt as \"002\" . A lookup for \"2\" could miss the update entirely. If another product uses that shorter code, you could even set the wrong item's stock to zero. At Yox İş Ortağım , we work on inventory synchronization across marketplaces. Here's a small, runnable example of a decision every feed importer has to make. Which values can we safely turn into numbers? Keep the barcode as text. Parse the quantity. For this feed, the supplier sends an absolute count for each variant.",
+      "author": "Yox İş Ortağım",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Python"
+      ],
+      "featured": true,
+      "xpReward": 47,
+      "url": "https://dev.to/yoxcomtr/how-to-validate-xml-inventory-feeds-in-python-without-losing-leading-zeros-5p7",
+      "image": "/images/feed/feed-586a17a32e97.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-2a08410d1fba",
+      "title": "Marcelo Alberto Futerman: cómo usar una IA para revisar los permisos y la privacidad de las aplicaciones del celular",
+      "excerpt": "Marcelo Alberto Futerman propone usar un asistente de IA para revisar los permisos y la privacidad de las aplicaciones del celular, y entender qué acceso tiene cada una. Las aplicaciones pueden pedir…",
+      "body": "Marcelo Alberto Futerman propone usar un asistente de IA para revisar los permisos y la privacidad de las aplicaciones del celular, y entender qué acceso tiene cada una. Entender qué es un permiso Las aplicaciones pueden pedir acceso a la ubicación, la cámara, el micrófono, los contactos o las fotos. Se le puede pedir a la IA que explique, en palabras simples, qué significa cada permiso y para qué suele usarse. Armar una lista de revisión Conviene pedir una lista de pasos generales para encontrar los permisos en los ajustes del teléfono y repasarlos aplicación por aplicación. La ubicación exacta de cada menú se confirma en la ayuda oficial del fabricante, porque cambia según el sistema.",
+      "author": "Marcelo Futerman",
       "date": "2026-12-26",
       "readTime": "2 min",
       "section": "software",
@@ -71,10 +90,352 @@
         "Software"
       ],
       "featured": true,
+      "xpReward": 53,
+      "url": "https://dev.to/marcelofuterman/marcelo-alberto-futerman-como-usar-una-ia-para-revisar-los-permisos-y-la-privacidad-de-las-56le",
+      "image": "/images/feed/feed-2a08410d1fba.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-6a7a0ffc4226",
+      "title": "How to Get Live Venezuela BCV, Binance P2P, Euro & Colombia TRM Rates in Google Sheets with =TUREPO() (Free, Zero API Key)",
+      "excerpt": "If you manage invoicing, payroll, inventory, or remittances connected to Venezuela in Google Sheets, =GOOGLEFINANCE() won't get you far. Google Finance does not track the Banco Central de Venezuela (B…",
+      "body": "If you manage invoicing, payroll, inventory, or remittances connected to Venezuela in Google Sheets, =GOOGLEFINANCE() won't get you far. Google Finance does not track the Banco Central de Venezuela (BCV) official effective rate ( bcv_fecha_valor ), nor does it publish the Binance P2P (USDT/VES) market median or the real-time spread between the two. With Tu Repo ( turepo.com/sheets ), you can drop a clean =TUREPO(\"bcv\") custom function into any Google Sheet in under a minute—100% free, zero API keys, zero OAuth, and backed by a lightweight 10-minute cache. What you'll build A custom =TUREPO() Google Sheets function for BCV USD , Binance P2P , Euro BCV , Colombia TRM , spread % ( brecha ) , and BCV value date ( vigencia ) . A slim CacheService pattern (91 bytes vs.",
+      "author": "Turepo",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Api"
+      ],
+      "featured": true,
+      "xpReward": 48,
+      "url": "https://dev.to/turepo/how-to-get-live-venezuela-bcv-binance-p2p-euro-colombia-trm-rates-in-google-sheets-with-4g2n",
+      "image": "/images/feed/feed-6a7a0ffc4226.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-9ef3e8e9b29e",
+      "title": "07 . Beyond One Dimension — Introduction to 2D , DP",
+      "excerpt": "So far in my Beyond Brute Force series, we have explored Climbing Stairs, Frog Jump, House Robber and several other Dynamic Programming problems Despite their difference they had one thing in common —…",
+      "body": "So far in my Beyond Brute Force series, we have explored Climbing Stairs, Frog Jump, House Robber and several other Dynamic Programming problems Despite their difference they had one thing in common — a single index was enough to describe a subproblem f ( i ) But what if one index is no longer enough? What if our next decision depends on more than just our current position? Welcome to Two-Dimensional Dynamic Programming (2D DP) From a Staircase to a Grid Remember Frog Jump? We only needed to know which stair we were standing on Now imagine standing inside a grid 0 1 2 0 [S] [ ] [ ] 1 [ ] [ ] [ ] 2 [ ] [ ] [D] If someone tells us that we are in row 1 can we determine our exact position? No!",
+      "author": "Ishika Dumeer",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": false,
+      "xpReward": 33,
+      "url": "https://dev.to/ishika_dumeer/07-beyond-one-dimension-introduction-to-2d-dp-3cpn",
+      "image": "/images/feed/feed-9ef3e8e9b29e.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-863ab85c6371",
+      "title": "6 changes coming to Android phones in 2027",
+      "excerpt": "Android and the phone manufacturers that use it are doing big things in the coming year. Here's what we're looking forward to.",
+      "body": "Android and the phone manufacturers that use it are doing big things in the coming year. Here's what we're looking forward to.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Android Phone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Harish Jonnalagadda)",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Android Phone"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/",
+      "image": "/images/feed/feed-863ab85c6371.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-c7cdb9d864d9",
+      "title": "New laws were supposed to stop spam calls, so why are you getting more of them?",
+      "excerpt": "Congress keeps passing robocall laws, yet spam calls keep climbing. Here's where enforcement falls short and what you can do to block them yourself.",
+      "body": "Congress keeps passing robocall laws, yet spam calls keep climbing. Here's where enforcement falls short and what you can do to block them yourself.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (David Engle)",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
+      "image": "/images/feed/feed-c7cdb9d864d9.png",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-6a7e94ed6928",
+      "title": "The scene that made them all STOP",
+      "excerpt": "Which Fire Emblem: Fortune's Weave scene is Jimmie Yamaguchi talking about?",
+      "body": "Which Fire Emblem: Fortune's Weave scene is Jimmie Yamaguchi talking about?\n\nThis report, published by Polygon, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Polygon using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Simone de Rochefort",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://www.polygon.com/video/the-scene-that-made-them-all-stop/",
+      "image": "/images/feed/feed-6a7e94ed6928.png",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-6889bb72645b",
+      "title": "Which smart glasses have the best battery life?",
+      "excerpt": "Smart glasses battery life varies by category, not just brand. We sort audio-only, camera and display frames so their ratings can be compared fairly.",
+      "body": "Smart glasses battery life varies by category, not just brand. We sort audio-only, camera and display frames so their ratings can be compared fairly.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Yoni Yardeni)",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/",
+      "image": "/images/feed/feed-6889bb72645b.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-7b4efaac861b",
+      "title": "6 surprising things you can do with your Ring camera",
+      "excerpt": "How to use a Ring doorbell camera beyond motion alerts: Alexa routines, Quick Replies, Search Party, Snapshot Capture and Familiar Faces, explained.",
+      "body": "How to use a Ring doorbell camera beyond motion alerts: Alexa routines, Quick Replies, Search Party, Snapshot Capture and Familiar Faces, explained.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (David Engle)",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 51,
+      "url": "https://www.engadget.com/2352426/ring-camera-surprising-uses/",
+      "image": "/images/feed/feed-7b4efaac861b.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-a37f4f4c4197",
+      "title": "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
+      "excerpt": "Visai Games reveals how its latest game, the perspective-shifting Veera, was born from a love of Captain Toad and Indian history.",
+      "body": "“Before Venba , me and the art director, Sam, were trying to make big action-adventure games, Visai Games creative director Abhi told Polygon in an interview following The Game Awards. “So, for people outside, it's a shift from Venba , but Venba was a shift for us .”",
+      "author": "Giovanni Colantonio",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Game"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://www.polygon.com/veera-visai-games-interview/",
+      "image": "/images/feed/feed-a37f4f4c4197.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-1f358352acf7",
+      "title": "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score",
+      "excerpt": "Joe and Anthony Russo returned to the MCU with 'Avengers: Doomsday'. And they're not worried about the film's low RT score.",
+      "body": "Avengers: Doomsday has had quite the time at the cinema. With the film breaking box office records during its debut, the critical response to the latest Avengers movie has been the lowest in Marvel Cinematic Universe history. With a lot of moving factors as to why it didn't work, the lack of praise for Doomsday doesn't seem to be phasing Joe Russo and his brother Anthony Russo, who returned to the MCU after the success of Avengers: Endgame . Doomsday , which was written by frequent Marvel scribe Stephen McFeely and Michael Waldron, released on December 18.",
+      "author": "Rachel Leishman",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.polygon.com/avengers-doomsday-director-low-critic-score-response/",
+      "image": "/images/feed/feed-1f358352acf7.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-6a4d64d353d1",
+      "title": "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents",
+      "excerpt": "The director behind the most terrifying episodes in sci-fi history explains the evil behind its most diabolical enemy.",
+      "body": "Ask a Doctor Who fan what their favorite scary episode is, and you’re guaranteed at least half will pick “Blink” or perhaps “Midnight.” They’re not bad episodes by any means, and they’re certainly terrifying, but as someone who grew up in a very religious family, only one episode kept me up at night with nightmares",
+      "author": "Aimee Hart",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://www.polygon.com/doctor-who-satan-pit-beast-james-strong-interview/",
+      "image": "/images/feed/feed-6a4d64d353d1.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-7fd5c97b6390",
+      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+      "excerpt": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+      "body": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Julian Chokkattu",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Iphone"
+      ],
+      "featured": false,
       "xpReward": 49,
-      "url": "https://dev.to/ayazahmedwpdroid/shopify-launch-checklist-what-to-check-before-you-open-your-store-3l37",
-      "image": "/images/feed/feed-1999a9830853.webp",
-      "source": "Dev.to",
+      "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+      "image": "/images/feed/feed-7fd5c97b6390.jpg",
+      "source": "Wired",
+      "isLive": true
+    },
+    {
+      "id": "feed-853743369785",
+      "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+      "excerpt": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
+      "body": "Don't miss the moon shining close to Jupiter on the evening of Dec. 26 through Dec.27, as the bright star Regulus and Mars line up, creating a gorgeous naked-eye display. The 84%-lit moon will shine low in the eastern sky around 10 p.m. local time for viewers in the U.S. as Jupiter appears less than 10 degrees to its lower left. The pair will appear increasingly close together as dawn approaches on Dec. 27, with the blue-white twinkle of Regulus in the constellation Leo shining nearby. Mars will be visible low on the eastern horizon, but will steadily rise to follow the waning moon as it treads a lazy arc through the winter sky over the course of the night. You can discover the local rise times for planets along with the moon and sun using In-The-Sky's night sky tracker .",
+      "author": " Anthony Wood ",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+      "image": "/images/feed/feed-853743369785.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-8c67e341bb59",
+      "title": "10 Classic Books That Are Page-Turners From Start to Finish",
+      "excerpt": "Classic books like Rebecca by Daphne du Maurier and The Hobbit by J.R.R Tolkien are still page-turners from start to finish.",
+      "body": "We've all been assigned an old book in English class that failed to captivate our attention, or even keep us awake. With modern media prioritizing fast-paced, high-energy stories, sometimes the classic novels of yesteryear just feel a little too slow. These books are a different story (literally).",
+      "author": "Toby Arguello",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://www.polygon.com/classic-books-page-turners-start-to-finish/",
+      "image": "/images/feed/feed-8c67e341bb59.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-b4ffcb9d1b3a",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "excerpt": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "body": "Level up your AI interactions, even if you’re not on a paid Gemini plan.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "David Nield",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Gemini"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "image": "/images/feed/feed-b4ffcb9d1b3a.jpg",
+      "source": "Wired",
+      "isLive": true
+    },
+    {
+      "id": "feed-bf92353f4404",
+      "title": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
+      "excerpt": "Saves you a lot of the guesswork and time.",
+      "body": "✦ TL;DR Nice Catch, a Good Lock module for Galaxy phones, logs background events to reveal which app is behind odd vibrations or screen wake-ups. It only records after being switched on, so past problems can&#039;t be traced, and logs are deleted after seven days. It names the culprit app but offers no fix, and it can&#039;t diagnose hardware faults. Your Android phone usually behaves in a predictable way. A new notification arrives, and it vibrates, makes a sound, or wakes the screen. Sometimes, though, it can vibrate or make a sound even when there’s nothing on the screen, or wake the screen every few minutes for no reason. Unfortunately, Android doesn’t natively let you check what triggers such strange behavior.",
+      "author": "Yash Wate",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078/",
+      "image": "/images/feed/feed-bf92353f4404.jpg",
+      "source": "Android Authority",
+      "isLive": true
+    },
+    {
+      "id": "feed-617a7104c577",
+      "title": "Brandon Sanderson’s 10 Best Books, Ranked",
+      "excerpt": "From sprawling Cosmere epics to high-flying young adult sci-fi, here are the highest-rated Brandon Sanderson novels according to Goodreads readers.",
+      "body": "Brandon Sanderson has become one of modern fantasy's most beloved authors, building an enormous readership through sprawling series like Mistborn and The Stormlight Archive . Since debuting with Elantris in 2005, he's earned a reputation for meticulous plots that culminate with dramatic twists and emotional payoffs. His characters make his stories so enduring. Sanderson often weaves together multiple storylines with different protagonists grappling with themes including sacrifice, redemption, duty, and finding purpose in an unforgiving world.",
+      "author": "Ryan Epps",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.polygon.com/brandon-sanderson-best-books-ranked-goodreads/",
+      "image": "/images/feed/feed-617a7104c577.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-36e20c52ed96",
+      "title": "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
+      "excerpt": "Who is Rune King Thor? Marvel Comics’ most powerful version of Thor could offer clues to his future in Avengers: Secret Wars.",
+      "body": "A time-honored pastime among comic book fans is \"battle-boarding,\" also known in some circles as a \"let's you and him fight\" conversation. It's a fun but pointless argument about whether one character could defeat another. Sure, every comic book fight ultimately depends on what the writer wants to happen , but sometimes dudes just want to bash their action figures together.",
+      "author": "Thomas Hindmarch",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
+      "image": "/images/feed/feed-36e20c52ed96.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-1c070819cdf9",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers…",
+      "body": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Breach"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "image": "/images/feed/feed-1c070819cdf9.jpg",
+      "source": "The Hacker News",
       "isLive": true
     },
     {
@@ -89,68 +450,11 @@
       "tags": [
         "Cybersecurity"
       ],
-      "featured": true,
-      "xpReward": 50,
+      "featured": false,
+      "xpReward": 52,
       "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
       "image": "/images/feed/feed-cca98724b1e5.png",
       "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-82248b43214d",
-      "title": "How I Cut My Claude Code Token Spend by 60% (3 Fixes That Actually Work)",
-      "excerpt": "If you use Claude Code daily, you've probably watched your usage limits vanish or your API bill spike after a single debugging session. Most of the time, it’s not because Claude Code is expensive. It’…",
-      "body": "If you use Claude Code daily, you've probably watched your usage limits vanish or your API bill spike after a single debugging session. Most of the time, it’s not because Claude Code is expensive. It’s because of silent context bloat—things running in the background that resend thousands of tokens on every single prompt. Here are the 3 fixes that cut my token burn by over 60% without slowing down my workflow. 1. Stop letting CLAUDE.md grow into a novel Every time you start a session or send a message, Claude reads your CLAUDE.md file. I’ve seen repos with 600+ lines of outdated architecture notes, coding style guides, and old logs sitting inside it. The fix: Keep CLAUDE.md under 200 lines.",
-      "author": "Mike Written | AI Trends 24",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 42,
-      "url": "https://dev.to/aitrends24/how-i-cut-my-claude-code-token-spend-by-60-3-fixes-that-actually-work-16jc",
-      "image": "/images/feed/feed-82248b43214d.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-fb4c6144b3f6",
-      "title": "Why exported AI slides are hard to edit — and what a browser can actually recover",
-      "excerpt": "Disclosure: This article was drafted with AI assistance and reviewed against the public architecture documentation of an independent browser tool I maintain. No performance numbers, user counts, or re…",
-      "body": "Disclosure: This article was drafted with AI assistance and reviewed against the public architecture documentation of an independent browser tool I maintain. No performance numbers, user counts, or revenue figures are reported here. When a slide generator produces a deck, the export often looks finished: consistent typography, clean diagrams, balanced margins. Then you try to change one date, and the entire slide selects as a single image. That is not a PowerPoint bug. It is a consequence of how image-based slide exports are built, and it determines what any downstream editor can realistically restore.",
-      "author": "天亦",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://dev.to/nmktsicdvpgl/why-exported-ai-slides-are-hard-to-edit-and-what-a-browser-can-actually-recover-3ef2",
-      "image": "/images/feed/feed-fb4c6144b3f6.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-49fb4705f7b1",
-      "title": "How We Caught a Latent Rust l10n Panic in Agent HUD v0.7.21 and Fixed Cyrillic Shortcuts in 37K★ trycua/cua (PR #10369)",
-      "excerpt": "While adapting two popular Rust open-source AI agent tools for Russian Windows setups — the desktop session monitor Agent HUD (~2K ★, Tauri 2 + Rust + React) and the GUI automation driver Cua Driver (…",
-      "body": "While adapting two popular Rust open-source AI agent tools for Russian Windows setups — the desktop session monitor Agent HUD (~2K ★, Tauri 2 + Rust + React) and the GUI automation driver Cua Driver (37K+ ★) — what looked like routine localization work turned up two real system-level bugs in the Rust layer. Both fixes are now merged into upstream main . Here is the exact technical postmortem with code and takeaways for anyone building Rust/Tauri or Win32 automation tools for international users. Case 1: Catching a Latent Rust Index-Out-of-Bounds Panic in agent-hud-l10n (Agent HUD v0.7.21) Agent HUD tracks quotas, burn rates, and live sessions across 29 AI coding agents (Claude Code, Codex CLI, Cursor, Antigravity, DeepSeek Harness, OpenCode, etc.).",
-      "author": "modelseed",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://dev.to/modelseed/how-we-caught-a-latent-rust-l10n-panic-in-agent-hud-v0721-and-fixed-cyrillic-shortcuts-in-37k-kgj",
-      "image": "/images/feed/feed-49fb4705f7b1.webp",
-      "source": "Dev.to",
       "isLive": true
     },
     {
@@ -166,7 +470,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 48,
+      "xpReward": 33,
       "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
       "image": "/images/feed/feed-ac67e9d80f4b.jpg",
       "source": "NASA Breaking News",
@@ -186,7 +490,7 @@
         "Ev"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 48,
       "url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
       "image": "/images/feed/feed-42c4a6b4d9c2.webp",
       "source": "CleanTechnica",
@@ -205,7 +509,7 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 51,
+      "xpReward": 33,
       "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
       "image": "/images/feed/feed-44482e30193e.jpg",
       "source": "9to5Mac",
@@ -224,143 +528,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 42,
+      "xpReward": 46,
       "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
       "image": "/images/feed/feed-ca4f5470b258.jpg",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-e1409608b78b",
-      "title": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
-      "excerpt": "Watch Bruce Willis and Milla Jovovich in The Fifth Element free on Tubi before the 1997 sci-fi adventure leaves.",
-      "body": "Some science fiction imagines the future as cold, gray, and very serious. Then there’s the kind with flying cars, neon-orange hair, a blue-skinned opera singer, and Bruce Willis trying to hang on to his cab while the universe hangs in the balance. Nearly 30 years after it hit theaters, this gloriously strange space adventure remains hard to mistake for anything else, but your chance to watch it for free is running out.",
-      "author": "Sam Hill",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
-      "image": "/images/feed/feed-e1409608b78b.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-6b5b2a50dfa3",
-      "title": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
-      "excerpt": "Busy schedule with no time to game? These eight open-world RPGs fit into short sessions, one quest or shrine at a time.",
-      "body": "Raise your hand if this has ever happened to you: A friend texts you a screenshot of a map with 400 icons on it and the message “you’re going to love this game.” You’re excited — the map is detailed, the game looks great, and you do love it…for about 10 seconds. Until you check your calendar and remember that you’ve got a dentist appointment, three work deadlines, and a birthday dinner to prepare for, so that map is going to have to stay unexplored for a minute. (My hand is raised.)",
-      "author": "Rebecca Corgan",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://www.polygon.com/low-commitment-open-world-rpgs/",
-      "image": "/images/feed/feed-6b5b2a50dfa3.png",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-1d0f2507406e",
-      "title": "6 Upcoming Steam Games to Wishlist After Christmas",
-      "excerpt": "Now that your holiday shopping is done, it's time to window shop for upcoming Steam games that you can add to your wishlist today.",
-      "body": "We’re a few weeks removed from The Game Awards , which means that we’ve had plenty of time to digest all the biggest announcements from the awards show. We’re heading into 2027 hungry for The Witcher 4 , Star Wars: Knights of the Old Republic Remake , Resident Evil Veronica , and more. But the more time passes, the easier it is for some of the smaller announcements from a crowded week to get lost in the shuffle.",
-      "author": "Giovanni Colantonio",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://www.polygon.com/wishlister-dec-25/",
-      "image": "/images/feed/feed-1d0f2507406e.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-dda097cf4000",
-      "title": "The 25 Best Switch 2 Games",
-      "excerpt": "The best Nintendo Switch 2 games include Zelda: Ocarina of Time, Fire Emblem: Fortune's Weave, and plenty more.",
-      "body": "That's in addition to stellar third-party support, with almost unanimous buy-in from indies and several big publishers going all-in on porting their biggest titles to Switch 2 — notably Square Enix, with the Final Fantasy 7 series, and Capcom, with Resident Evil, Onimusha, Pragmata , and more coming.",
-      "author": "Oli Welsh",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://www.polygon.com/best-switch-2-games-december-2026/",
-      "image": "/images/feed/feed-dda097cf4000.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-3f0612bdf1a7",
-      "title": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
-      "excerpt": "Keanu Reeves will officially star in an animated John Wick prequel movie from creator Chad Stahelski. John Wick 5 is also in development.",
-      "body": "Though John Wick seemingly met his end in John Wick: Chapter 4 , actor Keanu Reeves isn't done with his stylish assassin character just yet. A fifth John Wick live-action movie is reportedly in development, and director Chad Stahelski is also working on an animated prequel film . Now, Reeves is officially confirmed to return for the latter.",
-      "author": "Austin Manchester",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
-      "image": "/images/feed/feed-3f0612bdf1a7.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-04259e75b470",
-      "title": "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age",
-      "excerpt": "Dragon Age might not ever get a new entry, but you can fill the void soon with these four exciting upcoming fantasy RPGs.",
-      "body": "The fire’s burning low. The road ahead looks grim. The companion who has spent half your journey needling you clearly has something on their mind, and you’re one or two correct dialogue choices away from getting them to spill. You pick a reply. You feel it land. Then somebody makes a joke about cheese, and the tension breaks.",
-      "author": "Rebecca Corgan",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://www.polygon.com/dragon-age-alternatives-2027-rpgs/",
-      "image": "/images/feed/feed-04259e75b470.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-952297661f3b",
-      "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
-      "excerpt": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company…",
-      "body": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company also confirms plans to fully roll out support — making the disappearance just a blip. more…",
-      "author": "Zac Hall",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
-      "image": "/images/feed/feed-952297661f3b.jpg",
-      "source": "9to5Mac",
       "isLive": true
     },
     {
@@ -376,67 +547,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 51,
       "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
       "image": "/images/feed/feed-eebd3e4ceaf5.png",
       "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-639c497306cb",
-      "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)",
-      "excerpt": "In this week's streaming column, we have the new Nicolas Winding Refn, Quentin Tarantino's new story, and more.",
-      "body": "Happy weekend! It’s a hard time for movie fans who are not interested in Avengers: Doomsday and Dune: Part Three . Be sure to read our coverage of some of our theories and what we can expect for Avengers: Secret Wars , scheduled to come out in theaters next December.",
-      "author": "Maria Loreto",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/her-private-hell-1.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-268368065c8c",
-      "title": "Your next set of power tools may include Bluetooth — here's why",
-      "excerpt": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.",
-      "body": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Thomas Godwin)",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
-      "image": "/images/feed/feed-268368065c8c.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-84cdf85efc9e",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "enraged_camel",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Anthropic"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "image": "/images/topics/topic-ai-ml.png",
-      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -452,7 +566,7 @@
         "Astronaut"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 35,
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "image": "/images/topics/topic-space.png",
       "source": "Hacker News",
@@ -471,29 +585,10 @@
         "Firewall"
       ],
       "featured": false,
-      "xpReward": 54,
+      "xpReward": 31,
       "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "image": "/images/feed/feed-85ef2fcf0e58.jpg",
       "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-9937eb7d2d43",
-      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
-      "excerpt": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
-      "body": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Filipe Espósito)",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
-      "image": "/images/feed/feed-9937eb7d2d43.jpg",
-      "source": "Engadget",
       "isLive": true
     },
     {
@@ -510,7 +605,7 @@
         "Hacker"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 49,
       "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
       "image": "/images/feed/feed-72d25f67027f.jpg",
       "source": "The Hacker News",
@@ -529,7 +624,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 48,
       "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
       "image": "/images/feed/feed-38d3298b0457.jpg",
       "source": "Space.com",
@@ -548,7 +643,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 49,
       "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
       "image": "/images/feed/feed-0c21d396a2e7.jpg",
       "source": "Space.com",
@@ -568,7 +663,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 37,
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
       "image": "/images/feed/feed-e8045faae1bf.jpg",
       "source": "Space.com",
@@ -587,7 +682,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 46,
+      "xpReward": 43,
       "url": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger",
       "image": "/images/feed/feed-8365d4ae89d1.jpg",
       "source": "Space.com",
@@ -606,48 +701,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 51,
+      "xpReward": 46,
       "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "image": "/images/feed/feed-bfae15680a52.jpg",
       "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-4cc5582fb9c1",
-      "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
-      "excerpt": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
-      "body": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer from their perch high above Earth. \"We are actually replicating two of some of my favorite Christmas traditions up here on the ISS,\" NASA astronaut Jessica Watkins (also known as \"Watty\") said in a Christmas video message from the station. \"One is decorating the tree, as you can see here. We've got a lovely decorated tree, even with a couple of ornaments from home.\" The second tradition: hanging stockings by the \"fireplace\" with care. But on the ISS, the fireplace is an iPad with a yule log video playing on screen. Canadian Space Agency astronaut Joshua Kutryk shares thoughts on his first Christmas in space on the International Space Station.",
-      "author": " Tariq Malik ",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Astronaut"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video",
-      "image": "/images/feed/feed-4cc5582fb9c1.png",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-f375c28c2852",
-      "title": "Common reasons your iPhone battery can drain while charging",
-      "excerpt": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
-      "body": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Filipe Espósito)",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Iphone"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
-      "image": "/images/feed/feed-f375c28c2852.jpg",
-      "source": "Engadget",
       "isLive": true
     },
     {
@@ -663,29 +720,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 40,
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "image": "/images/feed/feed-ac4ccf6bfcc9.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-eb9ca1ef970c",
-      "title": "What’s new with the Carv digital ski coach and how it’s making me better",
-      "excerpt": "I’ve been using Carv, the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with f…",
-      "body": "I’ve been using Carv, the digital ski coach with this season’s new Stelvio update, for over 30 days on the mountain. Here’s how I’ve used it to improve my skiing, boost my fun, and connect more with f — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Michael Potuck",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
-      "image": "/images/feed/feed-eb9ca1ef970c.jpg",
-      "source": "9to5Mac",
       "isLive": true
     },
     {
@@ -701,48 +739,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 45,
       "url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
       "image": "/images/feed/feed-85ba71f4c8fd.jpg",
       "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-f1b2d18efe14",
-      "title": "5 ways Apple's accessibility features have updated with iOS 27",
-      "excerpt": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it.",
-      "body": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Jonny Evans)",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
-      "image": "/images/feed/feed-f1b2d18efe14.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-f327cc72103c",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in…",
-      "body": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "image": "/images/feed/feed-f327cc72103c.jpg",
-      "source": "The Hacker News",
       "isLive": true
     },
     {
@@ -758,7 +758,7 @@
         "Tesla"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 50,
       "url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
       "image": "/images/feed/feed-394c4453aec9.jpg",
       "source": "CleanTechnica",
@@ -796,7 +796,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 36,
+      "xpReward": 45,
       "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
       "image": "/images/feed/feed-216d63712f07.jpg",
       "source": "Electrek",
@@ -815,7 +815,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 50,
       "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
       "image": "/images/feed/feed-eeecd2e7cfd5.jpg",
       "source": "Electrek",
@@ -835,7 +835,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 54,
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
       "source": "TechCrunch",
@@ -875,7 +875,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 36,
       "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
       "image": "/images/feed/feed-1d14fbd69238.jpg",
       "source": "Android Authority",
@@ -894,7 +894,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 42,
+      "xpReward": 53,
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "image": "/images/feed/feed-08c83fbb6053.jpg",
       "source": "Wired",
@@ -913,7 +913,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 48,
+      "xpReward": 49,
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "image": "/images/feed/feed-77d701e99377.png",
       "source": "OpenAI Blog",
@@ -932,7 +932,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 35,
       "url": "https://openai.com/index/animating-worlds",
       "image": "/images/feed/feed-b8db9f7af6da.jpg",
       "source": "OpenAI Blog",
@@ -940,16 +940,16 @@
     }
   ],
   "breakingNews": [
-    "DEV.TO: One URL, Two TTLs: Why One CDN Edge Hits While Another Misses",
-    "DEV.TO: Migrating a Neosync policy? Check what happens to phone numbers",
-    "DEV.TO: Forward Deployed Engineer: Jobs, Salary, Skills and How to Become One",
-    "DEV.TO: Shopify launch checklist: what to check before you open your store",
-    "THE HACKER NEWS: WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-    "DEV.TO: How I Cut My Claude Code Token Spend by 60% (3 Fixes That Actually Work)",
-    "DEV.TO: Why exported AI slides are hard to edit — and what a browser can actually recover",
-    "DEV.TO: How We Caught a Latent Rust l10n Panic in Agent HUD v0.7.21 and Fixed Cyrillic Shortcuts in 37K★ trycua/cua (PR #10369)",
-    "NASA BREAKING NEWS: APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-    "CLEANTECHNICA: Japan-China Automotive Venture Sets EV Kei Car for 2027 launch"
+    "DEV.TO: Searching 43,692 Collections Without a Search Server: Index Design Lessons From a Static Directory",
+    "DEV.TO: Building a mock AI mentor in React",
+    "DEV.TO: 81 İl 2025/9903 Yatırım Teşvik Verisini Açık Veri (CSV/JSON) ve Web Hesaplayıcıya Nasıl Dönüştürdük?",
+    "DEV.TO: How to Validate XML Inventory Feeds in Python Without Losing Leading Zeros",
+    "DEV.TO: Marcelo Alberto Futerman: cómo usar una IA para revisar los permisos y la privacidad de las aplicaciones del celular",
+    "DEV.TO: How to Get Live Venezuela BCV, Binance P2P, Euro & Colombia TRM Rates in Google Sheets with =TUREPO() (Free, Zero API Key)",
+    "DEV.TO: 07 . Beyond One Dimension — Introduction to 2D , DP",
+    "ENGADGET: 6 changes coming to Android phones in 2027",
+    "ENGADGET: New laws were supposed to stop spam calls, so why are you getting more of them?",
+    "POLYGON: The scene that made them all STOP"
   ],
   "sectionVideos": {}
 }
