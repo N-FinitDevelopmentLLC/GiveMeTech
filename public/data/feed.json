@@ -1,6 +1,329 @@
 {
-  "fetchedAt": "2026-12-26T22:32:02.813Z",
+  "fetchedAt": "2026-12-27T02:05:35.486Z",
   "articles": [
+    {
+      "id": "feed-51164c811293",
+      "title": "Cara Mengatasi VPS Linux Penuh Akibat Log Docker",
+      "excerpt": "Note Ringkasan Cepat Disk VPS penuh akibat Docker biasanya disebabkan oleh file log JSON yang tidak terbatas ukurannya. Solusinya adalah melakukan truncate file log secara aman dan mengonfigurasi 'log…",
+      "body": "Note Ringkasan Cepat Disk VPS penuh akibat Docker biasanya disebabkan oleh file log JSON yang tidak terbatas ukurannya. Solusinya adalah melakukan truncate file log secara aman dan mengonfigurasi 'log-opts' pada daemon Docker untuk membatasi ukuran file log secara otomatis di masa depan. Gejala error yang paling sering membuat panik developer saat mengelola server produksi adalah munculnya pesan sistem No space left on device atau layanan aplikasi tiba-tiba tumbang tanpa peringatan. Ketika diperiksa menggunakan terminal VPS Linux, layanan container Docker mendadak berhenti merespons karena partisi disk /var/lib/docker terkuras habis oleh file log JSON yang membengkak tanpa kendali.",
+      "author": "Ubaidillah (UDevArt)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 44,
+      "url": "https://dev.to/udevart/cara-mengatasi-vps-linux-penuh-akibat-log-docker-55p0",
+      "image": "/images/feed/feed-51164c811293.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-94de0a18e1ba",
+      "title": "Agent vs Automation Governance: Why Enterprises Are Solving the Wrong Problem",
+      "excerpt": "Enterprise teams tell themselves they’re deploying autonomous AI agents. In reality, according to Deloitte’s research on enterprise AI trends, a significant share of what gets marketed as “agentic AI”…",
+      "body": "Enterprise teams tell themselves they’re deploying autonomous AI agents. In reality, according to Deloitte’s research on enterprise AI trends, a significant share of what gets marketed as “agentic AI” is legacy automation wearing a conversational interface—and that distinction means the agent vs automation governance problem is not what most teams think it is. Google’s Gemini Enterprise Agent Platform ships with cryptographic agent identity baked into the architecture, yet 86% to 89% of agentic AI pilots never reach production, with governance breakdowns cited as the primary cause. The crisis isn’t the tooling. It’s that enterprises are governing the wrong thing entirely. Table of Contents What Are You Actually Building: Agent or Automation?",
+      "author": "MeTechTech",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 48,
+      "url": "https://dev.to/metechtech/agent-vs-automation-governance-why-enterprises-are-solving-the-wrong-problem-1e1e",
+      "image": "/images/feed/feed-94de0a18e1ba.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-fe3055d15c3a",
+      "title": "Vybase Authentication: Zero-Setup Google Sign-In, WhatsApp OTP, SMS OTP, and Passkeys",
+      "excerpt": "Authentication is often the first integration that delays a launch. You need a Google consent screen, an SMS provider, redirect URLs, session handling, and rules that stop one user from reading anothe…",
+      "body": "Authentication is often the first integration that delays a launch. You need a Google consent screen, an SMS provider, redirect URLs, session handling, and rules that stop one user from reading another user's data. Vybase Auth puts those pieces in the same project as your database and storage. This guide covers Zero-Setup Google Sign-In, WhatsApp OTP, and SMS OTP first, then email passwords, passkeys, signing in with a Zyvraon Terminals Pvt Ltd account, and the security controls around them. Zero-Setup Google Sign-In Enable Google under your project's sign-in methods and call the SDK. Vybase's shared Google app handles the OAuth flow, so you do not need to create a Google Cloud project or copy a client secret.",
+      "author": "Vybase",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 32,
+      "url": "https://dev.to/vybase/vybase-authentication-zero-setup-google-sign-in-whatsapp-otp-sms-otp-and-passkeys-na5",
+      "image": "/images/feed/feed-fe3055d15c3a.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-1914737545e5",
+      "title": "Using an OpenAI-compatible AI gateway: Python setup and token costs",
+      "excerpt": "A single OpenAI-compatible client can make it easier to switch between model endpoints. The details still matter: the base URL, model ID, token accounting and the trust boundary all need to be explici…",
+      "body": "A single OpenAI-compatible client can make it easier to switch between model endpoints. The details still matter: the base URL, model ID, token accounting and the trust boundary all need to be explicit. This example uses Cheap AI, the API gateway we operate. It is a paid, pay-as-you-go service. Its site describes the models it serves as alternatives with similar capabilities to the named model families. Check the model details before sending production data. Configure the client Install the Python SDK in a virtual environment: python -m pip install openai export CHEAPAI_KEY = \"your-api-key\" export CHEAPAI_MODEL = \"model-id-from-the-pricing-page\" Keep the key in an environment variable or secret manager. Do not commit it to your repository.",
+      "author": "Cheap AI",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Python"
+      ],
+      "featured": true,
+      "xpReward": 38,
+      "url": "https://dev.to/cheapai_store/using-an-openai-compatible-ai-gateway-python-setup-and-token-costs-6gg",
+      "image": "/images/feed/feed-1914737545e5.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-4d95781af94b",
+      "title": "Testing an Approval-First AI Agent Workflow: Lessons From HeyMint and Claude Code Skills",
+      "excerpt": "AI-assisted disclosure: this article was drafted with AI assistance and reviewed by a human before publishing. An agent with desktop access is only useful if you can trust its failure modes. HeyMint,…",
+      "body": "AI-assisted disclosure: this article was drafted with AI assistance and reviewed by a human before publishing. Why approval-first matters An agent with desktop access is only useful if you can trust its failure modes. HeyMint, a free open-source voice agent that lives in the MacBook notch with 100+ desktop tools, makes one design choice I wish every agent copied: it pauses for approval before risky actions. The agent proposes, you dispose. A practical test workflow Start in a sandbox folder with copies, never originals. Give one narrow task, for example renaming screenshots by date. Read every approval prompt literally. If a step deletes, sends, or overwrites, stop and inspect. Check data flow: is it open source, what leaves the machine, and do you bring your own API keys?",
+      "author": "AI Tools Daily",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 53,
+      "url": "https://dev.to/aitoolsdaily/testing-an-approval-first-ai-agent-workflow-lessons-from-heymint-and-claude-code-skills-397g",
+      "image": "/images/feed/feed-4d95781af94b.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-7e09d9e933f2",
+      "title": "We're growing 8% a month — why is the bank account empty? A 12-month cash flow forecast in one HTML file",
+      "excerpt": "\"We're growing 8% a month — why is the bank account empty?\" I put that question into a calculator this week. CashflowCalc is one of 120 free, browser-only tools I've been building at AllCalc — single…",
+      "body": "\"We're growing 8% a month — why is the bank account empty?\" I put that question into a calculator this week. CashflowCalc is one of 120 free, browser-only tools I've been building at AllCalc — single HTML files, no backend, no signup, no cookies, $0 spent. This one forecasts 12 months of closing cash from six inputs: opening cash, monthly revenue, growth, COGS, fixed costs, and the three delay numbers that actually move cash — DSO, DPO and DIO. Here is the preset the page opens with, the whole 12-month table, and why a growing business can hit zero in month 5.",
+      "author": "서정규",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 31,
+      "url": "https://dev.to/allcalc/were-growing-8-a-month-why-is-the-bank-account-empty-a-12-month-cash-flow-forecast-in-one-html-5dl9",
+      "image": "/images/feed/feed-7e09d9e933f2.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-a01d85e614bd",
+      "title": "Vybase Postgres: SQL, Realtime Data, Offline Sync, and Branches",
+      "excerpt": "Most apps need two kinds of data storage. A booking system wants relational tables, foreign keys, and constraints. A user activity feed or a flexible settings object is often easier as a JSON document…",
+      "body": "Most apps need two kinds of data storage. A booking system wants relational tables, foreign keys, and constraints. A user activity feed or a flexible settings object is often easier as a JSON document. Vybase gives each project both, on PostgreSQL, and adds realtime updates, offline sync, and branches for testing changes. This article builds a small task app and shows when to use each part. Two data models in one project Document collections SQL database SDK entry point zyv.db.from(\"todos\") zyv.sql.from(\"todos\") Structure JSON documents, optional field types Postgres tables, columns, constraints, views, indexes Best for Feeds, profiles, nested content, offline-first mobile data Orders, inventory, bookings, reporting joins Access control Collection rules Per-table rules; a table without rul…",
+      "author": "Vybase",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://dev.to/vybase/vybase-postgres-sql-realtime-data-offline-sync-and-branches-7eo",
+      "image": "/images/feed/feed-a01d85e614bd.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-0899fa694cef",
+      "title": "Don't waste your money by making the wrong PC upgrades",
+      "excerpt": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.",
+      "body": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Roger Fingas)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+      "image": "/images/feed/feed-0899fa694cef.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-bc907637c9d8",
+      "title": "11 Ways Star Wars Proved It’s Far From Dead in 2026",
+      "excerpt": "Star Wars may not be the juggernaut it used to be, but as 2026 proves, Lucasfilm is still capable of delivering wins for a galaxy far, far away.",
+      "body": "Next year marks the 50th anniversary of George Lucas’s Star Wars , a film that kicked off a multimedia franchise that has captivated fans ever since. Star Wars in 2026 is in a very different place than it was in 1977. Instead of following the tales of Luke Skywalker, Leia Organa, and Han Solo, a vast array of other characters has taken center stage, with new additions (such as Biddy Blas, scrib doon ) and old favorites bringing fans in for even more Star Wars adventures throughout the year.",
+      "author": "Aimee Hart",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/",
+      "image": "/images/feed/feed-bc907637c9d8.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-e4b70be146f4",
+      "title": "How to block apps from using mobile data on your Android phone",
+      "excerpt": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
+      "body": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Android Phone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Nimrod Aldea)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Android Phone"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+      "image": "/images/feed/feed-e4b70be146f4.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-576c1ab9886d",
+      "title": "Stop using your cheap smart plugs — they could be a security risk",
+      "excerpt": "Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check.",
+      "body": "Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Jonny Evans)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+      "image": "/images/feed/feed-576c1ab9886d.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-a2decade4ad5",
+      "title": "10 devices that can be powered by an Ethernet cable",
+      "excerpt": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.",
+      "body": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Courtney Holt)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+      "image": "/images/feed/feed-a2decade4ad5.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-ff75f9bc298f",
+      "title": "Is it safe to leave LED lights on 24/7?",
+      "excerpt": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.",
+      "body": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Nimrod Aldea)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
+      "image": "/images/feed/feed-ff75f9bc298f.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-762447ff32ac",
+      "title": "The QR code iPhone and Android feature most people probably overlook",
+      "excerpt": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.",
+      "body": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Filipe Espósito)",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Iphone"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
+      "image": "/images/feed/feed-762447ff32ac.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-975ee8b69f65",
+      "title": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
+      "excerpt": "Nicolas Cage has plenty of movies that deserved better. And one has found streaming success on Netflix.",
+      "body": "Nicolas Cage is one of the biggest stars working today. It helps that he has an impressive list of IMDb credits to back him up. But not all of his movies are hits. At least when they're released. There are quite a few Cage movies that have fans questioning his choices and wondering what Cage is up to in the film. One such film is a 2023 release that has since found streaming success on Netflix, taking the number 10 spot and seemingly climbing.",
+      "author": "Rachel Leishman",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
+      "image": "/images/feed/feed-975ee8b69f65.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-d4b959dab9f6",
+      "title": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
+      "excerpt": "Dr. David Ochoa, a Pokémon collector and dental hygienist out of central Mexico, has introduced an unusual new payment plan to his clinic",
+      "body": "Dr. David Ochoa, a Pokémon collector and dental hygienist out of central Mexico, has introduced an unusual new payment plan to his clinic\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Zack Kotzer",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
+      "image": "/images/feed/feed-d4b959dab9f6.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-10232b154048",
+      "title": "12 Months Of Climate Stories For You To Savor",
+      "excerpt": "As 2026 comes to a close, it would be easy to dismiss climate stories due to the stormy, fierce political climate in the United States. Yet, even though it was often interrupted, climate progress beca…",
+      "body": "As 2026 comes to a close, it would be easy to dismiss climate stories due to the stormy, fierce political climate in the United States. Yet, even though it was often interrupted, climate progress became much more evident as the year progressed. Here are a dozen climate stories that may ... [continued] The post 12 Months Of Climate Stories For You To Savor appeared first on CleanTechnica .",
+      "author": "Carolyn Fortuna",
+      "date": "2026-12-26",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 33,
+      "url": "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor/",
+      "image": "/images/feed/feed-10232b154048.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
     {
       "id": "feed-af8e95ef8303",
       "title": "3 things to consider when buying a new Samsung phone",
@@ -13,7 +336,7 @@
       "tags": [
         "Gadgets"
       ],
-      "featured": true,
+      "featured": false,
       "xpReward": 44,
       "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
       "image": "/images/feed/feed-af8e95ef8303.jpg",
@@ -21,155 +344,22 @@
       "isLive": true
     },
     {
-      "id": "feed-13bf392e9c90",
-      "title": "How to measure LLM inference performance per dollar, with code",
-      "excerpt": "every popular open-weight model is sold by a bunch of inference providers, and each one has its own price list and its own speed. so the obvious question is who gives you the most performance per doll…",
-      "body": "every popular open-weight model is sold by a bunch of inference providers, and each one has its own price list and its own speed. so the obvious question is who gives you the most performance per dollar. the answer depends on your workload, and on how much you'd pay for speed. this post is a way to work it out for your own workload, in three steps: a blended price for your mix of tokens, speed per dollar, and a weight for how much speed is worth to you. the Python for all three is at the end. one disclosure first. i'm a co-founder of Wafer, an inference provider, and Wafer is one of the five providers in the worked example. the example is here to show the method, not to rank anyone. in one of its two tables Wafer is first by 7%, which is too close to act on. in the other it's third.",
-      "author": "Emilio Andere",
+      "id": "feed-0bc0d8afea1f",
+      "title": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
+      "excerpt": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
+      "body": "A new weekend brings great new savings on games, anime, and more. Today, you can save big on Metroid Prime 4: Beyond, Hyrule Warriors: Age of Imprisonment, Metroid Ravenous, Lego Batman: Legacy of the Dark Knight, The Art of Splatoon 3, Metaphor: ReFantazio, and more. Check out our top picks below for Saturday, December 26. Metroid Prime 4: Beyond for $29.99 Metroid Prime 4: Beyond is on sale for $29.99 at Target today. In our 8/10 review , we wrote, &quot;Metroid Prime 4: Beyond is an excellent, if relatively uneven, revival that reaches heights worthy of the Metroid name in its best moments.&quot; Save $10 on Metroid Ravenous Metroid Ravenous is just about one month away, but you can already save $10 off a physical copy at Amazon!",
+      "author": "Noah Hunter",
       "date": "2026-12-26",
       "readTime": "2 min",
-      "section": "software",
+      "section": "gaming",
       "tags": [
-        "Software"
+        "Gaming"
       ],
-      "featured": true,
-      "xpReward": 35,
-      "url": "https://dev.to/emilio_andere/how-to-measure-llm-inference-performance-per-dollar-with-code-462",
-      "image": "/images/feed/feed-13bf392e9c90.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-daf157f2d009",
-      "title": "Wie du ein Schulfest mit Claude in den vier Wochen davor planst, ausgehend von losen Notizen in osFoundry",
-      "excerpt": "Samstag, noch vier Wochen. Das Fest ist am 13. März, und der Plan besteht aus zehn Zeilen, die jemand nach einer Besprechung getippt hat: Beispiel: Zehn Zeilen Notizen für ein Frühlingsfest in einem e…",
-      "body": "Samstag, noch vier Wochen. Das Fest ist am 13. März, und der Plan besteht aus zehn Zeilen, die jemand nach einer Besprechung getippt hat: Beispiel: Zehn Zeilen Notizen für ein Frühlingsfest in einem einzigen Markdown-Tab Raumzeiten, ausverkaufte Nudeln vom letzten Jahr, übrige Pappbecher, eine Warnung zum Kleber. Alles davon ist wichtig, nichts davon geordnet. Checklisten fürs Schulfest sagen dir, welche Aufgaben es gibt. Dass euer Laternen-Workshop eine halbe Stunde zum Trocknen braucht, wissen sie nicht. Das steht nur in euren Notizen, also sollte Claude damit arbeiten. Das Fest, die Zeiten und die Mengen sind Beispieldaten.",
-      "author": "BBT",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
+      "featured": false,
       "xpReward": 30,
-      "url": "https://dev.to/bbt-de/wie-du-ein-schulfest-mit-claude-in-den-vier-wochen-davor-planst-ausgehend-von-losen-notizen-in-2d20",
-      "image": "/images/feed/feed-daf157f2d009.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-80b5509a7c29",
-      "title": "Built Arby — a desktop arbitrage scanner across 9 sportsbooks/prediction markets",
-      "excerpt": "Long-time lurker here — most of what I see in dev communities is DEX/CEX arbitrage, but I've been working on the same core problem (latency-sensitive cross-venue price discrepancy + automated executio…",
-      "body": "Long-time lurker here — most of what I see in dev communities is DEX/CEX arbitrage, but I've been working on the same core problem (latency-sensitive cross-venue price discrepancy + automated execution) applied to sports betting and prediction markets instead of token pairs. The product (Arby) watches odds across nine venues — SX Bet, Polymarket, Kalshi, Betfair and others — and when the combined implied probability across two venues drops below 100%, it can automatically place both legs to lock in a guaranteed spread, the same logic as triangular arbitrage, just with sportsbooks instead of exchanges.",
-      "author": "arby88",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 39,
-      "url": "https://dev.to/arby/built-arby-a-desktop-arbitrage-scanner-across-9-sportsbooksprediction-markets-1a9n",
-      "image": "/images/feed/feed-80b5509a7c29.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-b1081c87461e",
-      "title": "Client-Side Die-Cut Sticker Outlines, LINE 370x320 Packing & <100 KB WhatsApp WebP in Browser Canvas",
-      "excerpt": "Shipping a browser sticker pack exporter that passes automated validation on LINE Creators Market, WhatsApp, Telegram (@Stickers), KakaoTalk, Discord, and 300 DPI home sticker printing hits four surpr…",
-      "body": "Shipping a browser sticker pack exporter that passes automated validation on LINE Creators Market , WhatsApp , Telegram ( @Stickers ) , KakaoTalk , Discord , and 300 DPI home sticker printing hits four surprisingly tricky engineering constraints once you move off desktop Photoshop and into HTML5 &lt;canvas&gt; + JSZip. Here is the exact client-side pipeline we built for Almighty's Sticker Pack Maker ( 日本語 | 한국어 | 繁體中文 ) so every caption change, white die-cut border toggle, and platform ZIP runs 100% locally in the user's browser. 1. Fast Radial Die-Cut White Outline in Canvas 2D Dark mode is the default in WhatsApp, Telegram, Discord, and LINE. A character with dark hair or a dark jacket disappears against #111 chat bubbles without a crisp white vinyl-style border.",
-      "author": "Almighty 3D",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 52,
-      "url": "https://dev.to/almighty3d/client-side-die-cut-sticker-outlines-line-370x320-packing-100-kb-whatsapp-webp-in-browser-canvas-5ki",
-      "image": "/images/feed/feed-b1081c87461e.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-779b2404cec2",
-      "title": "Node.js: How to Delete a Tenant Custom Domain During Onboarding Safely",
-      "excerpt": "Short answer: delete the tenant domain only after your backend has resolved it to the tenant's zone and authorized the actor. Then call the documented dns.domain.delete operation with its single requi…",
-      "body": "Short answer: delete the tenant domain only after your backend has resolved it to the tenant's zone and authorized the actor. Then call the documented dns.domain.delete operation with its single required field, domain , and accept the state transition only when the response reports deleted: true and includes an id . That sequence matters for an education platform moving school mail to a new provider. A quick HTTP success can make the onboarding screen look finished while recursive resolvers still hold the old MX answer. I treat deletion as a control-plane decision and propagation as a separate handoff measurement. How do you delete a tenant custom domain during onboarding? There are three claims to prove, in order.",
-      "author": "PerNilsson3147",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 53,
-      "url": "https://dev.to/pernilsson3147/nodejs-how-to-delete-a-tenant-custom-domain-during-onboarding-safely-22li",
-      "image": "/images/feed/feed-779b2404cec2.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-4fd88dfb039a",
-      "title": "osFoundry की दो readings से कैसे पता करें कि आपकी Claude Code limit कितनी देर चलेगी",
-      "excerpt": "62% इस्तेमाल हो चुका है, reset 1 घंटे 48 मिनट में है। क्या यह ठीक है, या अब बड़े काम शुरू करना बंद कर देना चाहिए? प्रतिशत में दिखने वाली Claude Code की 5 घंटे की limit यह नहीं बताती, क्योंकि उसमें आपक…",
-      "body": "62% इस्तेमाल हो चुका है, reset 1 घंटे 48 मिनट में है। क्या यह ठीक है, या अब बड़े काम शुरू करना बंद कर देना चाहिए? प्रतिशत में दिखने वाली Claude Code की 5 घंटे की limit यह नहीं बताती, क्योंकि उसमें आपकी रफ़्तार नहीं दिखती। दो readings से वह पता चल जाती है। नीचे पूरा हिसाब है, एक pottery school की booking site पर काम वाले शुक्रवार के आँकड़ों के साथ। पहली reading: 10:29 पर 12% उदाहरण: 10:29 पर एक Claude sign-in का usage dropdown, 5 घंटे की limit का 12% और weekly limit का 76% इस्तेमाल यह तस्वीर osFoundry desktop app के header से है, जो हर Claude या Codex sign-in के लिए एक छोटी ring बनाता है। Ring पर click करने से दोनों limits और उनके reset दिखते हैं। ये आँकड़े खुद Claude Code देता है। Claude Code के अंदर /usage भी यही दो limits दिखाता है, इसलिए app के बिना भी आप यह हिसाब कर सकते हैं। Reset के…",
-      "author": "BBT",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://dev.to/bbt-hi/osfoundry-kii-do-readings-se-kaise-ptaa-kren-ki-aapkii-claude-code-limit-kitnii-der-clegii-405g",
-      "image": "/images/feed/feed-4fd88dfb039a.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-980b7d806553",
-      "title": "Generate User-Requested Illustration Bytes: Validate Returned Image Format for Gaming Support",
-      "excerpt": "Short answer: generate the player-requested artwork through the OpenAI-compatible POST /v1/images/generations endpoint, choose a currently available image-capable model, validate the returned bytes, a…",
-      "body": "Short answer: generate the player-requested artwork through the OpenAI-compatible POST /v1/images/generations endpoint, choose a currently available image-capable model, validate the returned bytes, and only then hand the object to the upload worker. Keep region, retention, and deletion decisions at the processor boundary. A game support queue can receive a perfectly plausible illustration and still pass unsafe bytes to storage. The operational choice is a hard validation boundary: catalog check, generation, decode, format checks, then a private or signed-only upload. The provider decision stays separate from the upload decision. Before, one request was followed by blind persistence.",
-      "author": "FrozenSigh2853916",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://dev.to/frozensigh2853916/generate-user-requested-illustration-bytes-validate-returned-image-format-for-gaming-support-55n3",
-      "image": "/images/feed/feed-980b7d806553.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-4e5e213068b6",
-      "title": "Apple will let you customize its products — here's how to do it",
-      "excerpt": "Which Apple items can you get engraved?",
-      "body": "Which Apple items can you get engraved?\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Filipe Espósito)",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://www.engadget.com/2352898/apple-product-customization-guide/",
-      "image": "/images/feed/feed-4e5e213068b6.jpg",
-      "source": "Engadget",
+      "url": "https://www.ign.com/articles/best-deals-for-december-26-2026",
+      "image": "/images/feed/feed-0bc0d8afea1f.jpg",
+      "source": "IGN",
       "isLive": true
     },
     {
@@ -185,29 +375,10 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 31,
       "url": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703",
       "image": "/images/feed/feed-f05b312038a4.jpg",
       "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-acf60338c51c",
-      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
-      "excerpt": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer…",
-      "body": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer. Readiness needs at least seven nights of sleep data. If you started tracking sleep on Christmas night, you could wake up to your first score on New Year’s Day. Here’s what I’d set up today. more…",
-      "author": "Zac Hall",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Apple Watch"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
-      "image": "/images/feed/feed-acf60338c51c.jpg",
-      "source": "9to5Mac",
       "isLive": true
     },
     {
@@ -223,67 +394,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 52,
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
       "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-3c288b11eec3",
-      "title": "The reason why your PlayStation 5 has so many firmware updates",
-      "excerpt": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.",
-      "body": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Nimrod Aldea)",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
-      "image": "/images/feed/feed-3c288b11eec3.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-f38f1526b0da",
-      "title": "5 of the most valuable vintage gadgets ever sold",
-      "excerpt": "Some vintage tech is destined to be forgotten, but standout items can fetch many thousands of dollars from enthusiasts and collectors.",
-      "body": "Some vintage tech is destined to be forgotten, but standout items can fetch many thousands of dollars from enthusiasts and collectors.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadget. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Maddie Fisher)",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadget"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.engadget.com/2354316/most-valuable-vintage-gadgets/",
-      "image": "/images/feed/feed-f38f1526b0da.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-5fcdfd730792",
-      "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
-      "excerpt": "The price of SiriusXM has gone up since 2020, but you can still save by taking advantage of trials, snagging promotions and doing some simple negotiating.",
-      "body": "The price of SiriusXM has gone up since 2020, but you can still save by taking advantage of trials, snagging promotions and doing some simple negotiating.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Christine Persaud)",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/",
-      "image": "/images/feed/feed-5fcdfd730792.jpg",
-      "source": "Engadget",
       "isLive": true
     },
     {
@@ -299,7 +413,7 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 52,
       "url": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
       "image": "/images/feed/feed-9f84c7cc65af.jpg",
       "source": "Polygon",
@@ -318,47 +432,9 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 32,
       "url": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
       "image": "/images/feed/feed-eccfd6aaddbc.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-90cd2203c3eb",
-      "title": "How Fitbits Have Changed From 2009 Vs 2026",
-      "excerpt": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals.",
-      "body": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Christine Persaud)",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/",
-      "image": "/images/feed/feed-90cd2203c3eb.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-61f454b981e1",
-      "title": "Marvel is Officially Rebooting The Hulk in 2027",
-      "excerpt": "Marvel has officially announced an all-new Hulk series coming in 2027 after the fallout of the Infernal Hulk saga",
-      "body": "After a co-starring appearance in Spider-Man: Brand New Day and strong hints that the Hulk will play a major role in next year's Avengers: Secret Wars , Marvel is giving one of its oldest heroes a fresh start in 2027. Marvel is rolling out the red (or maybe green) carpet next year to kick off an all-new era for the Jade Giant. With the Infernal Hulk saga set to wrap up in 2027, Marvel Comics has revealed that Bruce Banner is getting back to basics with a new #1 from an incredible creative team.",
-      "author": "Willa Rowe",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 43,
-      "url": "https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/",
-      "image": "/images/feed/feed-61f454b981e1.jpg",
       "source": "Polygon",
       "isLive": true
     },
@@ -375,67 +451,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 52,
       "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
       "image": "/images/feed/feed-b13193cb2c00.jpg",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-1a82a5015802",
-      "title": "Hideshi Hino, Illustrious Horror Mangaka Who Charlie Sheen Called The FBI Over, Dies At 80",
-      "excerpt": "Emerging from alternative ‘60s magazines, Hino is best known for chilling works like Panorama of Hell and duping the Major League star into reporting a murder",
-      "body": "Emerging from alternative ‘60s magazines, Hino is best known for chilling works like Panorama of Hell and duping the Major League star into reporting a murder\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zack Kotzer",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://kotaku.com/hideshi-hino-illustrious-horror-mangaka-who-charlie-sheen-called-the-fbi-over-dies-at-80-2001013682",
-      "image": "/images/feed/feed-1a82a5015802.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-778be02bd741",
-      "title": "J.K. Rowling Takes a Subtle Jab at the 'Harry Potter' Movies While Praising HBO’s New Reboot",
-      "excerpt": "The new Harry Potter series premiered on Christmas Day. And it has the author's stamp of approval.",
-      "body": "HBO premiered its new Harry Potter series on Christmas Day with a bit of a mixed response online. Certain fans praised the show for being book accurate, others thought the series lost the magic that the films had, and controversial author J.K. Rowling claims that the show got a 10/10 from her family and that the show finally got her books right. The author posted on social media, defending the casting choice of Paapa Essiedu as Severus Snape in the series and fought users on X over it, and shared that her family enjoyed the show when she showed them.",
-      "author": "Rachel Leishman",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.polygon.com/jk-rowling-jabs-the-harry-potter-movies-while-praising-hbos-new-reboot/",
-      "image": "/images/feed/feed-778be02bd741.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-ff1f63a395a3",
-      "title": "Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight",
-      "excerpt": "The biggest showdown in the movie happens almost entirely offscreen",
-      "body": "The biggest showdown in the movie happens almost entirely offscreen\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Ethan Gach",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://kotaku.com/avengers-doomsday-hate-train-continues-after-joe-russo-acknowledges-fans-only-caught-a-glimpse-of-scarlet-witch-fight-2001013674",
-      "image": "/images/feed/feed-ff1f63a395a3.jpg",
-      "source": "Kotaku",
       "isLive": true
     },
     {
@@ -451,7 +470,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 39,
       "url": "https://cleantechnica.com/2026/12/26/super-el-nino-could-end-climate-hushing-in-the-us/",
       "image": "/images/feed/feed-c3730d146864.png",
       "source": "CleanTechnica",
@@ -470,7 +489,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 44,
+      "xpReward": 38,
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "image": "/images/feed/feed-5d157c83bdc5.jpg",
       "source": "BleepingComputer",
@@ -491,7 +510,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 34,
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
       "image": "/images/feed/feed-db0b4f19a88c.jpg",
       "source": "Space.com",
@@ -548,7 +567,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 39,
       "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
       "image": "/images/feed/feed-65a52cae1e0e.jpg",
       "source": "Electrek",
@@ -567,7 +586,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 36,
+      "xpReward": 33,
       "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
       "image": "/images/feed/feed-cfb0f0169c48.jpg",
       "source": "BleepingComputer",
@@ -587,7 +606,7 @@
         "Ev"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 48,
       "url": "https://insideevs.com/features/819868/range-anxiety-stopped-worrying/",
       "image": "/images/feed/feed-5a1f54d16f5f.jpg",
       "source": "InsideEVs",
@@ -606,7 +625,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 47,
       "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
       "image": "/images/feed/feed-853743369785.jpg",
       "source": "Space.com",
@@ -625,7 +644,7 @@
         "Gemini"
       ],
       "featured": false,
-      "xpReward": 48,
+      "xpReward": 43,
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "image": "/images/feed/feed-b4ffcb9d1b3a.jpg",
       "source": "Wired",
@@ -644,7 +663,7 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 48,
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "image": "/images/feed/feed-1c070819cdf9.jpg",
       "source": "The Hacker News",
@@ -663,7 +682,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 39,
       "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
       "image": "/images/feed/feed-cca98724b1e5.png",
       "source": "The Hacker News",
@@ -682,7 +701,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 46,
+      "xpReward": 47,
       "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
       "image": "/images/feed/feed-ac67e9d80f4b.jpg",
       "source": "NASA Breaking News",
@@ -702,7 +721,7 @@
         "Ev"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 30,
       "url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
       "image": "/images/feed/feed-42c4a6b4d9c2.webp",
       "source": "CleanTechnica",
@@ -721,7 +740,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 47,
       "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
       "image": "/images/feed/feed-ca4f5470b258.jpg",
       "source": "CleanTechnica",
@@ -740,7 +759,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 30,
       "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
       "image": "/images/feed/feed-eebd3e4ceaf5.png",
       "source": "The Hacker News",
@@ -759,7 +778,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 36,
+      "xpReward": 34,
       "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
       "image": "/images/feed/feed-38d3298b0457.jpg",
       "source": "Space.com",
@@ -778,7 +797,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 32,
       "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
       "image": "/images/feed/feed-0c21d396a2e7.jpg",
       "source": "Space.com",
@@ -798,29 +817,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 47,
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
       "image": "/images/feed/feed-e8045faae1bf.jpg",
       "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-85ba71f4c8fd",
-      "title": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
-      "excerpt": "Here on Electrek’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a wrap-up of the most…",
-      "body": "Here on Electrek ’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a wrap-up of the most popular stories of the year, such as new e-bike laws, Juiced’s Nomadix e-moto launch, a five-year update on Micah’s Chinese electric mini-truck, Honda’s electric mopeds, and more. more…",
-      "author": "Micah Toll",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 41,
-      "url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
-      "image": "/images/feed/feed-85ba71f4c8fd.jpg",
-      "source": "Electrek",
       "isLive": true
     },
     {
@@ -837,7 +837,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 34,
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
       "source": "TechCrunch",
@@ -856,7 +856,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 40,
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
       "source": "TechCrunch",
@@ -877,9 +877,9 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 45,
+      "xpReward": 30,
       "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
-      "image": "/images/feed/feed-1d14fbd69238.jpg",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/08/chatgpt-gemini-claude-app-icons-pixel-phone-3-scaled.jpg",
       "source": "Android Authority",
       "isLive": true
     },
@@ -896,7 +896,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 36,
+      "xpReward": 35,
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "image": "/images/feed/feed-08c83fbb6053.jpg",
       "source": "Wired",
@@ -915,7 +915,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 44,
+      "xpReward": 32,
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "image": "/images/feed/feed-77d701e99377.png",
       "source": "OpenAI Blog",
@@ -934,7 +934,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 40,
       "url": "https://openai.com/index/animating-worlds",
       "image": "/images/feed/feed-b8db9f7af6da.jpg",
       "source": "OpenAI Blog",
@@ -942,16 +942,16 @@
     }
   ],
   "breakingNews": [
-    "ENGADGET: 3 things to consider when buying a new Samsung phone",
-    "DEV.TO: How to measure LLM inference performance per dollar, with code",
-    "DEV.TO: Wie du ein Schulfest mit Claude in den vier Wochen davor planst, ausgehend von losen Notizen in osFoundry",
-    "DEV.TO: Built Arby — a desktop arbitrage scanner across 9 sportsbooks/prediction markets",
-    "DEV.TO: Client-Side Die-Cut Sticker Outlines, LINE 370x320 Packing & <100 KB WhatsApp WebP in Browser Canvas",
-    "DEV.TO: Node.js: How to Delete a Tenant Custom Domain During Onboarding Safely",
-    "DEV.TO: osFoundry की दो readings से कैसे पता करें कि आपकी Claude Code limit कितनी देर चलेगी",
-    "DEV.TO: Generate User-Requested Illustration Bytes: Validate Returned Image Format for Gaming Support",
-    "ENGADGET: Apple will let you customize its products — here's how to do it",
-    "KOTAKU: Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch Was A Virtua Cop Knock Off"
+    "DEV.TO: Cara Mengatasi VPS Linux Penuh Akibat Log Docker",
+    "DEV.TO: Agent vs Automation Governance: Why Enterprises Are Solving the Wrong Problem",
+    "DEV.TO: Vybase Authentication: Zero-Setup Google Sign-In, WhatsApp OTP, SMS OTP, and Passkeys",
+    "DEV.TO: Using an OpenAI-compatible AI gateway: Python setup and token costs",
+    "DEV.TO: Testing an Approval-First AI Agent Workflow: Lessons From HeyMint and Claude Code Skills",
+    "DEV.TO: We're growing 8% a month — why is the bank account empty? A 12-month cash flow forecast in one HTML file",
+    "DEV.TO: Vybase Postgres: SQL, Realtime Data, Offline Sync, and Branches",
+    "ENGADGET: Don't waste your money by making the wrong PC upgrades",
+    "POLYGON: 11 Ways Star Wars Proved It’s Far From Dead in 2026",
+    "ENGADGET: How to block apps from using mobile data on your Android phone"
   ],
   "sectionVideos": {}
 }
