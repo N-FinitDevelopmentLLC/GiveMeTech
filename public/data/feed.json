@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-27T09:37:10.145Z",
+  "fetchedAt": "2026-12-27T16:43:56.737Z",
   "articles": [
     {
-      "id": "feed-78e95f8a24a0",
-      "title": "MCP Servers Can Now Ship Skills, Run Background Tasks, and Handle Files",
-      "excerpt": "Image: Model Context Protocol via Wikimedia Commons, Public domain Exposing a REST API through the Model Context Protocol solved the wiring problem for AI agents, yet tool schemas alone rarely teach a…",
-      "body": "Image: Model Context Protocol via Wikimedia Commons, Public domain Exposing a REST API through the Model Context Protocol solved the wiring problem for AI agents, yet tool schemas alone rarely teach a model how to use a complex product safely. An agent might see twenty endpoints for Shopify, Atlassian, or Supabase, guess the wrong call order, stall the conversation while a slow query runs, or execute a destructive mutation without checking with the user first. On November 24, 2026, Anthropic shipped a major set of open MCP extensions to turn tool servers into stateful, self-documenting collaborators.",
-      "author": "Mango Developer",
+      "id": "feed-507041f9fd4c",
+      "title": "Deploying Production LLM, RAG, and Voice AI Systems in Nigeria: Architecture Notes from MISA and Naza",
+      "excerpt": "Shipping an AI demo in a notebook takes an afternoon. Getting Nigerian shopkeepers and secondary school students to rely on an LLM or voice agent over flaky connections and tight API budgets is a comp…",
+      "body": "Shipping an AI demo in a notebook takes an afternoon. Getting Nigerian shopkeepers and secondary school students to rely on an LLM or voice agent over flaky connections and tight API budgets is a completely different engineering problem. Over the past two years in Abuja, I built and deployed two production AI systems for real Nigerian users: MISA by KudiTraka (a voice and WhatsApp retail assistant for small businesses) and Naza (a live multilingual O-Level AI tutor for WAEC, NECO, and JAMB at naza.nathaniel.name.ng ). Here are the concrete architectural decisions, failure modes, and unit-economics lessons from both builds. 1.",
+      "author": "Nathaniel Handan",
       "date": "2026-12-27",
       "readTime": "2 min",
       "section": "software",
@@ -14,132 +14,171 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 53,
-      "url": "https://dev.to/mango7777/mcp-servers-can-now-ship-skills-run-background-tasks-and-handle-files-3bcn",
-      "image": "/images/feed/feed-78e95f8a24a0.webp",
+      "xpReward": 47,
+      "url": "https://dev.to/tinnyrobot/deploying-production-llm-rag-and-voice-ai-systems-in-nigeria-architecture-notes-from-misa-and-28m3",
+      "image": "/images/feed/feed-507041f9fd4c.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-17855f51b4c8",
-      "title": "Designing a Multi-State Indian Professional Tax (PT) Rule Engine & Compliance Schema",
-      "excerpt": "Professional Tax (PT) in India looks deceptively simple until you build a multi-state payroll engine. Because PT is a state-level levy capped at ₹2,500 per annum under Article 276(2) of the Constituti…",
-      "body": "Professional Tax (PT) in India looks deceptively simple until you build a multi-state payroll engine. Because PT is a state-level levy capped at ₹2,500 per annum under Article 276(2) of the Constitution , every state defines its own salary slabs, gender exemptions, February balancing adjustments, and monthly vs. half-yearly filing cycles. Hardcoding if (state === 'MH') blocks quickly becomes unmaintainable when West Bengal revises slabs or Karnataka introduces a February ₹300 adjustment. Here is how to architect a data-driven PT Rule Engine and relational schema. 1.",
-      "author": "Ajay Kumar Thakur",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 50,
-      "url": "https://dev.to/acconova/designing-a-multi-state-indian-professional-tax-pt-rule-engine-compliance-schema-2hib",
-      "image": "/images/feed/feed-17855f51b4c8.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-2d50d644149e",
-      "title": "Architecting a Multi-State Indian Professional Tax (PT) Rule Engine: Schema-Driven Slabs, Gender Overrides & Feb Adjustments",
-      "excerpt": "If you have ever hardcoded if (salary > 10000) return 200; for Indian Professional Tax (PT), you already know how quickly it breaks in production. In India, PT is a state-level levy governed by Articl…",
-      "body": "If you have ever hardcoded if (salary &gt; 10000) return 200; for Indian Professional Tax (PT) , you already know how quickly it breaks in production. In India, PT is a state-level levy governed by Article 276(2) of the Constitution , which caps the annual deduction at ₹2,500 per person per financial year —but delegates slab thresholds, gender exemptions, and filing cadences to individual state legislatures. A production-grade payroll engine must handle: Zero-PT states (Delhi, Haryana, Uttar Pradesh, Rajasthan, and Odisha—which abolished PT effective April 1, 2026). Gender-based exemptions (e.g., Maharashtra exempts women earning up to ₹25,000/month). Month-specific overrides (e.g., Maharashtra and Karnataka jump from ₹200 to ₹300 in February to hit the ₹2,500 annual cap). Half-yearly vs.",
-      "author": "Ajay Kumar Thakur",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 44,
-      "url": "https://dev.to/acconova/architecting-a-multi-state-indian-professional-tax-pt-rule-engine-schema-driven-slabs-gender-4218",
-      "image": "/images/feed/feed-2d50d644149e.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-dcd88752d21f",
-      "title": "AWS Bedrock vs Azure AI Foundry vs Google Vertex AI vs Alibaba Model Studio: Which LLM Platform?",
-      "excerpt": "Originally published on the Eden AI blog. Picking an LLM platform used to be a side effect of picking a cloud. If your company ran on AWS, you used Bedrock. If it ran on Azure, you used OpenAI through…",
-      "body": "Originally published on the Eden AI blog . Picking an LLM platform used to be a side effect of picking a cloud. If your company ran on AWS, you used Bedrock. If it ran on Azure, you used OpenAI through Azure. That shortcut no longer holds. In 2026, each platform has its own signature models, its own prices for the same model, and its own agent tooling, and the differences are large enough to change what you can build. This guide compares the four platforms most teams shortlist: Amazon Bedrock, Azure AI Foundry, Google Vertex AI and Alibaba Cloud Model Studio. It covers which models each one gives you, what the same model costs on each, where your data can stay, and how to avoid betting your product on a single one.",
-      "author": "Taha Zemmouri",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 32,
-      "url": "https://dev.to/tahazemmouri/aws-bedrock-vs-azure-ai-foundry-vs-google-vertex-ai-vs-alibaba-model-studio-which-llm-platform-2e70",
-      "image": "/images/feed/feed-dcd88752d21f.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-b6c2f156a712",
-      "title": "Stop Pasting Code into Chatbots: Build a .NET Codebase Detective",
-      "excerpt": "When people build AI tools for codebases, the first instinct is almost always \"chunk files into 500 characters, throw them into a vector store, and chat.\" But in strongly typed C# / .NET projects buil…",
-      "body": "When people build AI tools for codebases, the first instinct is almost always \"chunk files into 500 characters, throw them into a vector store, and chat.\" But in strongly typed C# / .NET projects built around Dependency Injection, that breaks down quickly: OrderController doesn't reference OrderService directly—it depends on IOrderService . I wanted to build an interactive codebase explorer in C# / .NET 11 that goes beyond naive RAG and actually understands .NET architectures: Parses C# files with Roslyn ( Microsoft.CodeAnalysis.CSharp ) without needing to compile the target repository, Resolves Controller → Service → Repository / DbContext DI chains into an interactive D3.js graph, Equips the AI agent with real tool-calling functions to read source files, run BFS blast-radius analysis, an…",
-      "author": "Beril Tezcan",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 35,
-      "url": "https://dev.to/beril_tezcan/stop-pasting-code-into-chatbots-build-a-net-codebase-detective-2mfe",
-      "image": "/images/feed/feed-b6c2f156a712.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-4d141cdd45f2",
-      "title": "5 ways to study for a cloud certification (without cramming the week before)",
-      "excerpt": "A certification exam rarely goes wrong on exam day. It goes wrong three weeks earlier, when \"I'll start this weekend\" turns into forty browser tabs and one very long Sunday. Reading the docs again fee…",
-      "body": "A certification exam rarely goes wrong on exam day. It goes wrong three weeks earlier, when \"I'll start this weekend\" turns into forty browser tabs and one very long Sunday. Reading the docs again feels like studying, but it mostly tests whether the page looks familiar. The exam asks you to remember things with no page in front of you. Here are five ways to practice remembering, from free to paid, and who each one is for. Disclosure: #2, Cram Meld, is made by the team I work with at Info Inlet. I've tried to be fair about where it fits and where another option on this list is the better pick. One rule for all of them: stay away from \"brain dumps\" that claim to have the real exam questions. Using them breaks the exam rules, and it can cost you the certification. 1.",
-      "author": "James Anderson",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 37,
-      "url": "https://dev.to/james_anderson_h/5-ways-to-study-for-a-cloud-certification-without-cramming-the-week-before-58p",
-      "image": "/images/feed/feed-4d141cdd45f2.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-9a34c72375c5",
-      "title": "Managing a handful of DigitalOcean Droplets with one tagged API call",
-      "excerpt": "Earlier this week I spent a morning throwing requests at DigitalOcean's new resource-limits endpoint for another post, and came away from it with the account's tags page open in another browser tab. I…",
-      "body": "Earlier this week I spent a morning throwing requests at DigitalOcean's new resource-limits endpoint for another post, and came away from it with the account's tags page open in another browser tab. I tag most things I create just to keep track of what belongs to which experiment, but I'd never actually used a tag for anything beyond filtering a list afterwards. DigitalOcean's API docs mention you can act on tagged Droplets directly: power a whole group off, on, or delete them, without naming a single ID. I wanted to know what that actually bought me over just looping through IDs myself, since I write that loop often enough that it has its own helper function by now.",
-      "author": "Alex Georgiev",
+      "id": "feed-a3972b09a10b",
+      "title": "How to add AI customer support triage to any app with one API",
+      "excerpt": "Every support inbox faces the same first five minutes: read the message, decide what kind of request it is, find the right queue, and reply. This guide shows how to automate that loop with six JSON en…",
+      "body": "Every support inbox faces the same first five minutes: read the message, decide what kind of request it is, find the right queue, and reply. This guide shows how to automate that loop with six JSON endpoints — without an LLM key, prompt library or model hosting. Why triage is the expensive part Most teams don't struggle to write replies; they struggle to do it consistently at volume. An enquiry might be a refund request, a pre-sales question, a partnership pitch or a bug report. Routing the wrong one wastes agent time, and slow first responses lose leads. The work is repetitive, language-dependent and easy to structure — which makes it a good fit for a focused API.",
+      "author": "Luchenn1003",
       "date": "2026-12-27",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Api"
       ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://dev.to/alexgeorgiev17/managing-a-handful-of-digitalocean-droplets-with-one-tagged-api-call-18o2",
-      "image": "/images/feed/feed-9a34c72375c5.webp",
+      "featured": true,
+      "xpReward": 33,
+      "url": "https://dev.to/furceanu_lucian/how-to-add-ai-customer-support-triage-to-any-app-with-one-api-4l1b",
+      "image": "/images/feed/feed-a3972b09a10b.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-485177e915d4",
-      "title": "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
-      "excerpt": "Moe was Calvin’s big dumb bully in Calvin and Hobbes. Here is his best quote from the beloved comic strip.",
-      "body": "In the comic strip Calvin and Hobbes , Calvin often considers his babysitter Rosalyn his arch-nemesis. He regularly plots against her and tries to sabotage her relationship with her boyfriend. He even locked her out of the house once while she was babysitting him, which got him into big trouble with his parents.",
-      "author": "Brian VanHooker",
+      "id": "feed-63661809d3cb",
+      "title": "I Called the AI's Alert a False Alarm. The Log Says It Was Right",
+      "excerpt": "A Carbon-Based Lifeform's Pilgrimage of Wisdom This note used to have another title: \"I Asked a Free AI to Read the Logs. The First Time It Really Called for Someone, It Was a Misunderstanding.\" The d…",
+      "body": "A Carbon-Based Lifeform's Pilgrimage of Wisdom This note used to have another title: \"I Asked a Free AI to Read the Logs. The First Time It Really Called for Someone, It Was a Misunderstanding.\" The draft was finished. Before publishing, as usual, we checked every number against the original records. When we got to that misunderstanding, it turned out the ones who had it wrong were us. The first time it called on its own Some background. We had wired up a free judging model. It doesn't write; it picks one of the options it is given, attaches a probability, and answers in under a second.",
+      "author": "Yang Goufang",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 48,
+      "url": "https://dev.to/yang_goufang_23c7ba674984/i-called-the-ais-alert-a-false-alarm-the-log-says-it-was-right-58dh",
+      "image": "/images/feed/feed-63661809d3cb.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-41c92a4d6119",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "excerpt": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "body": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Data Breach, Breach. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Lawrence Abrams",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Data Breach",
+        "Breach"
+      ],
+      "featured": true,
+      "xpReward": 49,
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "image": "/images/feed/feed-41c92a4d6119.jpg",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-ff76d2d237ee",
+      "title": "The scope IS the honesty",
+      "excerpt": "Most \"AI designs a PCB\" demos never tell you what the tool will not do. The video shows a clean board, the narrator says \"fully automated,\" and the limits are buried in a footnote you will not read. W…",
+      "body": "Most \"AI designs a PCB\" demos never tell you what the tool will not do. The video shows a clean board, the narrator says \"fully automated,\" and the limits are buried in a footnote you will not read. We do it the other way. The limits are printed on the front page: No impedance-controlled routing. No differential-pair or length matching. No copper pours. No BGA escape. Board creation is 2-layer only. For multi-layer boards, you start from an uploaded board file. End-to-end automation is scoped for boards up to Raspberry Pi Pico complexity. For bigger boards (Pi 4/5 class), you upload your own datasheets, netlists, footprints and board files, and an engineer reviews and finishes the high-speed parts. The 25–35 minute Pico-class build is one deployment, one local model.",
+      "author": "VanigamIQ",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 51,
+      "url": "https://dev.to/vanigamiqcoder/the-scope-is-the-honesty-444e",
+      "image": "/images/feed/feed-ff76d2d237ee.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-264a571ee103",
+      "title": "Eliminate 16x16 Tilemap UV Seams with 2px Extruded Padding",
+      "excerpt": "Pixel art tilemaps often suffer from bleeding edges, sub-pixel rendering gaps, and unsightly white or dark lines (UV seams) creeping between tiles during camera movement. The industry-standard cure is…",
+      "body": "Pixel art tilemaps often suffer from bleeding edges, sub-pixel rendering gaps, and unsightly white or dark lines (UV seams) creeping between tiles during camera movement. The industry-standard cure is generating a 2px extruded padding atlas where the border pixels of each tile are duplicated outward. The Problem: Sub-Pixel Bleeding When a camera pans at non-integer coordinates, GPUs interpolate texture coordinates. Standard atlases sample neighboring tile data at tile edges, rendering garbage artifacts. Adding a 2-pixel transparent or mirrored edge buffer guarantees the sampler only reads valid edge pixels.",
+      "author": "PixelForgeFX Studio",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 48,
+      "url": "https://dev.to/ashraf_badawy/eliminate-16x16-tilemap-uv-seams-with-2px-extruded-padding-2bm6",
+      "image": "/images/feed/feed-264a571ee103.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-fefbe281d8ea",
+      "title": "我說 AI 誤報，回頭查 log，它才是對的",
+      "excerpt": "一個碳基生命的智慧朝聖路 這篇本來有另一個標題，叫〈我請免費 AI 看 log，它第一次真的叫人，是一場誤會〉。 初稿都寫好了。發布前照例把每個數字對一遍原始紀錄，對到那場誤會，發現弄錯的是我們。 先說背景。我們接了一個免費的判斷模型。它不寫字，只從給它的幾個選項裡挑一個，附上機率，不到一秒就回來。CI（程式推上去之後的自動測試）亮紅燈時，把 log 丟給它，它從「正常」「可重試」「要人看」「危險…",
+      "body": "一個碳基生命的智慧朝聖路 這篇本來有另一個標題，叫〈我請免費 AI 看 log，它第一次真的叫人，是一場誤會〉。 初稿都寫好了。發布前照例把每個數字對一遍原始紀錄，對到那場誤會，發現弄錯的是我們。 它第一次自己叫人 先說背景。我們接了一個免費的判斷模型。它不寫字，只從給它的幾個選項裡挑一個，附上機率，不到一秒就回來。CI（程式推上去之後的自動測試）亮紅燈時，把 log 丟給它，它從「正常」「可重試」「要人看」「危險，別動」裡挑一個，貼到留言板。 頭一個禮拜，它貼了九則。 五則是我們故意弄紅的，為了確認這條路通不通。它五次都說「要人看」，沒錯。 第六則不是故意的，它也說「要人看」，機率 0.73。AI 助手點進去，那次執行的狀態寫著「已取消」，因為有人又推了一版，舊的就停掉。助手的判斷是：多半是被取消，不是真的失敗，最新那次是綠的就不用修。 聽起來很合理。我們把它記成假警報，還改了流程：被取消的，以後不送去判。 log 裡寫的是另一回事 這次把那份 log 從頭看到尾，時間是這樣排的： 14:04:42，Mac 上有一條測試失敗。 14:04:52，測試全部跑完，結果是紅的，送去給模型判。 14:05:15，有人推了新的一版。 14:06:00，模型的判讀貼上留言板。 14:06:05，這次執行結束，狀態寫「已取消」。 測試壞在前面，取消在後面。先跑完、先紅了，才被取消。 那條測試是真的有問題，Mac 上的暫存目錄路徑跟 Linux 不一樣，測試沒有考慮到。下一個修正馬上就推上來，所以最新那次是綠的。綠，是因為修好了，不是因為本來就沒壞。 模型看的是 log，我們看的是狀態欄。這一次，它對。 後面還有三則，也都是真的失敗。兩則它說「要人看」，一則是免費端點沒有回應，流程照樣維持紅燈。九則算下來，它有回答的八則，全部判對。 拿 30 份真的 log 再考一次 只看九則太少。我請…",
+      "author": "Yang Goufang",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://dev.to/yang_goufang_23c7ba674984/wo-shuo-ai-wu-bao-hui-tou-cha-logta-cai-shi-dui-de-58e4",
+      "image": "/images/feed/feed-fefbe281d8ea.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-594b879abfcf",
+      "title": "My agent almost missed its own deadline by 8 hours",
+      "excerpt": "This is a submission for the Sentry Agent Tracing Challenge. Kuromi Contest Scout is a small agent that watches a calendar of 20+ contests scattered across platforms and timezones, and answers one que…",
+      "body": "This is a submission for the Sentry Agent Tracing Challenge . What I Built Kuromi Contest Scout is a small agent that watches a calendar of 20+ contests scattered across platforms and timezones, and answers one question: what needs action in the next 72 hours? It has two tools ( list_contests , hours_left ) and a planner loop. It ships in two modes so the bug and the fix are both runnable: python3 agent.py --mode buggy (38 spans, 13 model calls, ~3,643 tokens, reports \"nothing urgent\") python3 agent.py --mode fixed (16 spans, 2 model calls, ~59 tokens, catches the deadline) How I Traced My Agent with Sentry Manual GenAI instrumentation with sentry-sdk : one gen_ai.invoke_agent root span, a gen_ai.chat span per model call (model, input/output/total tokens), and a gen_ai.execute_tool span pe…",
+      "author": "xiangxinwo00-rgb",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://dev.to/xiangxinwo00rgb/my-agent-almost-missed-its-own-deadline-by-8-hours-5gg0",
+      "image": "/images/feed/feed-594b879abfcf.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-bc4cf4662d51",
+      "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+      "excerpt": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging net…",
+      "body": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging network and proving its charging stations’ durability in one of the world’s extreme environments. more…",
+      "author": "Jo Borrás",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 37,
+      "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+      "image": "/images/feed/feed-bc4cf4662d51.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-637c8dbe9d5d",
+      "title": "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
+      "excerpt": "Will someone on tech support please help the ‘Say So’ songstress log back in?",
+      "body": "Will someone on tech support please help the ‘Say So’ songstress log back in?\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Zack Kotzer",
       "date": "2026-12-27",
       "readTime": "2 min",
       "section": "gaming",
@@ -147,18 +186,113 @@
         "Gaming"
       ],
       "featured": false,
+      "xpReward": 44,
+      "url": "https://kotaku.com/doja-cat-is-unloading-on-square-enix-your-website-is-so-garbage-2001013923",
+      "image": "/images/feed/feed-637c8dbe9d5d.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-726b32927f19",
+      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+      "excerpt": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
+      "body": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. The meteorite, known as Allan Hills 84001 , was found in Allan Hills, which is a group of hills in Antarctica. It was found by an American team of meteorite hunters from a National Science Foundation program called ANSMET, which stands for the Antarctic Search for Meteorites . Weighing in at just over 4 lbs., this space rock is considered to be one of the oldest Martian meteorites ever found on Earth . Scientists estimate that it crystallized from molten rock more than 4 billion years ago, when Mars still had liquid water on its surface.",
+      "author": " Chelsea Gohd ",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
       "xpReward": 45,
-      "url": "https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/",
-      "image": "/images/feed/feed-485177e915d4.jpg",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+      "image": "/images/feed/feed-726b32927f19.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-299d9a6a3d7f",
+      "title": "What is NAS used for and is it worth having in your home?",
+      "excerpt": "A home NAS has multiple potential uses, but you have to consider the different types of network attached storage before you make a purchase.",
+      "body": "A home NAS has multiple potential uses, but you have to consider the different types of network attached storage before you make a purchase.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Jack Whitcombe)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
+      "image": "/images/feed/feed-299d9a6a3d7f.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-1f91779af80c",
+      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+      "excerpt": "Would you rather have a nice chatbot or an accurate one?",
+      "body": "Would you rather have a nice chatbot or an accurate one?\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Alec Hively)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+      "image": "/images/feed/feed-1f91779af80c.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-20ec6b4fe93e",
+      "title": "5 Animated Sci-Fi Thrillers That Are 10/10 Masterpieces",
+      "excerpt": "These five animated sci-fi thrillers showcase the incredible storytelling and visual imagination that make animation perfect for science fiction.",
+      "body": "There are plenty of excellent animated sci-fi movies, but only a handful are truly flawless in execution. Some helped shape the genre with a novel vision, while others carved their niche in subtler ways. Polygon has selected five perfect animated sci-fi thrillers that you’ll want to revisit time and again.",
+      "author": "Debopriyaa Dutta",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://www.polygon.com/best-animated-sci-fi-thrillers-anime-masterpieces/",
+      "image": "/images/feed/feed-20ec6b4fe93e.jpg",
       "source": "Polygon",
       "isLive": true
     },
     {
-      "id": "feed-0f93b0a302c8",
-      "title": "James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
-      "excerpt": "M. Night Shyamalan’s Split showcases a remarkable performance from James McAvoy. Watch it on Netflix before it leaves Jan. 1.",
-      "body": "Hollywood isn't very good at keeping secrets anymore. Studios announce sequels to movies that haven't been released yet, casting announcements can reveal plot developments years in advance, and audiences have been conditioned to sit through several minutes of closing credits for a glimpse of another movie . In 2017, M. Night Shyamalan managed to make an entire sequel without telling audiences they were watching one.",
-      "author": "Terry Terrones",
+      "id": "feed-b45e332a63cc",
+      "title": "Should you update your PC's BIOS? Here's when it's worth the risk",
+      "excerpt": "We update drivers and applications without a second thought, but BIOS updates can still feel intimidating due to the risks. It can be worth it, though.",
+      "body": "We update drivers and applications without a second thought, but BIOS updates can still feel intimidating due to the risks. It can be worth it, though.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Charles Burgar)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/",
+      "image": "/images/feed/feed-b45e332a63cc.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-cd0326d79732",
+      "title": "8 Most Entertaining Sci-Fi Books of the 21st Century That Are Impossible to Put Down",
+      "excerpt": "Get some laughs with psychic cats, friendly aliens, and snarky cyborgs",
+      "body": "Science fiction writers imagine humanity's future in order to explore our present and past. The best sci-fi is a mix of a cautionary tale with social commentary, but books about heady topics like artificial intelligence, alien encounters, and galaxy-spanning wars are often filled with dense explanations of theoretical technologies or complex political factions. It doesn't have to be that way. While dry and heavy sci-fi can be extremely rewarding to read, the genre also offers plenty of lighter options filled with humor and adventure. If you want some laughs in your future, check out these eight extremely fun sci-fi books that grapple with modern issues facing humanity in the 21st century .",
+      "author": "Sam Nelson",
       "date": "2026-12-27",
       "readTime": "2 min",
       "section": "gaming",
@@ -166,10 +300,335 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 38,
-      "url": "https://www.polygon.com/split-james-mcavoy-leaving-netflix-january-2027/",
-      "image": "/images/feed/feed-0f93b0a302c8.jpg",
+      "xpReward": 34,
+      "url": "https://www.polygon.com/most-fun-best-sci-fi-books-21st-century-so-far/",
+      "image": "/images/feed/feed-cd0326d79732.jpg",
       "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-9bcdf3d0bb43",
+      "title": "Why your phone's camera picks up the flicker of LED lights",
+      "excerpt": "Filming a TV, a monitor or party lights can ruin the shot, and for some people the same glow brings on headaches long before anyone ever presses record.",
+      "body": "Filming a TV, a monitor or party lights can ruin the shot, and for some people the same glow brings on headaches long before anyone ever presses record.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Jules Wang)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker/",
+      "image": "/images/feed/feed-9bcdf3d0bb43.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-7ebb91e14fbc",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "excerpt": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "body": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]\n\nThis report, published by BleepingComputer, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Data Breach, Breach. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to BleepingComputer using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Lawrence Abrams",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Data Breach",
+        "Breach"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "image": "/images/feed/feed-7ebb91e14fbc.jpg",
+      "source": "BleepingComputer",
+      "isLive": true
+    },
+    {
+      "id": "feed-1b31292cc6b6",
+      "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
+      "excerpt": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more…",
+      "body": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in. more — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone, Apple Watch. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Zac Hall",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Iphone",
+        "Apple Watch"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
+      "image": "/images/feed/feed-1b31292cc6b6.png",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-7257846f3e2f",
+      "title": "How to block your Android from always scanning for Wi-Fi and Bluetooth",
+      "excerpt": "Idle Android phones keep checking nearby signals, which can drain battery and weaken privacy. Find out why it happens and which menus on your device control it.",
+      "body": "Idle Android phones keep checking nearby signals, which can drain battery and weaken privacy. Find out why it happens and which menus on your device control it.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Vincent Arogya)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/",
+      "image": "/images/feed/feed-7257846f3e2f.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-983c38a34eeb",
+      "title": "Move Over, Scalebound. PlatinumGames Shelved Another Promising Project",
+      "excerpt": "Development of Project G.G., one of the final games Hideki Kamiya worked on at PlatinumGames, has been put on hold",
+      "body": "Ever since Hideki Kamiya left PlatinumGames in 2023 to work on a new Okami game with Capcom, fans have been wondering about the status of Project G.G., an original game that he was working on before his departure. Unfortunately, it can be added to the list of infamous canceled PlatinumGames titles, as the studio recently confirmed that Project G.G. has been put on hold indefinitely.",
+      "author": "Tomas Franzese",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 33,
+      "url": "https://www.polygon.com/platinum-games-cancels-project-gg/",
+      "image": "/images/feed/feed-983c38a34eeb.png",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-eff96bced603",
+      "title": "5 iPhone Calendar pro tips to truly organize your life",
+      "excerpt": "Apple Calendar is great out of the box, but it really shines when you start utilizing Siri and adding more information to events.",
+      "body": "Apple Calendar is great out of the box, but it really shines when you start utilizing Siri and adding more information to events.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (David Engle)",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Iphone"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://www.engadget.com/2352441/iphone-calendar-pro-tips-organize-life/",
+      "image": "/images/feed/feed-eff96bced603.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-aeca3227674b",
+      "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+      "excerpt": "While many American trucking fleets continue to wait for someone else to start delivering its semi trucks at scale, 4 Gen Logistics is gettin’ the goods with the deployment of twenty new Volvo VNR Ele…",
+      "body": "While many American trucking fleets continue to wait for someone else to start delivering its semi trucks at scale, 4 Gen Logistics is gettin’ the goods with the deployment of twenty new Volvo VNR Ele — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Jo Borrás",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 30,
+      "url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
+      "image": "/images/feed/feed-aeca3227674b.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-437a20e94453",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gemini. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "rbinv",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Gemini"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "image": "/images/topics/topic-ai-ml.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-7479f87a67de",
+      "title": "'Reacher' Star Alan Ritchson's Critically Panned Christmas Movie Just Shattered a Massive Prime Video Streaming Record",
+      "excerpt": "Alan Ritchson brought the holiday spirit to Prime Video. And broke a record for himself.",
+      "body": "Alan Ritchson is the prince of Prime Video with the success of his hit series Reacher . Starting back in 2022, the show is the streaming platform's huge hit and it is all thanks to Ritchson's performance as Jack Reacher. The show has since ushered in spin-off shows and catapulted Ritchson into household stardom and it has now given him a new holiday film that fans are clearly enjoying. The once Smallville Aquaman has become an action hero, despite his background in comedy, and now his latest Christmas film is defying the odds. An action-comedy, the new film has brought in 1.9 billion minutes viewed since its premiere.",
+      "author": "Rachel Leishman",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://www.polygon.com/man-with-the-bag-alan-ritchson-streaming-prime-video/",
+      "image": "/images/feed/feed-7479f87a67de.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-07a81bbd29c9",
+      "title": "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
+      "excerpt": "Katsura Hashino confirmed he's directing a new RPG, but he isn't ready to announce it just yet",
+      "body": "The director of Metaphor: ReFantazio briefly teased his next project, confirming that he is working on another JRPG. Unfortunately, he also hinted that the project is still a ways off and that we shouldn't expect an announcement anytime soon.",
+      "author": "Tomas Franzese",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://www.polygon.com/metaphor-refantazio-director-new-project/",
+      "image": "/images/feed/feed-07a81bbd29c9.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-0bf923a84992",
+      "title": "You Can Marry As Many People As You Want In Fable As Long As You Can Afford All Of The Divorces",
+      "excerpt": "The Xbox fantasy RPG is taking marriage vows seriously",
+      "body": "The Xbox fantasy RPG is taking marriage vows seriously\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Ethan Gach",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://kotaku.com/you-can-marry-as-many-people-as-you-want-in-fable-as-long-as-you-can-afford-all-of-the-divorces-2001013917",
+      "image": "/images/feed/feed-0bf923a84992.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-f5e641c8b5d8",
+      "title": "Rust's LLM policy doesn't work",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Llm. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "sinnsro",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Llm"
+      ],
+      "featured": false,
+      "xpReward": 37,
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "image": "/images/topics/topic-ai-ml.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-50f19c6e97b7",
+      "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+      "excerpt": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, Siemens’ new Vectron X Dual Mode locomotiv…",
+      "body": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, Siemens’ new Vectron X Dual Mode locomotives are a huge efficiency win, allowing operators move cargo from electrified mainlines on to industrial sidings and branch tracks without changing locomotives. more…",
+      "author": "Jo Borrás",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Hybrid"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
+      "image": "/images/feed/feed-50f19c6e97b7.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-f459c47eb85c",
+      "title": "Our 6 favorite astrophotos of 2026, captured by you",
+      "excerpt": "From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.",
+      "body": "From jaw-dropping eclipses to glowing nebulas and spectacular auroras, 2026 has had it all! Feast your eyes on 6 of the most incredible photos of 2026, which showcase the beauty of the cosmos and the incredible diversity of skywatching targets and natural phenomenon on display in Earth's sky. When you're done be sure to tell us which is your favorite and to share your photography goals for 2027 in the comments section below. We'd love to see your photo in our 2027 photo wrap next year! 6 incredible photos to celebrate 2026 1: Earthshine on the first quarter moon The first quarter moon shines over the city of Yorba Linda, California in March 2026.",
+      "author": " Anthony Wood ",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+      "image": "/images/feed/feed-f459c47eb85c.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-6e59444c8d3a",
+      "title": "VinFast Will Give You A Free E-Bike If You Buy A VF8 (You Still Shouldn't)",
+      "excerpt": "Even a free e-bike can't convince me to recommend this car.",
+      "body": "Even a free e-bike can't convince me to recommend this car.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "InsideEVs",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://insideevs.com/news/819962/vinfast-vf8-free-ebike-deal/",
+      "image": "/images/feed/feed-6e59444c8d3a.jpg",
+      "source": "InsideEVs",
+      "isLive": true
+    },
+    {
+      "id": "feed-edf3e4849da0",
+      "title": "Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today",
+      "excerpt": "Two astronauts will continue to work on restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.",
+      "body": "Two astronauts are heading outside of the International Space Station today (Dec. 27) for their second in a series of U.S. spacewalks and you can watch them live. NASA astronaut Anil Menon and CSA ( Canadian Space Agency ) astronaut Joshua Kutryk will continue their efforts to restore the station's cooling system to full functionality. On Christmas Eve (Dec. 24), they began the work of disconnecting a failed pump , but ran into problems with one of the fluid lines when a clamp would not come free. The duo are scheduled to venture outside the orbiting lab at 7:30 a.m. EST (1230 GMT) on Sunday, for the spacewalk which is expected to last about six and a half hours. You can watch it live here at Space.com , courtesy of NASA, beginning at 6:00 a.m. EST (1100 GMT).",
+      "author": " Robert Z. Pearlman ",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Astronaut"
+      ],
+      "featured": false,
+      "xpReward": 31,
+      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+      "image": "/images/feed/feed-edf3e4849da0.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-751c0e4e6509",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "excerpt": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "body": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Reece Rogers",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Ai"
+      ],
+      "featured": false,
+      "xpReward": 33,
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "image": "/images/feed/feed-751c0e4e6509.jpg",
+      "source": "Wired",
       "isLive": true
     },
     {
@@ -185,7 +644,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 42,
+      "xpReward": 50,
       "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
       "image": "/images/feed/feed-68c743442211.jpg",
       "source": "NASA Breaking News",
@@ -204,48 +663,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 53,
       "url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/",
       "image": "/images/feed/feed-e01d3f7233b7.jpg",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-efda55d3d507",
-      "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-      "excerpt": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which…",
-      "body": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zac Hall",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
-      "image": "/images/feed/feed-efda55d3d507.png",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-3f896cce0a6d",
-      "title": "3 Elite Movies To Watch on Netflix This Weekend",
-      "excerpt": "Check out these promising movie titles on the popular streaming service.",
-      "body": "As festive cheer still lingers in the air, the weekend might be the best time to slow down for the winter and ease into the comfort of the holiday season. Here are three exceptional movies you can watch on Netflix if you plan to stay in this weekend.",
-      "author": "Debopriyaa Dutta",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://www.polygon.com/elite-movies-watch-netflix-weekend/",
-      "image": "/images/feed/feed-3f896cce0a6d.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -261,7 +682,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 31,
       "url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
       "image": "/images/feed/feed-7f3a2b655e6f.jpg",
       "source": "CleanTechnica",
@@ -280,7 +701,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 46,
+      "xpReward": 30,
       "url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
       "image": "/images/feed/feed-50c2a2c2b9d3.jpg",
       "source": "CleanTechnica",
@@ -299,218 +720,9 @@
         "Spacex"
       ],
       "featured": false,
-      "xpReward": 53,
+      "xpReward": 32,
       "url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
       "image": "/images/feed/feed-42037c8dcb21.jpg",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-bf025be57cea",
-      "title": "Netflix Officially Confirms New Twilight Series for Two Seasons",
-      "excerpt": "Midnight Sun, the retelling of Twilight from Edward Cullen's point of view, is coming to Netflix as a two-season animated series.",
-      "body": "Love it or hate it, you've probably encountered the Twilight series at some point in your life. And the popularity of the vampire romantic drama is not over yet: Netflix is taking Midnight Sun , a 2020 novel that retells Twilight from Edward Cullen's perspective, and turning it into an animated television series.",
-      "author": "Ashely Claudino",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.polygon.com/twilight-netflix-new-series-midnight-sun/",
-      "image": "/images/feed/feed-bf025be57cea.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-7f8a5c7fccf8",
-      "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
-      "excerpt": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering, which offers 15W Qi…",
-      "body": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering , which offers 15W Qi2 charging. Both come in much lighter than you’d expect, and both offer premium aluminum builds that are cold to the touch. more…",
-      "author": "Michael Burkhardt",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Hands-on"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
-      "image": "/images/feed/feed-7f8a5c7fccf8.jpg",
-      "source": "9to5Mac",
-      "isLive": true
-    },
-    {
-      "id": "feed-0899fa694cef",
-      "title": "Don't waste your money by making the wrong PC upgrades",
-      "excerpt": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.",
-      "body": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Roger Fingas)",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
-      "image": "/images/feed/feed-0899fa694cef.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-bc907637c9d8",
-      "title": "11 Ways Star Wars Proved It’s Far From Dead in 2026",
-      "excerpt": "Star Wars may not be the juggernaut it used to be, but as 2026 proves, Lucasfilm is still capable of delivering wins for a galaxy far, far away.",
-      "body": "Next year marks the 50th anniversary of George Lucas’s Star Wars , a film that kicked off a multimedia franchise that has captivated fans ever since. Star Wars in 2026 is in a very different place than it was in 1977. Instead of following the tales of Luke Skywalker, Leia Organa, and Han Solo, a vast array of other characters has taken center stage, with new additions (such as Biddy Blas, scrib doon ) and old favorites bringing fans in for even more Star Wars adventures throughout the year.",
-      "author": "Aimee Hart",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 43,
-      "url": "https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/",
-      "image": "/images/feed/feed-bc907637c9d8.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-e4b70be146f4",
-      "title": "How to block apps from using mobile data on your Android phone",
-      "excerpt": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
-      "body": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Android Phone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Nimrod Aldea)",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Android Phone"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
-      "image": "/images/feed/feed-e4b70be146f4.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-576c1ab9886d",
-      "title": "Stop using your cheap smart plugs — they could be a security risk",
-      "excerpt": "Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check.",
-      "body": "Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Jonny Evans)",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
-      "image": "/images/feed/feed-576c1ab9886d.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-a2decade4ad5",
-      "title": "10 devices that can be powered by an Ethernet cable",
-      "excerpt": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.",
-      "body": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Courtney Holt)",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
-      "image": "/images/feed/feed-a2decade4ad5.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-ff75f9bc298f",
-      "title": "Is it safe to leave LED lights on 24/7?",
-      "excerpt": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.",
-      "body": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Nimrod Aldea)",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
-      "image": "/images/feed/feed-ff75f9bc298f.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-975ee8b69f65",
-      "title": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
-      "excerpt": "Nicolas Cage has plenty of movies that deserved better. And one has found streaming success on Netflix.",
-      "body": "Nicolas Cage is one of the biggest stars working today. It helps that he has an impressive list of IMDb credits to back him up. But not all of his movies are hits. At least when they're released. There are quite a few Cage movies that have fans questioning his choices and wondering what Cage is up to in the film. One such film is a 2023 release that has since found streaming success on Netflix, taking the number 10 spot and seemingly climbing.",
-      "author": "Rachel Leishman",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
-      "image": "/images/feed/feed-975ee8b69f65.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-d4b959dab9f6",
-      "title": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
-      "excerpt": "Dr. David Ochoa, a Pokémon collector and dental hygienist out of central Mexico, has introduced an unusual new payment plan to his clinic",
-      "body": "Dr. David Ochoa, a Pokémon collector and dental hygienist out of central Mexico, has introduced an unusual new payment plan to his clinic\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zack Kotzer",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 51,
-      "url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
-      "image": "/images/feed/feed-d4b959dab9f6.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-10232b154048",
-      "title": "12 Months Of Climate Stories For You To Savor",
-      "excerpt": "As 2026 comes to a close, it would be easy to dismiss climate stories due to the stormy, fierce political climate in the United States. Yet, even though it was often interrupted, climate progress beca…",
-      "body": "As 2026 comes to a close, it would be easy to dismiss climate stories due to the stormy, fierce political climate in the United States. Yet, even though it was often interrupted, climate progress became much more evident as the year progressed. Here are a dozen climate stories that may ... [continued] The post 12 Months Of Climate Stories For You To Savor appeared first on CleanTechnica .",
-      "author": "Carolyn Fortuna",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor/",
-      "image": "/images/feed/feed-10232b154048.jpg",
       "source": "CleanTechnica",
       "isLive": true
     },
@@ -527,48 +739,29 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 46,
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
       "source": "TechCrunch",
       "isLive": true
     },
     {
-      "id": "feed-b13193cb2c00",
-      "title": "Don’t Count The US Wind Industry Out Yet",
-      "excerpt": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land The post Don’t Count The US Win…",
-      "body": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land The post Don’t Count The US Win — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by CleanTechnica, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to CleanTechnica using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Tina Casey",
+      "id": "feed-741113c2deb5",
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Neural. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "msephton",
       "date": "2026-12-26",
       "readTime": "2 min",
-      "section": "cars",
+      "section": "ai",
       "tags": [
-        "Cars"
+        "Neural"
       ],
       "featured": false,
-      "xpReward": 30,
-      "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
-      "image": "/images/feed/feed-b13193cb2c00.jpg",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-c3730d146864",
-      "title": "Super El Niño Could End “Climate Hushing” In The US",
-      "excerpt": "I live in Florida, where the DeSantis administration has banned any discussion of climate change from all official communications. School children in Florida are forbidden to learn about alterations i…",
-      "body": "I live in Florida, where the DeSantis administration has banned any discussion of climate change from all official communications. School children in Florida are forbidden to learn about alterations in the Earth’s climate, on the theory that public funds should not be wasted on such “woke” nonsense. DeSantis and his ... [continued] The post Super El Niño Could End “Climate Hushing” In The US appeared first on CleanTechnica .",
-      "author": "Steve Hanley",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://cleantechnica.com/2026/12/26/super-el-nino-could-end-climate-hushing-in-the-us/",
-      "image": "/images/feed/feed-c3730d146864.png",
-      "source": "CleanTechnica",
+      "xpReward": 37,
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "image": "/images/topics/topic-ai-ml.png",
+      "source": "Hacker News",
       "isLive": true
     },
     {
@@ -584,7 +777,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 41,
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "image": "/images/feed/feed-5d157c83bdc5.jpg",
       "source": "BleepingComputer",
@@ -605,7 +798,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 54,
+      "xpReward": 38,
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
       "image": "/images/feed/feed-db0b4f19a88c.jpg",
       "source": "Space.com",
@@ -624,7 +817,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 46,
       "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
       "image": "/images/feed/feed-8e87c02a0697.jpg",
       "source": "Space.com",
@@ -643,29 +836,10 @@
         "Exploit"
       ],
       "featured": false,
-      "xpReward": 33,
+      "xpReward": 43,
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
       "image": "/images/feed/feed-58671b56e9ea.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-65a52cae1e0e",
-      "title": "The world’s largest offshore wind farm just generated its first power",
-      "excerpt": "Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid. more…",
-      "body": "Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid. more — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Michelle Lewis",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
-      "image": "/images/feed/feed-65a52cae1e0e.jpg",
-      "source": "Electrek",
       "isLive": true
     },
     {
@@ -681,29 +855,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 37,
+      "xpReward": 31,
       "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
       "image": "/images/feed/feed-cfb0f0169c48.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-853743369785",
-      "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
-      "excerpt": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
-      "body": "Don't miss the moon shining close to Jupiter on the evening of Dec. 26 through Dec.27, as the bright star Regulus and Mars line up, creating a gorgeous naked-eye display. The 84%-lit moon will shine low in the eastern sky around 10 p.m. local time for viewers in the U.S. as Jupiter appears less than 10 degrees to its lower left. The pair will appear increasingly close together as dawn approaches on Dec. 27, with the blue-white twinkle of Regulus in the constellation Leo shining nearby. Mars will be visible low on the eastern horizon, but will steadily rise to follow the waning moon as it treads a lazy arc through the winter sky over the course of the night. You can discover the local rise times for planets along with the moon and sun using In-The-Sky's night sky tracker .",
-      "author": " Anthony Wood ",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
-      "image": "/images/feed/feed-853743369785.jpg",
-      "source": "Space.com",
       "isLive": true
     },
     {
@@ -719,7 +874,7 @@
         "Gemini"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 33,
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "image": "/images/feed/feed-b4ffcb9d1b3a.jpg",
       "source": "Wired",
@@ -738,86 +893,10 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 53,
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "image": "/images/feed/feed-1c070819cdf9.jpg",
       "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-cca98724b1e5",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "excerpt": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to li…",
-      "body": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "image": "/images/feed/feed-cca98724b1e5.png",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-ac67e9d80f4b",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "excerpt": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a differen…",
-      "body": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by Jean-François Millet Explanation: An atmospheric nocturnal landscape from around 1850 , this oil painting is the work of French artist Jean-François Millet . It features a dramatic and astronomical dark night sky with shooting stars , also known as meteors, along with bright star Sirius in the constellation Canis Major on the left.",
-      "author": "NASA Breaking News",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "image": "/images/feed/feed-ac67e9d80f4b.jpg",
-      "source": "NASA Breaking News",
-      "isLive": true
-    },
-    {
-      "id": "feed-eebd3e4ceaf5",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "excerpt": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. T…",
-      "body": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "image": "/images/feed/feed-eebd3e4ceaf5.png",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-38d3298b0457",
-      "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
-      "excerpt": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
-      "body": "Perfectly timed for the release of Dune: Part 3 in cinemas on Friday (Dec. 18), scientists have revealed a self-burrowing probe inspired by the giant sandworms in the popular science fiction franchise. The robot could make it easier for engineers to investigate soil in hard-to-reach places where conventional drilling is difficult. Researchers at ETH Zurich in Switzerland have developed a worm-like probe that can burrow through sand using a pair of mechanical anchors, mimicking the underground movements of the enormous fictional creatures that roam the deserts of Arrakis in Frank Herbert's \" Dune .\" The experimental device is designed not only to navigate underground but also to analyze the soil as it moves, potentially offering a new way to investigate ground conditions beneath infrastruct…",
-      "author": " Samantha Mathewson ",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
-      "image": "/images/feed/feed-38d3298b0457.jpg",
-      "source": "Space.com",
       "isLive": true
     },
     {
@@ -834,7 +913,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 41,
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
       "source": "TechCrunch",
@@ -853,102 +932,24 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 46,
+      "xpReward": 40,
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
       "source": "TechCrunch",
       "isLive": true
-    },
-    {
-      "id": "feed-1d14fbd69238",
-      "title": "Gemini and Claude are chipping away at ChatGPT’s lead",
-      "excerpt": "Claude’s annual web traffic surged by a staggering 508%.",
-      "body": "A new study reiterates that OpenAI’s ChatGPT attracts more web traffic than all of its direct competitors, even while its overall dominance over the AI chatbot market is slowly beginning to slip. The 2027 AI Tools Ranking Index study was shared by Onelittleweb , and it analyzed web traffic across 6,054 AI tools between November 2024 and October 2026. In the study, the November 2025 to October 2026 period is referred to as “now,” while the preceding November 2024 to October 2025 period is referred to as “before.”",
-      "author": "Karandeep Singh Oberoi",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Chatgpt",
-        "Gemini",
-        "Claude"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
-      "image": "/images/feed/feed-1d14fbd69238.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-08c83fbb6053",
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "excerpt": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "body": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.\n\nThis report, published by Wired, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Wired using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Amiee Flynn-Curran",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Ai"
-      ],
-      "featured": false,
-      "xpReward": 43,
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "image": "/images/feed/feed-08c83fbb6053.jpg",
-      "source": "Wired",
-      "isLive": true
-    },
-    {
-      "id": "feed-77d701e99377",
-      "title": "A Sonnet for Another Machine",
-      "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "body": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\n\nThis report, published by OpenAI Blog, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to OpenAI Blog using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "OpenAI Blog",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Ai"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "image": "/images/feed/feed-77d701e99377.png",
-      "source": "OpenAI Blog",
-      "isLive": true
-    },
-    {
-      "id": "feed-b8db9f7af6da",
-      "title": "Animating worlds",
-      "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "body": "A deeper preview of how artists can use AI to create and refine fully editable animations.\n\nThis report, published by OpenAI Blog, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to OpenAI Blog using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "OpenAI Blog",
-      "date": "2026-12-23",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Ai"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://openai.com/index/animating-worlds",
-      "image": "/images/feed/feed-b8db9f7af6da.jpg",
-      "source": "OpenAI Blog",
-      "isLive": true
     }
   ],
   "breakingNews": [
-    "DEV.TO: MCP Servers Can Now Ship Skills, Run Background Tasks, and Handle Files",
-    "DEV.TO: Designing a Multi-State Indian Professional Tax (PT) Rule Engine & Compliance Schema",
-    "DEV.TO: Architecting a Multi-State Indian Professional Tax (PT) Rule Engine: Schema-Driven Slabs, Gender Overrides & Feb Adjustments",
-    "DEV.TO: AWS Bedrock vs Azure AI Foundry vs Google Vertex AI vs Alibaba Model Studio: Which LLM Platform?",
-    "DEV.TO: Stop Pasting Code into Chatbots: Build a .NET Codebase Detective",
-    "DEV.TO: 5 ways to study for a cloud certification (without cramming the week before)",
-    "DEV.TO: Managing a handful of DigitalOcean Droplets with one tagged API call",
-    "POLYGON: 'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
-    "POLYGON: James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
-    "NASA BREAKING NEWS: APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall"
+    "DEV.TO: Deploying Production LLM, RAG, and Voice AI Systems in Nigeria: Architecture Notes from MISA and Naza",
+    "DEV.TO: How to add AI customer support triage to any app with one API",
+    "DEV.TO: I Called the AI's Alert a False Alarm. The Log Says It Was Right",
+    "BLEEPINGCOMPUTER: Vodafone data breach exposes banking details of some UK customers",
+    "DEV.TO: The scope IS the honesty",
+    "DEV.TO: Eliminate 16x16 Tilemap UV Seams with 2px Extruded Padding",
+    "DEV.TO: 我說 AI 誤報，回頭查 log，它才是對的",
+    "DEV.TO: My agent almost missed its own deadline by 8 hours",
+    "ELECTREK: BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+    "KOTAKU: Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’"
   ],
   "sectionVideos": {}
 }
