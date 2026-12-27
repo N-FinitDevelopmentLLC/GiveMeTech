@@ -1,88 +1,12 @@
 {
-  "fetchedAt": "2026-12-27T02:05:35.486Z",
+  "fetchedAt": "2026-12-27T09:37:10.145Z",
   "articles": [
     {
-      "id": "feed-51164c811293",
-      "title": "Cara Mengatasi VPS Linux Penuh Akibat Log Docker",
-      "excerpt": "Note Ringkasan Cepat Disk VPS penuh akibat Docker biasanya disebabkan oleh file log JSON yang tidak terbatas ukurannya. Solusinya adalah melakukan truncate file log secara aman dan mengonfigurasi 'log…",
-      "body": "Note Ringkasan Cepat Disk VPS penuh akibat Docker biasanya disebabkan oleh file log JSON yang tidak terbatas ukurannya. Solusinya adalah melakukan truncate file log secara aman dan mengonfigurasi 'log-opts' pada daemon Docker untuk membatasi ukuran file log secara otomatis di masa depan. Gejala error yang paling sering membuat panik developer saat mengelola server produksi adalah munculnya pesan sistem No space left on device atau layanan aplikasi tiba-tiba tumbang tanpa peringatan. Ketika diperiksa menggunakan terminal VPS Linux, layanan container Docker mendadak berhenti merespons karena partisi disk /var/lib/docker terkuras habis oleh file log JSON yang membengkak tanpa kendali.",
-      "author": "Ubaidillah (UDevArt)",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 44,
-      "url": "https://dev.to/udevart/cara-mengatasi-vps-linux-penuh-akibat-log-docker-55p0",
-      "image": "/images/feed/feed-51164c811293.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-94de0a18e1ba",
-      "title": "Agent vs Automation Governance: Why Enterprises Are Solving the Wrong Problem",
-      "excerpt": "Enterprise teams tell themselves they’re deploying autonomous AI agents. In reality, according to Deloitte’s research on enterprise AI trends, a significant share of what gets marketed as “agentic AI”…",
-      "body": "Enterprise teams tell themselves they’re deploying autonomous AI agents. In reality, according to Deloitte’s research on enterprise AI trends, a significant share of what gets marketed as “agentic AI” is legacy automation wearing a conversational interface—and that distinction means the agent vs automation governance problem is not what most teams think it is. Google’s Gemini Enterprise Agent Platform ships with cryptographic agent identity baked into the architecture, yet 86% to 89% of agentic AI pilots never reach production, with governance breakdowns cited as the primary cause. The crisis isn’t the tooling. It’s that enterprises are governing the wrong thing entirely. Table of Contents What Are You Actually Building: Agent or Automation?",
-      "author": "MeTechTech",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 48,
-      "url": "https://dev.to/metechtech/agent-vs-automation-governance-why-enterprises-are-solving-the-wrong-problem-1e1e",
-      "image": "/images/feed/feed-94de0a18e1ba.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-fe3055d15c3a",
-      "title": "Vybase Authentication: Zero-Setup Google Sign-In, WhatsApp OTP, SMS OTP, and Passkeys",
-      "excerpt": "Authentication is often the first integration that delays a launch. You need a Google consent screen, an SMS provider, redirect URLs, session handling, and rules that stop one user from reading anothe…",
-      "body": "Authentication is often the first integration that delays a launch. You need a Google consent screen, an SMS provider, redirect URLs, session handling, and rules that stop one user from reading another user's data. Vybase Auth puts those pieces in the same project as your database and storage. This guide covers Zero-Setup Google Sign-In, WhatsApp OTP, and SMS OTP first, then email passwords, passkeys, signing in with a Zyvraon Terminals Pvt Ltd account, and the security controls around them. Zero-Setup Google Sign-In Enable Google under your project's sign-in methods and call the SDK. Vybase's shared Google app handles the OAuth flow, so you do not need to create a Google Cloud project or copy a client secret.",
-      "author": "Vybase",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 32,
-      "url": "https://dev.to/vybase/vybase-authentication-zero-setup-google-sign-in-whatsapp-otp-sms-otp-and-passkeys-na5",
-      "image": "/images/feed/feed-fe3055d15c3a.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-1914737545e5",
-      "title": "Using an OpenAI-compatible AI gateway: Python setup and token costs",
-      "excerpt": "A single OpenAI-compatible client can make it easier to switch between model endpoints. The details still matter: the base URL, model ID, token accounting and the trust boundary all need to be explici…",
-      "body": "A single OpenAI-compatible client can make it easier to switch between model endpoints. The details still matter: the base URL, model ID, token accounting and the trust boundary all need to be explicit. This example uses Cheap AI, the API gateway we operate. It is a paid, pay-as-you-go service. Its site describes the models it serves as alternatives with similar capabilities to the named model families. Check the model details before sending production data. Configure the client Install the Python SDK in a virtual environment: python -m pip install openai export CHEAPAI_KEY = \"your-api-key\" export CHEAPAI_MODEL = \"model-id-from-the-pricing-page\" Keep the key in an environment variable or secret manager. Do not commit it to your repository.",
-      "author": "Cheap AI",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Python"
-      ],
-      "featured": true,
-      "xpReward": 38,
-      "url": "https://dev.to/cheapai_store/using-an-openai-compatible-ai-gateway-python-setup-and-token-costs-6gg",
-      "image": "/images/feed/feed-1914737545e5.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-4d95781af94b",
-      "title": "Testing an Approval-First AI Agent Workflow: Lessons From HeyMint and Claude Code Skills",
-      "excerpt": "AI-assisted disclosure: this article was drafted with AI assistance and reviewed by a human before publishing. An agent with desktop access is only useful if you can trust its failure modes. HeyMint,…",
-      "body": "AI-assisted disclosure: this article was drafted with AI assistance and reviewed by a human before publishing. Why approval-first matters An agent with desktop access is only useful if you can trust its failure modes. HeyMint, a free open-source voice agent that lives in the MacBook notch with 100+ desktop tools, makes one design choice I wish every agent copied: it pauses for approval before risky actions. The agent proposes, you dispose. A practical test workflow Start in a sandbox folder with copies, never originals. Give one narrow task, for example renaming screenshots by date. Read every approval prompt literally. If a step deletes, sends, or overwrites, stop and inspect. Check data flow: is it open source, what leaves the machine, and do you bring your own API keys?",
-      "author": "AI Tools Daily",
+      "id": "feed-78e95f8a24a0",
+      "title": "MCP Servers Can Now Ship Skills, Run Background Tasks, and Handle Files",
+      "excerpt": "Image: Model Context Protocol via Wikimedia Commons, Public domain Exposing a REST API through the Model Context Protocol solved the wiring problem for AI agents, yet tool schemas alone rarely teach a…",
+      "body": "Image: Model Context Protocol via Wikimedia Commons, Public domain Exposing a REST API through the Model Context Protocol solved the wiring problem for AI agents, yet tool schemas alone rarely teach a model how to use a complex product safely. An agent might see twenty endpoints for Shopify, Atlassian, or Supabase, guess the wrong call order, stall the conversation while a slow query runs, or execute a destructive mutation without checking with the user first. On November 24, 2026, Anthropic shipped a major set of open MCP extensions to turn tool servers into stateful, self-documenting collaborators.",
+      "author": "Mango Developer",
       "date": "2026-12-27",
       "readTime": "2 min",
       "section": "software",
@@ -91,17 +15,17 @@
       ],
       "featured": true,
       "xpReward": 53,
-      "url": "https://dev.to/aitoolsdaily/testing-an-approval-first-ai-agent-workflow-lessons-from-heymint-and-claude-code-skills-397g",
-      "image": "/images/feed/feed-4d95781af94b.webp",
+      "url": "https://dev.to/mango7777/mcp-servers-can-now-ship-skills-run-background-tasks-and-handle-files-3bcn",
+      "image": "/images/feed/feed-78e95f8a24a0.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-7e09d9e933f2",
-      "title": "We're growing 8% a month — why is the bank account empty? A 12-month cash flow forecast in one HTML file",
-      "excerpt": "\"We're growing 8% a month — why is the bank account empty?\" I put that question into a calculator this week. CashflowCalc is one of 120 free, browser-only tools I've been building at AllCalc — single…",
-      "body": "\"We're growing 8% a month — why is the bank account empty?\" I put that question into a calculator this week. CashflowCalc is one of 120 free, browser-only tools I've been building at AllCalc — single HTML files, no backend, no signup, no cookies, $0 spent. This one forecasts 12 months of closing cash from six inputs: opening cash, monthly revenue, growth, COGS, fixed costs, and the three delay numbers that actually move cash — DSO, DPO and DIO. Here is the preset the page opens with, the whole 12-month table, and why a growing business can hit zero in month 5.",
-      "author": "서정규",
+      "id": "feed-17855f51b4c8",
+      "title": "Designing a Multi-State Indian Professional Tax (PT) Rule Engine & Compliance Schema",
+      "excerpt": "Professional Tax (PT) in India looks deceptively simple until you build a multi-state payroll engine. Because PT is a state-level levy capped at ₹2,500 per annum under Article 276(2) of the Constituti…",
+      "body": "Professional Tax (PT) in India looks deceptively simple until you build a multi-state payroll engine. Because PT is a state-level levy capped at ₹2,500 per annum under Article 276(2) of the Constitution , every state defines its own salary slabs, gender exemptions, February balancing adjustments, and monthly vs. half-yearly filing cycles. Hardcoding if (state === 'MH') blocks quickly becomes unmaintainable when West Bengal revises slabs or Karnataka introduces a February ₹300 adjustment. Here is how to architect a data-driven PT Rule Engine and relational schema. 1.",
+      "author": "Ajay Kumar Thakur",
       "date": "2026-12-27",
       "readTime": "2 min",
       "section": "software",
@@ -109,29 +33,314 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 31,
-      "url": "https://dev.to/allcalc/were-growing-8-a-month-why-is-the-bank-account-empty-a-12-month-cash-flow-forecast-in-one-html-5dl9",
-      "image": "/images/feed/feed-7e09d9e933f2.webp",
+      "xpReward": 50,
+      "url": "https://dev.to/acconova/designing-a-multi-state-indian-professional-tax-pt-rule-engine-compliance-schema-2hib",
+      "image": "/images/feed/feed-17855f51b4c8.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-a01d85e614bd",
-      "title": "Vybase Postgres: SQL, Realtime Data, Offline Sync, and Branches",
-      "excerpt": "Most apps need two kinds of data storage. A booking system wants relational tables, foreign keys, and constraints. A user activity feed or a flexible settings object is often easier as a JSON document…",
-      "body": "Most apps need two kinds of data storage. A booking system wants relational tables, foreign keys, and constraints. A user activity feed or a flexible settings object is often easier as a JSON document. Vybase gives each project both, on PostgreSQL, and adds realtime updates, offline sync, and branches for testing changes. This article builds a small task app and shows when to use each part. Two data models in one project Document collections SQL database SDK entry point zyv.db.from(\"todos\") zyv.sql.from(\"todos\") Structure JSON documents, optional field types Postgres tables, columns, constraints, views, indexes Best for Feeds, profiles, nested content, offline-first mobile data Orders, inventory, bookings, reporting joins Access control Collection rules Per-table rules; a table without rul…",
-      "author": "Vybase",
+      "id": "feed-2d50d644149e",
+      "title": "Architecting a Multi-State Indian Professional Tax (PT) Rule Engine: Schema-Driven Slabs, Gender Overrides & Feb Adjustments",
+      "excerpt": "If you have ever hardcoded if (salary > 10000) return 200; for Indian Professional Tax (PT), you already know how quickly it breaks in production. In India, PT is a state-level levy governed by Articl…",
+      "body": "If you have ever hardcoded if (salary &gt; 10000) return 200; for Indian Professional Tax (PT) , you already know how quickly it breaks in production. In India, PT is a state-level levy governed by Article 276(2) of the Constitution , which caps the annual deduction at ₹2,500 per person per financial year —but delegates slab thresholds, gender exemptions, and filing cadences to individual state legislatures. A production-grade payroll engine must handle: Zero-PT states (Delhi, Haryana, Uttar Pradesh, Rajasthan, and Odisha—which abolished PT effective April 1, 2026). Gender-based exemptions (e.g., Maharashtra exempts women earning up to ₹25,000/month). Month-specific overrides (e.g., Maharashtra and Karnataka jump from ₹200 to ₹300 in February to hit the ₹2,500 annual cap). Half-yearly vs.",
+      "author": "Ajay Kumar Thakur",
       "date": "2026-12-27",
       "readTime": "2 min",
       "section": "software",
       "tags": [
         "Software"
       ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://dev.to/vybase/vybase-postgres-sql-realtime-data-offline-sync-and-branches-7eo",
-      "image": "/images/feed/feed-a01d85e614bd.webp",
+      "featured": true,
+      "xpReward": 44,
+      "url": "https://dev.to/acconova/architecting-a-multi-state-indian-professional-tax-pt-rule-engine-schema-driven-slabs-gender-4218",
+      "image": "/images/feed/feed-2d50d644149e.webp",
       "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-dcd88752d21f",
+      "title": "AWS Bedrock vs Azure AI Foundry vs Google Vertex AI vs Alibaba Model Studio: Which LLM Platform?",
+      "excerpt": "Originally published on the Eden AI blog. Picking an LLM platform used to be a side effect of picking a cloud. If your company ran on AWS, you used Bedrock. If it ran on Azure, you used OpenAI through…",
+      "body": "Originally published on the Eden AI blog . Picking an LLM platform used to be a side effect of picking a cloud. If your company ran on AWS, you used Bedrock. If it ran on Azure, you used OpenAI through Azure. That shortcut no longer holds. In 2026, each platform has its own signature models, its own prices for the same model, and its own agent tooling, and the differences are large enough to change what you can build. This guide compares the four platforms most teams shortlist: Amazon Bedrock, Azure AI Foundry, Google Vertex AI and Alibaba Cloud Model Studio. It covers which models each one gives you, what the same model costs on each, where your data can stay, and how to avoid betting your product on a single one.",
+      "author": "Taha Zemmouri",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 32,
+      "url": "https://dev.to/tahazemmouri/aws-bedrock-vs-azure-ai-foundry-vs-google-vertex-ai-vs-alibaba-model-studio-which-llm-platform-2e70",
+      "image": "/images/feed/feed-dcd88752d21f.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-b6c2f156a712",
+      "title": "Stop Pasting Code into Chatbots: Build a .NET Codebase Detective",
+      "excerpt": "When people build AI tools for codebases, the first instinct is almost always \"chunk files into 500 characters, throw them into a vector store, and chat.\" But in strongly typed C# / .NET projects buil…",
+      "body": "When people build AI tools for codebases, the first instinct is almost always \"chunk files into 500 characters, throw them into a vector store, and chat.\" But in strongly typed C# / .NET projects built around Dependency Injection, that breaks down quickly: OrderController doesn't reference OrderService directly—it depends on IOrderService . I wanted to build an interactive codebase explorer in C# / .NET 11 that goes beyond naive RAG and actually understands .NET architectures: Parses C# files with Roslyn ( Microsoft.CodeAnalysis.CSharp ) without needing to compile the target repository, Resolves Controller → Service → Repository / DbContext DI chains into an interactive D3.js graph, Equips the AI agent with real tool-calling functions to read source files, run BFS blast-radius analysis, an…",
+      "author": "Beril Tezcan",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 35,
+      "url": "https://dev.to/beril_tezcan/stop-pasting-code-into-chatbots-build-a-net-codebase-detective-2mfe",
+      "image": "/images/feed/feed-b6c2f156a712.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-4d141cdd45f2",
+      "title": "5 ways to study for a cloud certification (without cramming the week before)",
+      "excerpt": "A certification exam rarely goes wrong on exam day. It goes wrong three weeks earlier, when \"I'll start this weekend\" turns into forty browser tabs and one very long Sunday. Reading the docs again fee…",
+      "body": "A certification exam rarely goes wrong on exam day. It goes wrong three weeks earlier, when \"I'll start this weekend\" turns into forty browser tabs and one very long Sunday. Reading the docs again feels like studying, but it mostly tests whether the page looks familiar. The exam asks you to remember things with no page in front of you. Here are five ways to practice remembering, from free to paid, and who each one is for. Disclosure: #2, Cram Meld, is made by the team I work with at Info Inlet. I've tried to be fair about where it fits and where another option on this list is the better pick. One rule for all of them: stay away from \"brain dumps\" that claim to have the real exam questions. Using them breaks the exam rules, and it can cost you the certification. 1.",
+      "author": "James Anderson",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 37,
+      "url": "https://dev.to/james_anderson_h/5-ways-to-study-for-a-cloud-certification-without-cramming-the-week-before-58p",
+      "image": "/images/feed/feed-4d141cdd45f2.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-9a34c72375c5",
+      "title": "Managing a handful of DigitalOcean Droplets with one tagged API call",
+      "excerpt": "Earlier this week I spent a morning throwing requests at DigitalOcean's new resource-limits endpoint for another post, and came away from it with the account's tags page open in another browser tab. I…",
+      "body": "Earlier this week I spent a morning throwing requests at DigitalOcean's new resource-limits endpoint for another post, and came away from it with the account's tags page open in another browser tab. I tag most things I create just to keep track of what belongs to which experiment, but I'd never actually used a tag for anything beyond filtering a list afterwards. DigitalOcean's API docs mention you can act on tagged Droplets directly: power a whole group off, on, or delete them, without naming a single ID. I wanted to know what that actually bought me over just looping through IDs myself, since I write that loop often enough that it has its own helper function by now.",
+      "author": "Alex Georgiev",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Api"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://dev.to/alexgeorgiev17/managing-a-handful-of-digitalocean-droplets-with-one-tagged-api-call-18o2",
+      "image": "/images/feed/feed-9a34c72375c5.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-485177e915d4",
+      "title": "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
+      "excerpt": "Moe was Calvin’s big dumb bully in Calvin and Hobbes. Here is his best quote from the beloved comic strip.",
+      "body": "In the comic strip Calvin and Hobbes , Calvin often considers his babysitter Rosalyn his arch-nemesis. He regularly plots against her and tries to sabotage her relationship with her boyfriend. He even locked her out of the house once while she was babysitting him, which got him into big trouble with his parents.",
+      "author": "Brian VanHooker",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/",
+      "image": "/images/feed/feed-485177e915d4.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-0f93b0a302c8",
+      "title": "James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
+      "excerpt": "M. Night Shyamalan’s Split showcases a remarkable performance from James McAvoy. Watch it on Netflix before it leaves Jan. 1.",
+      "body": "Hollywood isn't very good at keeping secrets anymore. Studios announce sequels to movies that haven't been released yet, casting announcements can reveal plot developments years in advance, and audiences have been conditioned to sit through several minutes of closing credits for a glimpse of another movie . In 2017, M. Night Shyamalan managed to make an entire sequel without telling audiences they were watching one.",
+      "author": "Terry Terrones",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://www.polygon.com/split-james-mcavoy-leaving-netflix-january-2027/",
+      "image": "/images/feed/feed-0f93b0a302c8.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-68c743442211",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "excerpt": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different…",
+      "body": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Original Annotated Geminid Meteors over the Mangyu Waterfall Explanation: Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunnan Province , China .",
+      "author": "NASA Breaking News",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "image": "/images/feed/feed-68c743442211.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-e01d3f7233b7",
+      "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
+      "excerpt": "I’ve been driving electric for 15 years, and lately I’ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates vo…",
+      "body": "I&#8217;ve been driving electric for 15 years, and lately I&#8217;ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates voters. It sounds especially strange because the current administration has slowed many clean energy initiatives here. But I think ... [continued] The post Climate Has Won Electricity &#038; Transportation, The Next Phase Needs More Doers, Fewer Talkers appeared first on CleanTechnica .",
+      "author": "Paul Fosse",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/",
+      "image": "/images/feed/feed-e01d3f7233b7.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-efda55d3d507",
+      "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+      "excerpt": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which…",
+      "body": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Zac Hall",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 35,
+      "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
+      "image": "/images/feed/feed-efda55d3d507.png",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-3f896cce0a6d",
+      "title": "3 Elite Movies To Watch on Netflix This Weekend",
+      "excerpt": "Check out these promising movie titles on the popular streaming service.",
+      "body": "As festive cheer still lingers in the air, the weekend might be the best time to slow down for the winter and ease into the comfort of the holiday season. Here are three exceptional movies you can watch on Netflix if you plan to stay in this weekend.",
+      "author": "Debopriyaa Dutta",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 42,
+      "url": "https://www.polygon.com/elite-movies-watch-netflix-weekend/",
+      "image": "/images/feed/feed-3f896cce0a6d.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-7f3a2b655e6f",
+      "title": "XPENG YoYo Offers Business Class Level Robotaxi Service",
+      "excerpt": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was accompanied by my friend Dan Caesar of El…",
+      "body": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was accompanied by my friend Dan Caesar of Electric Vehicles Global, who you may remember from the Fully Charged Show/Everything Electric. In ... [continued] The post XPENG YoYo Offers Business Class Level Robotaxi Service appeared first on CleanTechnica .",
+      "author": "Larry Evans",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
+      "image": "/images/feed/feed-7f3a2b655e6f.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-50c2a2c2b9d3",
+      "title": "Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)",
+      "excerpt": "A brickworks in the UK plans to replace its gas-fired kilns with green hydrogen, laying the groundwork to decarbonize other facilities around the world The post Europe’s Little Green Hydrogen Engine K…",
+      "body": "A brickworks in the UK plans to replace its gas-fired kilns with green hydrogen, laying the groundwork to decarbonize other facilities around the world The post Europe&#8217;s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too) appeared first on CleanTechnica .",
+      "author": "Tina Casey",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
+      "image": "/images/feed/feed-50c2a2c2b9d3.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-42037c8dcb21",
+      "title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?",
+      "excerpt": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI’s Colossus in Memphis, and in less than three years the buildout has spread into Missi…",
+      "body": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI&#8217;s Colossus in Memphis, and in less than three years the buildout has spread into Mississippi, down to Starbase in Texas, and out to the Arizona desert, with solar-powered data ... [continued] The post SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate? appeared first on CleanTechnica .",
+      "author": "Paul Fosse",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Spacex"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
+      "image": "/images/feed/feed-42037c8dcb21.jpg",
+      "source": "CleanTechnica",
+      "isLive": true
+    },
+    {
+      "id": "feed-bf025be57cea",
+      "title": "Netflix Officially Confirms New Twilight Series for Two Seasons",
+      "excerpt": "Midnight Sun, the retelling of Twilight from Edward Cullen's point of view, is coming to Netflix as a two-season animated series.",
+      "body": "Love it or hate it, you've probably encountered the Twilight series at some point in your life. And the popularity of the vampire romantic drama is not over yet: Netflix is taking Midnight Sun , a 2020 novel that retells Twilight from Edward Cullen's perspective, and turning it into an animated television series.",
+      "author": "Ashely Claudino",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 47,
+      "url": "https://www.polygon.com/twilight-netflix-new-series-midnight-sun/",
+      "image": "/images/feed/feed-bf025be57cea.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-7f8a5c7fccf8",
+      "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+      "excerpt": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering, which offers 15W Qi…",
+      "body": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering , which offers 15W Qi2 charging. Both come in much lighter than you’d expect, and both offer premium aluminum builds that are cold to the touch. more…",
+      "author": "Michael Burkhardt",
+      "date": "2026-12-27",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Hands-on"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+      "image": "/images/feed/feed-7f8a5c7fccf8.jpg",
+      "source": "9to5Mac",
       "isLive": true
     },
     {
@@ -147,7 +356,7 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 33,
       "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
       "image": "/images/feed/feed-0899fa694cef.jpg",
       "source": "Engadget",
@@ -166,7 +375,7 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 30,
+      "xpReward": 43,
       "url": "https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/",
       "image": "/images/feed/feed-bc907637c9d8.jpg",
       "source": "Polygon",
@@ -185,7 +394,7 @@
         "Android Phone"
       ],
       "featured": false,
-      "xpReward": 31,
+      "xpReward": 44,
       "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
       "image": "/images/feed/feed-e4b70be146f4.jpg",
       "source": "Engadget",
@@ -204,7 +413,7 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 52,
       "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
       "image": "/images/feed/feed-576c1ab9886d.jpg",
       "source": "Engadget",
@@ -223,7 +432,7 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 35,
       "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
       "image": "/images/feed/feed-a2decade4ad5.jpg",
       "source": "Engadget",
@@ -242,28 +451,9 @@
         "Gadgets"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 50,
       "url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
       "image": "/images/feed/feed-ff75f9bc298f.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-762447ff32ac",
-      "title": "The QR code iPhone and Android feature most people probably overlook",
-      "excerpt": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.",
-      "body": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Iphone. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Filipe Espósito)",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Iphone"
-      ],
-      "featured": false,
-      "xpReward": 39,
-      "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
-      "image": "/images/feed/feed-762447ff32ac.jpg",
       "source": "Engadget",
       "isLive": true
     },
@@ -280,7 +470,7 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 39,
       "url": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
       "image": "/images/feed/feed-975ee8b69f65.jpg",
       "source": "Polygon",
@@ -299,7 +489,7 @@
         "Gaming"
       ],
       "featured": false,
-      "xpReward": 49,
+      "xpReward": 51,
       "url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
       "image": "/images/feed/feed-d4b959dab9f6.jpg",
       "source": "Kotaku",
@@ -318,67 +508,10 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 33,
+      "xpReward": 40,
       "url": "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor/",
       "image": "/images/feed/feed-10232b154048.jpg",
       "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-af8e95ef8303",
-      "title": "3 things to consider when buying a new Samsung phone",
-      "excerpt": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone.",
-      "body": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "staff@engadget.com (Roger Fingas)",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
-      "image": "/images/feed/feed-af8e95ef8303.jpg",
-      "source": "Engadget",
-      "isLive": true
-    },
-    {
-      "id": "feed-0bc0d8afea1f",
-      "title": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
-      "excerpt": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
-      "body": "A new weekend brings great new savings on games, anime, and more. Today, you can save big on Metroid Prime 4: Beyond, Hyrule Warriors: Age of Imprisonment, Metroid Ravenous, Lego Batman: Legacy of the Dark Knight, The Art of Splatoon 3, Metaphor: ReFantazio, and more. Check out our top picks below for Saturday, December 26. Metroid Prime 4: Beyond for $29.99 Metroid Prime 4: Beyond is on sale for $29.99 at Target today. In our 8/10 review , we wrote, &quot;Metroid Prime 4: Beyond is an excellent, if relatively uneven, revival that reaches heights worthy of the Metroid name in its best moments.&quot; Save $10 on Metroid Ravenous Metroid Ravenous is just about one month away, but you can already save $10 off a physical copy at Amazon!",
-      "author": "Noah Hunter",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://www.ign.com/articles/best-deals-for-december-26-2026",
-      "image": "/images/feed/feed-0bc0d8afea1f.jpg",
-      "source": "IGN",
-      "isLive": true
-    },
-    {
-      "id": "feed-f05b312038a4",
-      "title": "Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch Was A Virtua Cop Knock Off",
-      "excerpt": "Without a clear sense of what a console shooter was capable of, or even the Nintendo 64's controller scheme, Bond's polygonal debut nearly resembled one of Sega's light gun hits",
-      "body": "Without a clear sense of what a console shooter was capable of, or even the Nintendo 64's controller scheme, Bond's polygonal debut nearly resembled one of Sega's light gun hits\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zack Kotzer",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 31,
-      "url": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703",
-      "image": "/images/feed/feed-f05b312038a4.jpg",
-      "source": "Kotaku",
       "isLive": true
     },
     {
@@ -394,48 +527,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 37,
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
       "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-9f84c7cc65af",
-      "title": "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
-      "excerpt": "The new film 'Avengers: Doomsday' had a problem with female characters. Where were the female X-Men heroes?",
-      "body": "The Marvel Cinematic Universe used to have a female hero problem. In the years since The Avengers , the franchise has done a lot of work to include female centric stories and heroes just as its comic had done before it. It didn't really extend into Avengers: Doomsday though. And the excuses as to why there weren't as many female heroes feel a little shallow. Especially when teams like the X-Men have a lot of powerful women on their side, women who were represented in the Fox films and who fans would have loved to see back on screen in Doomsday .",
-      "author": "Rachel Leishman",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
-      "image": "/images/feed/feed-9f84c7cc65af.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-eccfd6aaddbc",
-      "title": "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
-      "excerpt": "“It shows how powerful and savage he is.”",
-      "body": "The 1993 DC Comics story arc Batman: Knightfall shocked readers by laying Batman low, introducing the vicious villain Bane who broke Bruce Wayne’s back and forced him to find a replacement hero to protect Gotham City. Director Jeff Wamester is adapting Knightfall into an animated trilogy, and while writer Jeremy Adams stayed very faithful to the source material for the first film, writer and producer Jim Krieg takes more liberties with the follow-up, Knightquest . He tells Polygon he’s taking advantage of the self-contained, R-rated series to do things you couldn’t get away with in ‘90s comic books.",
-      "author": "Sam Nelson",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
-      "image": "/images/feed/feed-eccfd6aaddbc.jpg",
-      "source": "Polygon",
       "isLive": true
     },
     {
@@ -451,7 +546,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 52,
+      "xpReward": 30,
       "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
       "image": "/images/feed/feed-b13193cb2c00.jpg",
       "source": "CleanTechnica",
@@ -470,7 +565,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 40,
       "url": "https://cleantechnica.com/2026/12/26/super-el-nino-could-end-climate-hushing-in-the-us/",
       "image": "/images/feed/feed-c3730d146864.png",
       "source": "CleanTechnica",
@@ -489,7 +584,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 38,
+      "xpReward": 34,
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "image": "/images/feed/feed-5d157c83bdc5.jpg",
       "source": "BleepingComputer",
@@ -510,7 +605,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 54,
       "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
       "image": "/images/feed/feed-db0b4f19a88c.jpg",
       "source": "Space.com",
@@ -529,7 +624,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 44,
+      "xpReward": 38,
       "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
       "image": "/images/feed/feed-8e87c02a0697.jpg",
       "source": "Space.com",
@@ -548,7 +643,7 @@
         "Exploit"
       ],
       "featured": false,
-      "xpReward": 50,
+      "xpReward": 33,
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
       "image": "/images/feed/feed-58671b56e9ea.jpg",
       "source": "BleepingComputer",
@@ -567,7 +662,7 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 36,
       "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
       "image": "/images/feed/feed-65a52cae1e0e.jpg",
       "source": "Electrek",
@@ -586,30 +681,10 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 33,
+      "xpReward": 37,
       "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
       "image": "/images/feed/feed-cfb0f0169c48.jpg",
       "source": "BleepingComputer",
-      "isLive": true
-    },
-    {
-      "id": "feed-5a1f54d16f5f",
-      "title": "2026 Was The Year I Stopped Worrying About EV Range",
-      "excerpt": "After thousands of miles driving EVs around Europe, my range anxiety faded away. Modern cars and chargers are just that good.",
-      "body": "After thousands of miles driving EVs around Europe, my range anxiety faded away. Modern cars and chargers are just that good.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ev Range, Ev. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "InsideEVs",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Ev Range",
-        "Ev"
-      ],
-      "featured": false,
-      "xpReward": 48,
-      "url": "https://insideevs.com/features/819868/range-anxiety-stopped-worrying/",
-      "image": "/images/feed/feed-5a1f54d16f5f.jpg",
-      "source": "InsideEVs",
       "isLive": true
     },
     {
@@ -625,7 +700,7 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 39,
       "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
       "image": "/images/feed/feed-853743369785.jpg",
       "source": "Space.com",
@@ -644,7 +719,7 @@
         "Gemini"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 50,
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "image": "/images/feed/feed-b4ffcb9d1b3a.jpg",
       "source": "Wired",
@@ -663,7 +738,7 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 48,
+      "xpReward": 31,
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "image": "/images/feed/feed-1c070819cdf9.jpg",
       "source": "The Hacker News",
@@ -682,7 +757,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 39,
+      "xpReward": 44,
       "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
       "image": "/images/feed/feed-cca98724b1e5.png",
       "source": "The Hacker News",
@@ -701,49 +776,10 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 47,
+      "xpReward": 32,
       "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
       "image": "/images/feed/feed-ac67e9d80f4b.jpg",
       "source": "NASA Breaking News",
-      "isLive": true
-    },
-    {
-      "id": "feed-42c4a6b4d9c2",
-      "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
-      "excerpt": "Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen by the automotive venture backed by Che…",
-      "body": "Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 2027 but will come ... [continued] The post Japan-China Automotive Venture Sets EV Kei Car for 2027 launch appeared first on CleanTechnica .",
-      "author": "Raymond Tribdino",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Automotive",
-        "Ev"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
-      "image": "/images/feed/feed-42c4a6b4d9c2.webp",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-ca4f5470b258",
-      "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
-      "excerpt": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households…",
-      "body": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
-      "author": "Raymond Tribdino",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
-      "image": "/images/feed/feed-ca4f5470b258.jpg",
-      "source": "CleanTechnica",
       "isLive": true
     },
     {
@@ -759,7 +795,7 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 30,
+      "xpReward": 31,
       "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
       "image": "/images/feed/feed-eebd3e4ceaf5.png",
       "source": "The Hacker News",
@@ -778,48 +814,9 @@
         "Space"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 33,
       "url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
       "image": "/images/feed/feed-38d3298b0457.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-0c21d396a2e7",
-      "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
-      "excerpt": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
-      "body": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a Christmas portrait aboard the International Space Station. (Image credit: NASA) \"The stockings were hung by the Common Berthing Mechanism hatch with care...\" What is it? The four U.S. Operating Segment (USOS) members of the Expedition 75 crew took time out of their schedule to share some holiday cheer , posing for this Christmas portrait in the Unity node aboard the International Space Station. From left to right: NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon. Why is it incredible?",
-      "author": " Robert Z. Pearlman ",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
-      "image": "/images/feed/feed-0c21d396a2e7.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-e8045faae1bf",
-      "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
-      "excerpt": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
-      "body": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan , Saturn's largest moon. Huygens was a European spacecraft that hitched a ride to the Saturn system with the Cassini spacecraft . Huygens was asleep for the seven-year trip, but its internal timer told it to wake up right before it entered Titan's atmosphere . After Huygens parted with Cassini, the descent to Titan's surface took three whole weeks ( it landed on Jan. 14, 2005 ). It spent two and a half hours parachuting through Titan's atmosphere and sending data to Cassini, which beamed that data back to Earth. After the touchdown, Huygens transmitted data for another hour and a half before its batteries died.",
-      "author": " Chelsea Gohd ",
-      "date": "2026-12-25",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Spacecraft",
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
-      "image": "/images/feed/feed-e8045faae1bf.jpg",
       "source": "Space.com",
       "isLive": true
     },
@@ -837,7 +834,7 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 34,
+      "xpReward": 49,
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
       "source": "TechCrunch",
@@ -856,7 +853,7 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 46,
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
       "source": "TechCrunch",
@@ -877,9 +874,9 @@
         "Claude"
       ],
       "featured": false,
-      "xpReward": 30,
+      "xpReward": 35,
       "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/08/chatgpt-gemini-claude-app-icons-pixel-phone-3-scaled.jpg",
+      "image": "/images/feed/feed-1d14fbd69238.jpg",
       "source": "Android Authority",
       "isLive": true
     },
@@ -896,7 +893,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 35,
+      "xpReward": 43,
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "image": "/images/feed/feed-08c83fbb6053.jpg",
       "source": "Wired",
@@ -915,7 +912,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 32,
+      "xpReward": 36,
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "image": "/images/feed/feed-77d701e99377.png",
       "source": "OpenAI Blog",
@@ -934,7 +931,7 @@
         "Ai"
       ],
       "featured": false,
-      "xpReward": 40,
+      "xpReward": 31,
       "url": "https://openai.com/index/animating-worlds",
       "image": "/images/feed/feed-b8db9f7af6da.jpg",
       "source": "OpenAI Blog",
@@ -942,16 +939,16 @@
     }
   ],
   "breakingNews": [
-    "DEV.TO: Cara Mengatasi VPS Linux Penuh Akibat Log Docker",
-    "DEV.TO: Agent vs Automation Governance: Why Enterprises Are Solving the Wrong Problem",
-    "DEV.TO: Vybase Authentication: Zero-Setup Google Sign-In, WhatsApp OTP, SMS OTP, and Passkeys",
-    "DEV.TO: Using an OpenAI-compatible AI gateway: Python setup and token costs",
-    "DEV.TO: Testing an Approval-First AI Agent Workflow: Lessons From HeyMint and Claude Code Skills",
-    "DEV.TO: We're growing 8% a month — why is the bank account empty? A 12-month cash flow forecast in one HTML file",
-    "DEV.TO: Vybase Postgres: SQL, Realtime Data, Offline Sync, and Branches",
-    "ENGADGET: Don't waste your money by making the wrong PC upgrades",
-    "POLYGON: 11 Ways Star Wars Proved It’s Far From Dead in 2026",
-    "ENGADGET: How to block apps from using mobile data on your Android phone"
+    "DEV.TO: MCP Servers Can Now Ship Skills, Run Background Tasks, and Handle Files",
+    "DEV.TO: Designing a Multi-State Indian Professional Tax (PT) Rule Engine & Compliance Schema",
+    "DEV.TO: Architecting a Multi-State Indian Professional Tax (PT) Rule Engine: Schema-Driven Slabs, Gender Overrides & Feb Adjustments",
+    "DEV.TO: AWS Bedrock vs Azure AI Foundry vs Google Vertex AI vs Alibaba Model Studio: Which LLM Platform?",
+    "DEV.TO: Stop Pasting Code into Chatbots: Build a .NET Codebase Detective",
+    "DEV.TO: 5 ways to study for a cloud certification (without cramming the week before)",
+    "DEV.TO: Managing a handful of DigitalOcean Droplets with one tagged API call",
+    "POLYGON: 'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
+    "POLYGON: James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
+    "NASA BREAKING NEWS: APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall"
   ],
   "sectionVideos": {}
 }
