@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-28T08:58:49.097Z",
+  "fetchedAt": "2026-12-28T19:42:44.527Z",
   "articles": [
     {
-      "id": "feed-f156c92b2d4f",
-      "title": "Funda Scraper: Netherlands Property Listings as Structured JSON",
-      "excerpt": "Funda Scraper: Netherlands Property Listings as Structured JSON Funda Scraper is an Apify actor that extracts public Funda.nl property listings, for sale or rent, in any Dutch city you name. It return…",
-      "body": "Funda Scraper: Netherlands Property Listings as Structured JSON Funda Scraper is an Apify actor that extracts public Funda.nl property listings, for sale or rent, in any Dutch city you name. It returns one structured JSON record per listing with price, object type, rooms, floor area, energy label, full location and the estate agent. It is built for property researchers, makelaars (estate agents) doing lead generation, proptech teams and market analysts who want a usable dataset instead of scraped HTML.",
-      "author": "Ben",
+      "id": "feed-1087cfed8459",
+      "title": "An infinite redirect loop was hiding 15 pages from every crawler",
+      "excerpt": "Our sitemap listed 4,502 URLs. Fifteen of them could not be loaded by anyone, and the reason was two rules disagreeing with each other. curl -L --max-redirs 5 -A Googlebot https://example.com/movie/10…",
+      "body": "Our sitemap listed 4,502 URLs. Fifteen of them could not be loaded by anyone, and the reason was two rules disagreeing with each other. The symptom curl -L --max-redirs 5 -A Googlebot https://example.com/movie/1059273/shin-%e4%bf%a1 - &gt; final = .../shin-%E4%BF%A1 code = 301 redirects = 5 Five redirects, still 301. Not a slow server, not a missing page: a loop. The cause Rule 4 normalised the path to lowercase: if ( / [ A - Z ] / . test ( url . pathname ) ) { return Response . redirect ( `https://site${url.pathname.toLowerCase()}${url.search}` , 301 ) ; } [A-Z] matches the hex of a percent-encoded octet . %E4%BF%A1 is the UTF-8 for a Japanese character; the letters E, B, F are in the encoded form, not in any slug. So this rule fired on every non-Latin title.",
+      "author": "Jayakrishnan K P",
       "date": "2026-12-28",
       "readTime": "2 min",
       "section": "software",
@@ -14,18 +14,18 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 30,
-      "url": "https://dev.to/benthepythondev/funda-scraper-netherlands-property-listings-as-structured-json-f0d",
-      "image": "/images/feed/feed-f156c92b2d4f.webp",
+      "xpReward": 37,
+      "url": "https://dev.to/kuttydevil/an-infinite-redirect-loop-was-hiding-15-pages-from-every-crawler-41og",
+      "image": "/images/feed/feed-1087cfed8459.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-17205456a543",
-      "title": "Your budget problem is probably not the streaming subscription",
-      "excerpt": "Most monthly budgets fail in the same place: people audit the small wants, feel guilty about a $40 streaming line, and never total the needs column where rent, groceries, utilities, transport and insu…",
-      "body": "Most monthly budgets fail in the same place: people audit the small wants, feel guilty about a $40 streaming line, and never total the needs column where rent, groceries, utilities, transport and insurance quietly eat most of the paycheck. The fix is one page of arithmetic: label every line needs, wants or savings, total each bucket, and compare with a guide in dollars, not vibes. TL;DR: Paste take-home income and one expense per line; get bucket totals, shares of income, a 50/30/20 comparison, leftover and largest expense; keep using the included tracker spreadsheet whose formulas are already wired; missing income is marked, never guessed.",
-      "author": "R VIKRAM",
+      "id": "feed-2448e4e80f2a",
+      "title": "What software engineers should learn in 2027",
+      "excerpt": "Seven technical points, four non-technical ones, and where to start if you're just getting in AI already writes a good chunk of the code. According to Octoverse, GitHub's yearly report, more than 40%…",
+      "body": "Seven technical points, four non-technical ones, and where to start if you're just getting in AI already writes a good chunk of the code. According to Octoverse, GitHub's yearly report, more than 40% of pull requests in September 2026 started with an agent. In March it was 17%. That changes quite a bit about what makes sense to study from here on. I picked a few points that keep showing up in developer surveys and reports published in the second half of 2026. It's worth saying these are bets. The market changes really fast, and a tool that's popular today can lose ground in a few months. So I tried to focus more on concepts than on specific tools, and left the sources at the end for anyone who wants to check. 1. Working with coding agents Using agents is already routine.",
+      "author": "Samuel Mangia Maciel",
       "date": "2026-12-28",
       "readTime": "2 min",
       "section": "software",
@@ -33,131 +33,207 @@
         "Software"
       ],
       "featured": true,
-      "xpReward": 43,
-      "url": "https://dev.to/vikram1318/your-budget-problem-is-probably-not-the-streaming-subscription-4i31",
-      "image": "/images/feed/feed-17205456a543.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-df4697391674",
-      "title": "Let AI Read Your RFC First: Find the Gaps Before Your Reviewers Do",
-      "excerpt": "You probably know this comment thread: an RFC goes out for review, and the first twenty comments are about things the author could have caught alone. \"Where is the alternative?\" \"What is out of scope?…",
-      "body": "You probably know this comment thread: an RFC goes out for review, and the first twenty comments are about things the author could have caught alone. \"Where is the alternative?\" \"What is out of scope?\" \"Who operates this?\" By the time someone raises the question that actually matters, everyone is tired. The scarcest resource in an RFC process is reviewer attention. That is why I like letting a language model read the draft first — not to polish it, but to find the gaps before three colleagues spend their time on it. I describe the full setup, including a prompt template and a TypeScript script, in my article on how to review an RFC with AI . What the model should (and should not) do The model has no idea about your system, your customers or why the last migration failed.",
-      "author": "Sascha Mirow-Stanitzok",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 42,
-      "url": "https://dev.to/sascha-ms/let-ai-read-your-rfc-first-find-the-gaps-before-your-reviewers-do-10fa",
-      "image": "/images/feed/feed-df4697391674.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-9c7e7553639c",
-      "title": "How to Query Live SEC EDGAR XBRL Financials & FRED Macro in Claude Code & Cursor Without Docker (Remote MCP)",
-      "excerpt": "If you have tried connecting Claude Code, Cursor, Gemini CLI, or an n8n AI agent to SEC EDGAR filings and Federal Reserve (FRED) macro data, you have probably hit the same three friction points: Most…",
-      "body": "If you have tried connecting Claude Code, Cursor, Gemini CLI, or an n8n AI agent to SEC EDGAR filings and Federal Reserve (FRED) macro data , you have probably hit the same three friction points: Most open-source SEC MCP servers require running a local Docker container or Python/Node stdio process on every machine. You have to manually configure and maintain a compliant SEC_EDGAR_USER_AGENT header and build token-bucket rate limiters to stay under data.sec.gov 's 10 req/s throttle. Raw XBRL company-facts payloads can easily dump tens of thousands of JSON tokens into your LLM context window before the model even computes a basic operating margin or YoY growth rate.",
-      "author": "QuorumPulse",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 40,
-      "url": "https://dev.to/quorumpulse/how-to-query-live-sec-edgar-xbrl-financials-fred-macro-in-claude-code-cursor-without-docker-2o96",
-      "image": "/images/feed/feed-9c7e7553639c.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-44ff1aaf7dd3",
-      "title": "Your robots.txt is not why AI search ignores you: four checks that actually matter",
-      "excerpt": "You added GPTBot, ClaudeBot and PerplexityBot to your robots.txt, dropped an llms.txt at the root, and now you assume AI search can read your site. In practice, most of the sites I audit fail at least…",
-      "body": "You added GPTBot , ClaudeBot and PerplexityBot to your robots.txt, dropped an llms.txt at the root, and now you assume AI search can read your site. In practice, most of the sites I audit fail at least one of the four checks below, and the robots.txt line was never the problem. 1. Test the crawler's actual user agent, not * A User-agent: * allow tells you nothing about a bot that has its own group. If any group above it disallows a path, that group wins for that bot. for ua in GPTBot ClaudeBot PerplexityBot Googlebot ; do code = $( curl -s -o /dev/null -w '%{http_code}' -A \"$ua\" https://example.com/pricing/ ) echo \"$ua -&gt; $code\" done Then check robots.txt per bot with the same UA.",
-      "author": "Abdelrahman Mahmoud",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": true,
-      "xpReward": 43,
-      "url": "https://dev.to/abdelrahmanmktg/your-robotstxt-is-not-why-ai-search-ignores-you-four-checks-that-actually-matter-47h6",
-      "image": "/images/feed/feed-44ff1aaf7dd3.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-cbb4f93651ef",
-      "title": "Spotting Synthetic Portraits with 2D FFT Radial Power Spectra in Python",
-      "excerpt": "When you stare at a suspiciously polished portrait, pixel-peeping only takes you so far. Sometimes the eyes look fine and the lighting checks out, yet the skin still feels slightly plastic or the hair…",
-      "body": "When you stare at a suspiciously polished portrait, pixel-peeping only takes you so far. Sometimes the eyes look fine and the lighting checks out, yet the skin still feels slightly plastic or the hair transitions look oddly uniform. Stepping out of pixel space and into the frequency domain gives you a completely different lens on the same image. Instead of asking where each pixel sits, a 2D Fourier transform asks how quickly brightness changes across space. I put together a small Python script to inspect portrait textures this way using radial power spectra and a simple high-frequency roll-off slope. Before writing a line of code, though, it helps to be clear about what this can and cannot do: a frequency spectrum gives you clues, never proof.",
-      "author": "Jacob Yang",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Python"
-      ],
-      "featured": true,
-      "xpReward": 50,
-      "url": "https://dev.to/jacobpark/spotting-synthetic-portraits-with-2d-fft-radial-power-spectra-in-python-4c4m",
-      "image": "/images/feed/feed-cbb4f93651ef.webp",
-      "source": "Dev.to",
-      "isLive": true
-    },
-    {
-      "id": "feed-530e07167056",
-      "title": "How to Find a Website When You Remember Everything Except Its Address",
-      "excerpt": "You remember what a website looked like, what you used it for, and perhaps part of its name. But when you need it again, the address is gone. Searching a vague description can return pages of unrelate…",
-      "body": "You remember what a website looked like, what you used it for, and perhaps part of its name. But when you need it again, the address is gone. Searching a vague description can return pages of unrelated results, while guessing a domain can lead somewhere entirely different. The solution is not simply to search harder. It is to turn incomplete memories into useful clues, consult the right sources, and verify the destination before trusting it. This workflow is especially useful for developers who regularly move between documentation, utilities, community forums, and project resources. 1. Turn Your Memory Into Searchable Clues Before opening another search tab, write down what you actually remember. Separate concrete details from assumptions.",
-      "author": "박정훈",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "software",
-      "tags": [
-        "Software"
-      ],
-      "featured": false,
       "xpReward": 54,
-      "url": "https://dev.to/junghoon2/how-to-find-a-website-when-you-remember-everything-except-its-address-3i3c",
-      "image": "/images/feed/feed-530e07167056.webp",
+      "url": "https://dev.to/smmaciel/what-software-engineers-should-learn-in-2027-42l3",
+      "image": "/images/feed/feed-2448e4e80f2a.webp",
       "source": "Dev.to",
       "isLive": true
     },
     {
-      "id": "feed-1b925d2935ba",
-      "title": "Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out",
-      "excerpt": "The new ISOCELL HPU promises better low-light photos, and Samsung says it's already in mass production.",
-      "body": "✦ TL;DR Samsung&#039;s new 200MP ISOCELL HPU sensor has larger pixels that should give cleaner low-light photos, and it&#039;s already in mass production. Samsung claims 36% higher sensitivity than August&#039;s ISOCELL HPC, though that figure comes from its own internal tests. A leak suggests the Galaxy S27 Ultra will use a different 200MP sensor, the ISOCELL HP6, instead of the HPU. Samsung has announced the ISOCELL HPU, a 200MP phone camera sensor with larger pixels that should take better low-light shots than the ISOCELL HPC it unveiled in August. Don’t count on getting it in the Galaxy S27 Ultra, though, as a recent leak points to a different 200MP sensor for that phone. Samsung detailed the ISOCELL HPU on its website and LinkedIn , mentioning that it’s already in mass production.",
-      "author": "Aamir Siddiqui",
+      "id": "feed-4715293ab7d3",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "excerpt": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "body": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadget. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Ivan Mehta",
       "date": "2026-12-28",
       "readTime": "2 min",
       "section": "gadgets",
       "tags": [
-        "Galaxy S"
+        "Gadget"
       ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://www.androidauthority.com/samsung-isocell-hpu-200mp-camera-sensor-3750092/",
-      "image": "/images/feed/feed-1b925d2935ba.jpg",
-      "source": "Android Authority",
+      "featured": true,
+      "xpReward": 54,
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-7.16.14-PM.jpg?resize=1200,609",
+      "source": "TechCrunch",
       "isLive": true
     },
     {
-      "id": "feed-d1381bc4fafb",
-      "title": "The 2027 BMW iX5 Gets Another Range Bump Ahead Of U.S. Deliveries",
-      "excerpt": "BMW’s largest electric SUV now has 119 more miles of range and a lower starting price compared to the Lucid Gravity Touring.",
-      "body": "BMW’s largest electric SUV now has 119 more miles of range and a lower starting price compared to the Lucid Gravity Touring.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "id": "feed-a37bd413e5ee",
+      "title": "How I turned git commits into music with the Web Audio API",
+      "excerpt": "Every git commit has a hash. A hash is just numbers, and numbers can be notes. That was the whole idea behind git-jukebox, a small project I built for fun. You paste a public GitHub repo, press play,…",
+      "body": "Every git commit has a hash. A hash is just numbers, and numbers can be notes. That was the whole idea behind git-jukebox , a small project I built for fun. You paste a public GitHub repo, press play, and hear its commits one by one. There is no backend and no build step. It is plain JavaScript in the browser. Why I built it This is a fun project, not a serious one. I wanted to play around with GitHub commits and do a little bit of engineering. We can use a commit hash to play a sound, and when we put all of those sounds together, we get a tune. I chose a soft sound on purpose, not a rock version. I think people love this kind of music, and many of us play something soft while we are coding. So it is not really about the songs.",
+      "author": "Emrul Kayes",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Api"
+      ],
+      "featured": true,
+      "xpReward": 32,
+      "url": "https://dev.to/devkayes/how-i-turned-git-commits-into-music-with-the-web-audio-api-1g8n",
+      "image": "/images/feed/feed-a37bd413e5ee.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-855592d0c365",
+      "title": "Your Year in Fraud — BackdoorCTF 2026 Walkthrough",
+      "excerpt": "Overview Your Year in Fraud was a BackdoorCTF 2026 challenge about zkML — zero-knowledge machine learning — and the uncomfortable question in the flag: fraud in zkML, or was it? The setup: a model mak…",
+      "body": "Overview Your Year in Fraud was a BackdoorCTF 2026 challenge about zkML — zero-knowledge machine learning — and the uncomfortable question in the flag: fraud in zkML, or was it? The setup: a model makes a decision (fraud or not fraud), and a zero-knowledge proof is supposed to guarantee the decision was computed correctly, without revealing the model or the inputs. Where zkML can lie A ZK proof proves a statement about a circuit. It does not prove the circuit is the model you think it is. The gap between those two things is where this challenge lives: Quantisation and encoding. ML models are floats; circuits are finite fields. Scaling, rounding and encoding choices mean the proved computation is an approximation of the model — and approximations can be steered. Under-constrained circuits.",
+      "author": "root d3f4ult",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 45,
+      "url": "https://dev.to/root_d3f4ult/your-year-in-fraud-backdoorctf-2026-walkthrough-502c",
+      "image": "/images/feed/feed-855592d0c365.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-56fcf91a4996",
+      "title": "Improving tenant document authorization after Invoice Ninja CVE-2026-153757",
+      "excerpt": "Improving tenant document authorization after Invoice Ninja CVE-2026-153757 Secure tenant isolation is a sequence of enforcement decisions. Invoice Ninja's CVE-2026-153757 record reports a download ro…",
+      "body": "Improving tenant document authorization after Invoice Ninja CVE-2026-153757 Secure tenant isolation is a sequence of enforcement decisions. Invoice Ninja's CVE-2026-153757 record reports a download route that authenticates the caller and resolves a document by hash, but omits company and view-permission validation. The engineering lesson can be applied without claiming to have inspected the vendor code or confirmed a patch. Reconstruct the reported control flow CERT Polska published CVE-2026-153757 on 28 December 2026 under CWE-639. The CNA says the route checks only the user's token and retrieves documents by hash without verifying company or view permissions. An authenticated user who knows the full document hash can download another company's or user's non-public document.",
+      "author": "nathanieldunderwood",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": true,
+      "xpReward": 54,
+      "url": "https://dev.to/nathanieldunderwood/improving-tenant-document-authorization-after-invoice-ninja-cve-2026-153757-1kl2",
+      "image": "/images/feed/feed-56fcf91a4996.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-8f00cfd42c27",
+      "title": "Viés e discriminação na IA",
+      "excerpt": "Resposta curta Viés e discriminação na IA ocorrem quando sistemas de inteligência artificial reproduzem, amplificam ou institucionalizam desigualdades sociais a partir de dados enviesados, escolhas de…",
+      "body": "Resposta curta Viés e discriminação na IA ocorrem quando sistemas de inteligência artificial reproduzem, amplificam ou institucionalizam desigualdades sociais a partir de dados enviesados, escolhas de projeto ou falta de supervisão humana — configurando riscos éticos, legais e operacionais em aplicações críticas no Brasil. TL;DR Modelos treinados com dados históricos tendenciosos podem gerar decisões discriminatórias em crédito, saúde e justiça — mesmo sem intenção explícita. Estudos da IBM mostram que técnicas de bias mitigation aplicadas precocemente reduzem até 83% de disparidades estatísticas em classificações sensíveis (ex.: gênero, raça). A Lei Geral de Proteção de Dados (LGPD) exige transparência e auditoria em tratamentos automatizados com impacto jurídico relevante (art. 20).",
+      "author": "Matheus Feijão ",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://dev.to/beanstechbr/vies-e-discriminacao-na-ia-2op9",
+      "image": "/images/feed/feed-8f00cfd42c27.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-3539509b2869",
+      "title": "How to Delegate Without Becoming a Micromanager",
+      "excerpt": "Suppose I’ve handed hiring over to my team leads. They interview candidates, decide whom they want on their teams and send me the offers for approval. What can I catch at this point? I can tell a lead…",
+      "body": "Suppose I’ve handed hiring over to my team leads. They interview candidates, decide whom they want on their teams and send me the offers for approval. What can I catch at this point? I can tell a lead we’re offering too much. I can also look at the interview notes and say, “Why are we offering so little? I’d give this person more.” Now suppose the same team lead turns down a promising engineer. When will I find out? I may never find out. Rejections don’t come to me for approval. That’s worth thinking about before deciding which approvals to keep. I can personally sign off on every single hire and still have very little idea why we can’t fill a vacancy. What am I afraid I’ll find out too late? “I’ll do it faster myself” is quite often true.",
+      "author": "Vitaly Lyutarevich",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "software",
+      "tags": [
+        "Software"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://dev.to/lyutarevich/how-to-delegate-without-becoming-a-micromanager-1fij",
+      "image": "/images/feed/feed-3539509b2869.webp",
+      "source": "Dev.to",
+      "isLive": true
+    },
+    {
+      "id": "feed-2889ad8f4e42",
+      "title": "Pokémon Winds And Waves Leak Sends The Turn-Based Combat Debate Into Overdrive",
+      "excerpt": "Game Freak has said it plans to move on from turn-based battles, but when?",
+      "body": "Game Freak has said it plans to move on from turn-based battles, but when?\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Kenneth Shepard",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 43,
+      "url": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
+      "image": "/images/feed/feed-2889ad8f4e42.jpg",
+      "source": "Kotaku",
+      "isLive": true
+    },
+    {
+      "id": "feed-b486d82dfa2d",
+      "title": "The UK’s largest offshore wind turbines just came online",
+      "excerpt": "The UK’s largest and most powerful offshore wind turbines are now sending electricity to the grid off Scotland’s east coast, and when all 72 are online, they’ll generate enough electricity to power ar…",
+      "body": "The UK’s largest and most powerful offshore wind turbines are now sending electricity to the grid off Scotland’s east coast, and when all 72 are online, they’ll generate enough electricity to power ar — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Michelle Lewis",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/",
+      "image": "/images/feed/feed-b486d82dfa2d.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-0b8a88d3f31a",
+      "title": "There's a good reason why USBs have decimal point formats",
+      "excerpt": "Not all USB cords, ports and peripherals are created equal. But there's an easy way to tell which ones are better. Here's the DL on USB numbers.",
+      "body": "Not all USB cords, ports and peripherals are created equal. But there's an easy way to tell which ones are better. Here's the DL on USB numbers.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Erin Carson)",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 34,
+      "url": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
+      "image": "/images/feed/feed-0b8a88d3f31a.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-3ed9f427e4a6",
+      "title": "Apple wins document order against OpenAI, but must narrow its searches",
+      "excerpt": "U.S. District Judge Edward J. Davila has partially granted Apple’s request to compel OpenAI and former Apple executive Tang Tan to turn over documents related to their ongoing trade secret theft lawsu…",
+      "body": "U.S. District Judge Edward J. Davila has partially granted Apple’s request to compel OpenAI and former Apple executive Tang Tan to turn over documents related to their ongoing trade secret theft lawsuit, but has also ordered Apple to narrow its proposed search terms. Here are the details. more…",
+      "author": "Marcus Mendes",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 36,
+      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
+      "image": "/images/feed/feed-3ed9f427e4a6.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-ccfdf797da16",
+      "title": "Leapmotor Was A Tiny Chinese Startup. Now It Has A Partnership With Stellantis And A Million Annual Sales",
+      "excerpt": "Leapmotor announced that it hit 1 million sales this year, up 46% from last year.",
+      "body": "Leapmotor announced that it hit 1 million sales this year, up 46% from last year.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
       "author": "InsideEVs",
       "date": "2026-12-28",
       "readTime": "2 min",
@@ -166,112 +242,340 @@
         "Cars"
       ],
       "featured": false,
-      "xpReward": 44,
-      "url": "https://insideevs.com/news/820137/2027-bmw-ix5-range-increase-before-us-deliveries/",
-      "image": "/images/feed/feed-d1381bc4fafb.jpg",
+      "xpReward": 49,
+      "url": "https://insideevs.com/news/820235/sales-leapmotor-one-million-china/",
+      "image": "/images/feed/feed-ccfdf797da16.jpg",
       "source": "InsideEVs",
       "isLive": true
     },
     {
-      "id": "feed-6ecfefa3959f",
-      "title": "Retroid Pocket Flip 3 brings Snapdragon 8 Gen 2 power, $289 price tag, and it goes on sale today",
-      "excerpt": "Looking for a quality clamshell handheld? Then you can buy the Retroid Pocket Flip 3 today.",
-      "body": "✦ TL;DR Retroid has announced that the Pocket Flip 3 clamshell handheld launches today (December 28). The device starts at $289 for the 12GB/128GB model, all the way up to $369 for the 12GB/512GB variant. The Pocket Flip 3 has what is effectively a Snapdragon 8 Gen 2 chip, along with a 6-inch OLED screen and a 5,500mAh battery. Credit: Retroid The Retroid Pocket Flip 2 was one of our favorite Android handhelds of 2025, but Retroid confirmed earlier this month that the Pocket Flip 3 was coming. Now, the company has revealed full specs, pricing, and availability details. Retroid has confirmed on its website that the Pocket Flip 3 will launch later today (December 28) at 8:30 PM ET. The company also posted the handheld’s product page, which reveals pricing for all three variants.",
-      "author": "Hadlee Simons",
+      "id": "feed-59941fbeb0bb",
+      "title": "Dev Behind Beloved Puzzle Game Says Rogue Steam Version ‘Blatantly Exploits My Copyrighted Material’",
+      "excerpt": "The game is not available on any major platforms",
+      "body": "The game is not available on any major platforms\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Game. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Bee Wertheimer",
       "date": "2026-12-28",
       "readTime": "2 min",
-      "section": "gadgets",
+      "section": "gaming",
       "tags": [
-        "Snapdragon"
+        "Game"
       ],
       "featured": false,
-      "xpReward": 50,
-      "url": "https://www.androidauthority.com/retroid-pocket-flip-3-price-specs-availability-3750043/",
-      "image": "/images/feed/feed-6ecfefa3959f.jpg",
-      "source": "Android Authority",
+      "xpReward": 37,
+      "url": "https://kotaku.com/dev-behind-beloved-puzzle-game-says-rogue-steam-version-blatantly-exploits-my-copyrighted-material-2001014201",
+      "image": "/images/feed/feed-59941fbeb0bb.jpg",
+      "source": "Kotaku",
       "isLive": true
     },
     {
-      "id": "feed-22b70f9c337c",
-      "title": "Nothing Phone 4c launches with a simpler design, 4GB of RAM, and a ~$258 price tag",
-      "excerpt": "The RAM crisis has given us a very different Nothing phone.",
-      "body": "✦ TL;DR Nothing&#039;s new Phone 4c drops the transparent back and Glyph lights, and ships with just 4GB of RAM. It costs INR 23,999 (~$258) in India, the same as the far better-equipped Phone 2a at its 2024 launch. Availability outside India is unknown, and it launches with Android 16 even though other Nothing phones already run Android 17. Earlier this year, Nothing abandoned plans to launch a successor to the CMF Phone 2 Pro , citing rising memory costs that made building an affordable smartphone increasingly difficult. However, the company hasn’t given up on budget-conscious buyers. It’s closing out 2026 with the launch of the Nothing Phone 4c, though the lower price point means sacrificing some of the features that make a Nothing phone recognizable.",
-      "author": "Hillary Keverenge",
+      "id": "feed-edd5b2535f7e",
+      "title": "Every New Electric Car Coming To The U.S. In 2027, From A $30,000 Ford To A $560,000 Ferrari",
+      "excerpt": "Despite everything that’s happened this year in the U.S. EV industry, the list of cars that are coming in 2027 is longer than expected.",
+      "body": "Despite everything that’s happened this year in the U.S. EV industry, the list of cars that are coming in 2027 is longer than expected.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Electric Car. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "InsideEVs",
       "date": "2026-12-28",
       "readTime": "2 min",
-      "section": "gadgets",
+      "section": "cars",
       "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 32,
-      "url": "https://www.androidauthority.com/nothing-phone-4c-launch-3750026/",
-      "image": "/images/feed/feed-22b70f9c337c.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-b0675996440d",
-      "title": "Motorola Razr 2027 listing gives us first potential look, reveals wireless charging details",
-      "excerpt": "Expect the same 15W wireless speed as the last few base Razr models.",
-      "body": "✦ TL;DR The Motorola Razr 2027 has surfaced on the Wireless Power Consortium database. The database reveals 15W wireless charging speeds, but you might have to buy a case for magnet-enabled charging. A previous leak suggests that the phone could arrive as soon as next month. Credit: Stephen Radochia / Android Authority Motorola is expected to launch the Razr Flex 27 next month, which is set to be the firm’s first Wide Fold. However, the company is also working on the Razr 2027 series of clamshell foldables, and a new listing has surfaced online. Droid-Life spotted listings for the Motorola Razr 2027 on the Wireless Power Consortium (WPC) database , complete with model numbers XT2765, XT2765-3, and XT2765-4. We corroborated these listings, which also show apparent images of the phone.",
-      "author": "Hadlee Simons",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
+        "Electric Car"
       ],
       "featured": false,
       "xpReward": 41,
-      "url": "https://www.androidauthority.com/motorola-razr-2027-wireless-charging-listing-3750022/",
-      "image": "/images/feed/feed-b0675996440d.jpg",
+      "url": "https://insideevs.com/features/820190/all-new-evs-for-2027/",
+      "image": "/images/feed/feed-edd5b2535f7e.jpg",
+      "source": "InsideEVs",
+      "isLive": true
+    },
+    {
+      "id": "feed-623d25cecb2c",
+      "title": "MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My",
+      "excerpt": "My dream MagSafe wallet holds cash and plenty of cards, supports Find My, and has a long battery life. The HiWe MagSafe wallet is the one I’m carrying every day right now because it checks all the box…",
+      "body": "My dream MagSafe wallet holds cash and plenty of cards, supports Find My, and has a long battery life. The HiWe MagSafe wallet is the one I’m carrying every day right now because it checks all the box — a development drawing significant attention in the consumer technology and devices space.\n\nThis report, published by 9to5Mac, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to 9to5Mac using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Bradley C",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/",
+      "image": "/images/feed/feed-623d25cecb2c.jpg",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-46e20c113bd6",
+      "title": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
+      "excerpt": "The tool was reportedly intended to catch account farms and Claude access resellers.",
+      "body": "✦ TL;DR Anthropic’s Claude desktop app was found running an undisclosed device-checking tool called Umber Finch, capable of collecting extensive hardware, system, and activity data. Anthropic confirmed that the tool was part of a test to identify account farms and Claude access resellers, and has since removed it from its desktop app. Questions remain about which users were targeted, what information was collected, and whether Anthropic intends to retain that data. Over the weekend, Anthropic’s desktop app for Claude was spotted quietly running Umber Finch , a device check tool capable of collecting extensive details about users’ hardware. The AI giant has since acknowledged the tool’s presence and has confirmed that it has been disabled.",
+      "author": "Karandeep Singh Oberoi",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 39,
+      "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+      "image": "/images/feed/feed-46e20c113bd6.jpg",
       "source": "Android Authority",
       "isLive": true
     },
     {
-      "id": "feed-d0d70e0f4e27",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "excerpt": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PH…",
-      "body": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
-      "author": "info@thehackernews.com (The Hacker News)",
+      "id": "feed-97782f170aeb",
+      "title": "Mixtape's Soundtrack Is Licensed in Perpetuity, and Artists Licensed Songs 'for Pennies'",
+      "excerpt": "Mixtape director Johnny Galvatron explains the \"generous\" licensing deals that made the hit indie possible.",
+      "body": "As a three-hour indie game, Mixtape might sound like a low-cost project from a development standpoint. That equation changes as soon as you play the game and hear songs by the likes of The Smashing Pumpkins, Joy Division, and The Cure. Music licensing can be a pricey proposition. Grand Theft Auto 6 is living proof of that, which is estimated to have spent up to $16 million of its budget on music alone. Thankfully, Mixtape didn’t need to break the bank to land killer songs.",
+      "author": "Giovanni Colantonio",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 38,
+      "url": "https://www.polygon.com/mixtape-licensing-johnny-galvatron-interview/",
+      "image": "/images/feed/feed-97782f170aeb.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-81563b3e3e15",
+      "title": "The simple way to stop videos from automatically playing in any browser",
+      "excerpt": "Tired of your watch habits becoming public knowledge? See which browsers allow you to disable video autoplay and which set you up for awkward moments.",
+      "body": "Tired of your watch habits becoming public knowledge? See which browsers allow you to disable video autoplay and which set you up for awkward moments.\n\nThis report, published by Engadget, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gadgets. As the situation continues to evolve, professionals and enthusiasts in the consumer technology and devices field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Engadget using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "staff@engadget.com (Isaac Egbon)",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 44,
+      "url": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
+      "image": "/images/feed/feed-81563b3e3e15.jpg",
+      "source": "Engadget",
+      "isLive": true
+    },
+    {
+      "id": "feed-3804a3ea78fe",
+      "title": "Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more",
+      "excerpt": "Anker is the headliner of today’s Green Deals, with the brand’s SOLIX Christmas Sales on power stations and E10 whole-home backup systems ending tonight alongside a one-day-only security deal. To star…",
+      "body": "Anker is the headliner of today’s Green Deals, with the brand’s SOLIX Christmas Sales on power stations and E10 whole-home backup systems ending tonight alongside a one-day-only security deal. To start, we have the Anker eufyCam S4 4K Triple-Laser PTZ Solar 4-Cam Kit with a display back at its $1,140 low . Right behind that is a spotlight on the SOLIX C1000 Gen2 Portable Power Station at $530 , which is a personal favorite. Lastly, we spotted Worx’s 13A Compact 1,800 PSI Electric Pressure Washer at its $100 2026 low , not to mention many other deals waiting for you down below. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories . more…",
+      "author": "Reinette LeJeune",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit/",
+      "image": "/images/feed/feed-3804a3ea78fe.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-6584057df7ce",
+      "title": "Using my Mac to research family history",
+      "excerpt": "If you have a little downtime with family over the holidays, here’s a Mac project recommendation. Pick a grandparent or great-grandparent and see how much you can learn about their childhood with just…",
+      "body": "If you have a little downtime with family over the holidays, here’s a Mac project recommendation. Pick a grandparent or great-grandparent and see how much you can learn about their childhood with just a name and a hometown. Try it with ChatGPT, Claude, or whichever AI tool you prefer. I’d only gotten as far back as my great-grandparents in MacFamilyTree when I asked Codex to pick up where I’d left off. more…",
+      "author": "Zac Hall",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "gadgets",
+      "tags": [
+        "Gadgets"
+      ],
+      "featured": false,
+      "xpReward": 48,
+      "url": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/",
+      "image": "/images/feed/feed-6584057df7ce.png",
+      "source": "9to5Mac",
+      "isLive": true
+    },
+    {
+      "id": "feed-0c59784bee3c",
+      "title": "The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less",
+      "excerpt": "Hyundai isn’t asking shoppers to pay more for its flagship electric SUV in 2027. In fact, the rang-topping version of the IONIQ 9 is getting a bit more affordable. more…",
+      "body": "Hyundai isn’t asking shoppers to pay more for its flagship electric SUV in 2027. In fact, the rang-topping version of the IONIQ 9 is getting a bit more affordable. more — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Peter Johnson",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/",
+      "image": "/images/feed/feed-0c59784bee3c.jpg",
+      "source": "Electrek",
+      "isLive": true
+    },
+    {
+      "id": "feed-67bfb1ccdfa3",
+      "title": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline",
+      "excerpt": "Polygon has confirmation when Daredevil: Born Again season 3 will take place on the MCU timeline.",
+      "body": "Daredevil: Born Again season 2 ended on a huge cliffhanger . The finale saw Karen Page (Deborah Ann Woll) put on trial for acts of vigilantism with Matt Murdock (Charlie Cox) defending her. Because she is being charged under the Safer Streets Initiative enacted by Mayor Wilson Fisk (Vincent D’Onofrio), Fisk is called to the witness stand.",
+      "author": "Brian VanHooker",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Gaming"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
+      "image": "/images/feed/feed-67bfb1ccdfa3.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-80bf6e22f081",
+      "title": "Wyoming Gov. Announces State of Emergency Designation Following Cyber Attacks",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cyber Attack. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "jaredwiener",
       "date": "2026-12-28",
       "readTime": "2 min",
       "section": "cybersecurity",
       "tags": [
-        "Cybersecurity"
+        "Cyber Attack"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://bsky.app/profile/jaredwiener.com/post/3n5qojikpec2z",
+      "image": "/images/feed/feed-80bf6e22f081.webp",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-688f84d04c7b",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Breach. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "pluc",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Breach"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "image": "/images/feed/feed-688f84d04c7b.jpg",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-2448f4d968d1",
+      "title": "I Finally Drove A Bunch Of Chinese EVs. Here's What Surprised Me",
+      "excerpt": "Yes, these were impressive cars. But they weren't quite what I expected.",
+      "body": "Yes, these were impressive cars. But they weren't quite what I expected.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "InsideEVs",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Cars"
+      ],
+      "featured": false,
+      "xpReward": 53,
+      "url": "https://insideevs.com/reviews/820227/what-surprised-me-about-chinese-evs/",
+      "image": "/images/feed/feed-2448f4d968d1.jpg",
+      "source": "InsideEVs",
+      "isLive": true
+    },
+    {
+      "id": "feed-f4deaf4ecf6f",
+      "title": "BYD Exec Says The U.S. EV Market Needs More Competition, Not Protection",
+      "excerpt": "BYD Executive Vice President Stella Li said the U.S. should invite it to invest and build locally.",
+      "body": "BYD Executive Vice President Stella Li said the U.S. should invite it to invest and build locally.\n\nThis report, published by InsideEVs, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ev. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to InsideEVs using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "InsideEVs",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "cars",
+      "tags": [
+        "Ev"
       ],
       "featured": false,
       "xpReward": 31,
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "image": "/images/feed/feed-d0d70e0f4e27.jpg",
-      "source": "The Hacker News",
+      "url": "https://insideevs.com/news/820219/byd-us-needs-more-ev-competition/",
+      "image": "/images/feed/feed-f4deaf4ecf6f.jpg",
+      "source": "InsideEVs",
       "isLive": true
     },
     {
-      "id": "feed-6c2a7518e526",
-      "title": "Galaxy S27 Ultra leak names five colors and hints at a February Unpacked event",
-      "excerpt": "Samsung's next flagship could have some delicious-sounding colors.",
-      "body": "✦ TL;DR A new leak from Evan Blass reveals five possible color options for the Galaxy S27 Ultra. These include Aqua Blue, Blue Black, Cream, Pink Vanilla, and Raspberry. The leak also suggests a February launch date for the Galaxy S27 series. Samsung’s Galaxy S27 series is still at least a few weeks away, but the rumor mill has been busy churning out fresh leaks. We’ve already seen an early list of possible Galaxy S27 Ultra colors and leaked wallpapers that hinted at a slightly different color palette. Now, a new leak is corroborating the colors we’ve seen in those wallpapers and giving us an idea of what Samsung could call them. Tipster Evan Blass has shared a list of five colors for the Galaxy S27 Ultra in an X post.",
-      "author": "Akshay Gangwar",
+      "id": "feed-8f26fd27bb8f",
+      "title": "All active Petit Planet codes list",
+      "excerpt": "Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them",
+      "body": "Petit Planet codes make your interstellar life that bit more comfortable with the free stuff they provide. You'll get things like Sea Whistles (one of the game's currency types) and Lucasprouts, another currency you can turn into Sea Whistles, among other things. Petit Planet launched with a handful of active codes, and HoYoverse has a tradition of providing at least a few during every update even well after launch.",
+      "author": "Josh Broadwell",
       "date": "2026-12-28",
       "readTime": "2 min",
-      "section": "gadgets",
+      "section": "gaming",
       "tags": [
-        "Galaxy S"
+        "Gaming"
       ],
       "featured": false,
-      "xpReward": 37,
-      "url": "https://www.androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015/",
-      "image": "/images/feed/feed-6c2a7518e526.jpg",
-      "source": "Android Authority",
+      "xpReward": 42,
+      "url": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
+      "image": "/images/feed/feed-8f26fd27bb8f.jpg",
+      "source": "Polygon",
       "isLive": true
     },
     {
-      "id": "feed-7ff05b64d2f3",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "excerpt": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud w…",
-      "body": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+      "id": "feed-576858f2a520",
+      "title": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
+      "excerpt": "Sony's new privacy policy adds disclosure that PlayStation Account holders' personal information can be used to train AI.",
+      "body": "PlayStation will now exploit its users' personal information to develop and train artificial intelligence and machine learning models. In fact, it appears to have been doing so since September, according to a recently publicized update to Sony Interactive Entertainment's privacy policy, which permits Sony to use personal information (PI) to \"develop, enhance, and optimize new technologies, such as AI-powered tools and capabilities.\"",
+      "author": "Michael McWhertor",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Playstation"
+      ],
+      "featured": false,
+      "xpReward": 40,
+      "url": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
+      "image": "/images/feed/feed-576858f2a520.jpg",
+      "source": "Polygon",
+      "isLive": true
+    },
+    {
+      "id": "feed-331d22111f91",
+      "title": "Major breach of Ansible's official registry",
+      "excerpt": "",
+      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Breach. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "geerlingguy",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "cybersecurity",
+      "tags": [
+        "Breach"
+      ],
+      "featured": false,
+      "xpReward": 52,
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "image": "/images/feed/feed-331d22111f91.png",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-257aeb3a1b68",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "excerpt": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the to…",
+      "body": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
       "author": "info@thehackernews.com (The Hacker News)",
       "date": "2026-12-28",
       "readTime": "2 min",
@@ -280,17 +584,36 @@
         "Breach"
       ],
       "featured": false,
-      "xpReward": 33,
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "image": "/images/feed/feed-7ff05b64d2f3.jpg",
+      "xpReward": 50,
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "image": "/images/feed/feed-257aeb3a1b68.png",
       "source": "The Hacker News",
       "isLive": true
     },
     {
-      "id": "feed-b132ee598b11",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed…",
-      "body": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+      "id": "feed-f9b4171d72ea",
+      "title": "What to Expect from PlayStation in 2027",
+      "excerpt": "God of War Laufey, Final Fantasy 7 Revelation, and every other game coming to PS5. Here's what to Expect from PlayStation in 2027.",
+      "body": "2027 can’t come soon enough for PlayStation, because it’s fair to say that 2026 wasn’t its finest year. The exclusives weren’t bad — Saros is a slick sci-fi shooter, and Wolverine is a solid, if not spectacular, slice of action — but perception is everything, and from that perspective it&#39;s hard to argue Sony hasn’t taken a hit. Yes, Phantom Blade Zero was a critically acclaimed console exclusive, and the majority of people enjoying GTA 6 have done so on a PS5 — no doubt bringing a financial boon the company’s way — but in terms of PlayStation Studios, things have been slow. The volume has been low, not helped by the ongoing closures of studios and project cancellations.",
+      "author": "Simon Cardy",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "gaming",
+      "tags": [
+        "Playstation"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027",
+      "image": "/images/feed/feed-f9b4171d72ea.jpg",
+      "source": "IGN",
+      "isLive": true
+    },
+    {
+      "id": "feed-e03e8ba4c533",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "excerpt": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an…",
+      "body": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
       "author": "info@thehackernews.com (The Hacker News)",
       "date": "2026-12-28",
       "readTime": "2 min",
@@ -299,56 +622,210 @@
         "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 31,
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "image": "/images/feed/feed-b132ee598b11.jpg",
+      "xpReward": 35,
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "image": "/images/feed/feed-e03e8ba4c533.jpg",
       "source": "The Hacker News",
       "isLive": true
     },
     {
-      "id": "feed-b65c8dff96cf",
-      "title": "The Shift To Electric Transportation Is Opening New Career Paths Around The World",
-      "excerpt": "From electric motorbikes in Kenya to e-buses in India and auto plants in Michigan, turning the EV shift into green jobs takes the right mix of policy, financing, and worker training. A low-carbon futu…",
-      "body": "From electric motorbikes in Kenya to e-buses in India and auto plants in Michigan, turning the EV shift into green jobs takes the right mix of policy, financing, and worker training. A low-carbon future isn’t just an ideal: It’s a necessity. Companies and industries must reduce emissions to ensure people ... [continued] The post The Shift To Electric Transportation Is Opening New Career Paths Around The World appeared first on CleanTechnica .",
-      "author": "World Resources Institute",
+      "id": "feed-3dae958e581f",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "excerpt": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The inc…",
+      "body": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+      "author": "info@thehackernews.com (The Hacker News)",
       "date": "2026-12-28",
       "readTime": "2 min",
-      "section": "cars",
+      "section": "cybersecurity",
       "tags": [
-        "Cars"
+        "Hacker"
       ],
       "featured": false,
-      "xpReward": 43,
-      "url": "https://cleantechnica.com/2026/12/27/the-shift-to-electric-transportation-is-opening-new-career-paths-around-the-world/",
-      "image": "/images/feed/feed-b65c8dff96cf.jpg",
-      "source": "CleanTechnica",
+      "xpReward": 54,
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "image": "/images/feed/feed-3dae958e581f.jpg",
+      "source": "The Hacker News",
       "isLive": true
     },
     {
-      "id": "feed-cc4df6494e8b",
-      "title": "More Reasons to Buy (& Not Buy) Rivian Stock",
-      "excerpt": "This short series on whether Rivian stock is a buy, or not, continues. As a quick recap, after writing a few stories about Rivian’s new Point to Point software package, and whether Rivian is approachi…",
-      "body": "This short series on whether Rivian stock is a buy, or not, continues. As a quick recap, after writing a few stories about Rivian&#8217;s new Point to Point software package, and whether Rivian is approaching autonomy better than Tesla (a pretty new but hot debate), I asked whether now is ... [continued] The post More Reasons to Buy (&#038; Not Buy) Rivian Stock appeared first on CleanTechnica .",
-      "author": "Z. S.",
+      "id": "feed-3c16bd4c6b36",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "excerpt": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (R…",
+      "body": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+      "author": "info@thehackernews.com (The Hacker News)",
       "date": "2026-12-28",
       "readTime": "2 min",
-      "section": "cars",
+      "section": "cybersecurity",
       "tags": [
-        "Rivian"
+        "Cybersecurity"
       ],
       "featured": false,
-      "xpReward": 42,
-      "url": "https://cleantechnica.com/2026/12/27/more-reasons-to-buy-not-buy-rivian-stock/",
-      "image": "/images/feed/feed-cc4df6494e8b.jpg",
-      "source": "CleanTechnica",
+      "xpReward": 45,
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "image": "/images/feed/feed-3c16bd4c6b36.jpg",
+      "source": "The Hacker News",
       "isLive": true
     },
     {
-      "id": "feed-8d1ea43a117b",
-      "title": "Time for Anthropic to Build the Tower",
+      "id": "feed-7fe856b1bc16",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "excerpt": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "body": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.\n\nThis report, published by Google AI Blog, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Ai. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Google AI Blog using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "Google AI Blog",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Ai"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+      "source": "Google AI Blog",
+      "isLive": true
+    },
+    {
+      "id": "feed-aa9a0cc13886",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "excerpt": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, follo…",
+      "body": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Openai",
+        "Anthropic",
+        "Gemini"
+      ],
+      "featured": false,
+      "xpReward": 45,
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "image": "/images/feed/feed-aa9a0cc13886.jpg",
+      "source": "The Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-c6fdeecfb93c",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "excerpt": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "body": "NASA’s fleet of Earth-observing satellites deliver global, first-of-its-kind observations with open, validated data that form the backbone of the agency’s Earth system science and applications missions. At the same time, NASA recognizes that data from commercial satellites can augment its capacity to monitor, predict, and respond to Earth’s dynamic systems by offering complementary data and imagery with higher spatial resolution and unique arrays of spectral bands. Commercial data also provide enhanced capabilities, such as more frequent observations, taskable observations, and flexible, near real-time data access.",
+      "author": "NASA Breaking News",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Satellite"
+      ],
+      "featured": false,
+      "xpReward": 46,
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "image": "/images/feed/feed-c6fdeecfb93c.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-dfa6eb49890e",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "excerpt": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago…",
+      "body": "ESA/Webb, NASA &amp; CSA, P. Zeidler, E. Sabbi, A. Nota NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA&#8217;s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million years ago, with another burst of new stars 2 million years ago. Learn more about NGC 602. Image credit: ESA/Webb, NASA &amp; CSA, P. Zeidler, E. Sabbi, A. Nota",
+      "author": "HQ Web Team",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Telescope"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "image": "/images/feed/feed-dfa6eb49890e.jpg",
+      "source": "NASA Breaking News",
+      "isLive": true
+    },
+    {
+      "id": "feed-aa703d41ad39",
+      "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
+      "excerpt": "NASA's Artemis III Space Launch System \"short stack\" is rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026.",
+      "body": "The Artemis III Space Launch System \"short stack,\" seen being rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026, includes the SLS core stage, its four RS-25 engines and the two side-mounted solid rocket boosters. Omitted are the upper stage and Orion spacecraft. (Image credit: NASA) For the second time this year, an Artemis mission's Space Launch System (SLS) rocket has left the (Vehicle Assembly) Building. What is it? Seen about a two hours after it began moving, NASA's Artemis III SLS \"short stack\" continues on its rollout to Launch Pad 39B at Kennedy Space Center in Florida on Monday, Dec. 28, 2026.",
+      "author": " Robert Z. Pearlman ",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 49,
+      "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
+      "image": "/images/feed/feed-aa703d41ad39.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-44c1ec2ad88f",
+      "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
+      "excerpt": "Our favorite sci-fi cinematic offerings of the last 12 months.",
+      "body": "Who'd have predicted that our list of the best sci-fi movies of 2026 would be missing both the latest \"Star Wars\" offering and the new \"Avengers\" assemblage? But with \"The Mandalorian and Grogu\" failing to become the big-screen comeback George Lucas's galaxy deserved, and \"Doomsday\" a multiversal mess, the more satisfying genre releases have been discovered elsewhere. There's also no room for DC's very average \"Supergirl\", despite Milly Alcock's engaging performance in the title role. Below we count down our favorite science fiction films of the last 12 months, an eclectic odyssey that takes in dinosaurs, alien conspiracies and 2026's most celebrated bromance.",
+      "author": " Richard Edwards ",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary",
+      "image": "/images/feed/feed-44c1ec2ad88f.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-9f5ccdf7bc45",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "excerpt": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th...",
+      "body": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th — a development drawing significant attention in the space exploration and astronomy space.\n\nThis report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Spacex. As the situation continues to evolve, professionals and enthusiasts in the space exploration and astronomy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
+      "author": "ersinesen",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Spacex"
+      ],
+      "featured": false,
+      "xpReward": 32,
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "image": "/images/feed/feed-9f5ccdf7bc45.webp",
+      "source": "Hacker News",
+      "isLive": true
+    },
+    {
+      "id": "feed-3e8a5730d7f1",
+      "title": "AI agents helped researchers beat human competitors in top cosmology contest",
+      "excerpt": "With human help, AI agents built a machine learning model that can analyze deep-space images so well that it won in a competition.",
+      "body": "Every picture humanity has ever glimpsed of deep space, in some sense, has been a little off. Gravity warps space-time over the great distances that light must travel to get information back to us from the depths of the cosmos. This causes a slightly skewed perspective in those beautifully haunting images from NASA's James Webb and Hubble space telescopes. Scientists working in cosmology are tasked with gaining insight into our greater universe, and aside from having to rely on gravity-distorted information, the sheer amount of information that space telescopes provide makes data analysis a daunting job. In the last few years, scientists have been using machine learning (ML), a form of artificial intelligence (AI), to help them analyze massive datasets harvested from deep space.",
+      "author": " Julian Dossett ",
+      "date": "2026-12-28",
+      "readTime": "2 min",
+      "section": "space",
+      "tags": [
+        "Space"
+      ],
+      "featured": false,
+      "xpReward": 54,
+      "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
+      "image": "/images/feed/feed-3e8a5730d7f1.jpg",
+      "source": "Space.com",
+      "isLive": true
+    },
+    {
+      "id": "feed-332e4e3d0c10",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "excerpt": "",
       "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "kevinburke",
+      "author": "helsinkiandrew",
       "date": "2026-12-28",
       "readTime": "2 min",
       "section": "ai",
@@ -356,354 +833,30 @@
         "Anthropic"
       ],
       "featured": false,
-      "xpReward": 48,
-      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
-      "image": "/images/topics/topic-ai-ml.png",
-      "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-f37ac579c70b",
-      "title": "32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming",
-      "excerpt": "Star Trek: Generations is streaming free on Pluto TV. Here's why the underrated Kirk and Picard crossover deserves another look.",
-      "body": "Released in 1994 and currently available to stream for free on Pluto TV, Star Trek: Generations brought Captain James T. Kirk (William Shatner) and Captain Jean-Luc Picard ( Patrick Stewart ) together on the big screen for the first and only time. The result is a movie that divided fans, delivered one of the franchise's most controversial deaths, and destroyed one of television's most beloved starships. More than three decades later, Generations deserves another look, particularly for what it has to say about growing older, accepting loss, and knowing when it's time to move on.",
-      "author": "Terry Terrones",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://www.polygon.com/star-trek-generations-streaming-free-december-2026/",
-      "image": "/images/feed/feed-f37ac579c70b.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-f9ba21a11980",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "excerpt": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and…",
-      "body": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Exploit"
-      ],
-      "featured": false,
-      "xpReward": 46,
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "image": "/images/feed/feed-f9ba21a11980.jpg",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-937846978bb6",
-      "title": "Your Gmail inbox will soon stop pulling in mail from other accounts",
-      "excerpt": "Google is making it difficult for you to check all your email in one place.",
-      "body": "✦ TL;DR Gmail on the web will drop Gmailify and the &quot;Check mail from other accounts&quot; import option in January 2027. Emails from Yahoo, Outlook and other accounts will no longer sync automatically. Users can switch to auto-forwarding or add their third-party accounts to the Gmail mobile app. Gmail has long been a convenient way to access your email from multiple accounts, including from other email providers. However, Google has been rethinking how much of that it wants to support. Back in August, the company was planning to kill the “Send as” feature for third-party email addresses. While it reversed that decision thanks to user feedback, there are two other features that are still in line to be discontinued.",
-      "author": "Akshay Gangwar",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://www.androidauthority.com/gmail-pop-support-gmailify-ending-january-3750007/",
-      "image": "/images/feed/feed-937846978bb6.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-053ded024760",
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cybersecurity. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "ircompute",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 52,
-      "url": "https://it.arizona.edu/incident",
-      "image": "/images/topics/topic-cybersecurity.png",
-      "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-355bb9b5a285",
-      "title": "Samsung’s code just gave us a clearer picture of the Galaxy Z Fold 9’s S Pen plans",
-      "excerpt": "We dug into Samsung Notes and found more signs that Samsung is preparing the app for pen input on its next foldables.",
-      "body": "✦ TL;DR Code in Samsung Notes suggests the Galaxy Z Fold 9 series could bring back S Pen support, which the Fold 7 and Fold 8 lacked. The app&#039;s pen input lists include the Fold 9&#039;s model prefix, though a screen rotation list for pen input leaves it out. Pen type, whether it&#039;s sold separately, and cover screen support are unknown, and the Fold 9 isn&#039;t expected until July 2027. Samsung left S Pen support out of the Galaxy Z Fold 8 series , just as it did with the Galaxy Z Fold 7. That could change with next year’s foldables. Code in the Samsung Notes app suggests the company is preparing it for pen input on the Galaxy Z Fold 9 series, and our own look at the app turned up an even more direct reference to the phones.",
-      "author": "Adamya Sharma",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "gadgets",
-      "tags": [
-        "Gadgets"
-      ],
-      "featured": false,
-      "xpReward": 42,
-      "url": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-s-pen-support-samsung-notes-apk-teardown-3749995/",
-      "image": "/images/feed/feed-355bb9b5a285.jpg",
-      "source": "Android Authority",
-      "isLive": true
-    },
-    {
-      "id": "feed-b7039e684f7c",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "excerpt": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The e…",
-      "body": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "image": "/images/feed/feed-b7039e684f7c.jpg",
-      "source": "The Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-8a4289025569",
-      "title": "Steven Spielberg Officially Taking on New Genre for Next Movie",
-      "excerpt": "Steven Spielberg’s first Western, The Heart in Winter, has assembled a star-studded cast and is targeting a 2028 release.",
-      "body": "Steven Spielberg is finally getting his chance to make a Western, and he's bringing some serious star power along for the ride. The legendary filmmaker is developing an adaptation of The Heart in Winter , with Jessie Buckley ( Men ), Cillian Murphy ( Oppenheimer ), and Mark Rylance ( Bridge of Spies ) set to star.",
-      "author": "Sam Hill",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
       "xpReward": 30,
-      "url": "https://www.polygon.com/steven-spielberg-new-movie-western-heart-in-winter/",
-      "image": "/images/feed/feed-8a4289025569.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-279a0dce2647",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic, Claude. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "stefan_",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Anthropic",
-        "Claude"
-      ],
-      "featured": false,
-      "xpReward": 46,
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "image": "/images/topics/topic-ai-ml.png",
       "source": "Hacker News",
       "isLive": true
     },
     {
-      "id": "feed-efe6adc9ac70",
-      "title": "Robert Pattinson's James Bond Officially Has a New Role in Bond 26",
-      "excerpt": "Denis Villeneuve talks about the qualities in Robert Pattinson that made him right for the role of James Bond — \"an assassin,\" the director says.",
-      "body": "Director Denis Villeneuve's upcoming James Bond has finally found its 007. In November, Amazon MGM Studios announced Robert Pattinson will be donning the tux and wearing the gadget-infused watch as the seventh big-screen Bond.",
-      "author": "Austin Manchester",
+      "id": "feed-c70901e3ef24",
+      "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+      "excerpt": "NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a fueling test.",
+      "body": "NASA's next Artemis mission is moving forward, literally, with its rocket making its first trip out to the launch pad and you can watch the trek live. The Space Launch System (SLS) that will launch four astronauts on an Earth orbit trial of Blue Origin and SpaceX moon landers is being rolled out on Monday (Dec. 28) to be checked for hydrogen leaks when fueled. The tanking test is scheduled for Jan. 6. The \"short stack\" SLS — comprised of its core stage and solid rocket boosters, but absent its upper stage — is expected to exit the Vehicle Assembly Building (VAB) at NASA's Kennedy Space Center in Florida at 6:00 a.m. EST (1100 GMT). You can watch it live here at Space.com, courtesy of a 24/7 live feed of the rocket provided by NASA.",
+      "author": " Robert Z. Pearlman ",
       "date": "2026-12-28",
       "readTime": "2 min",
-      "section": "gaming",
+      "section": "space",
       "tags": [
-        "Gaming"
+        "Artemis",
+        "Nasa"
       ],
       "featured": false,
-      "xpReward": 53,
-      "url": "https://www.polygon.com/james-bond-26-robert-pattinson-007-changes/",
-      "image": "/images/feed/feed-efe6adc9ac70.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-495541d180d8",
-      "title": "Samuel L. Jackson’s R-Rated 105-Minute Disaster Movie Is Officially Free to Stream",
-      "excerpt": "Now free on Pluto TV, Snakes on a Plane remains a gloriously absurd disaster movie thanks to Samuel L. Jackson’s creative conviction.",
-      "body": "Hollywood marketing departments spend millions of dollars trying to communicate the appeal of a movie to potential audiences. In 2006, New Line Cinema managed to do it in four words, although its leading man had to do some convincing . Snakes on a Plane was both a synopsis and a sales pitch, and putting Samuel L. Jackson's name on the movie poster made the movie even more enticing . The film became an internet sensation months before anyone had seen it.",
-      "author": "Terry Terrones",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://www.polygon.com/snakes-on-a-plane-20th-anniversary-pluto-tv-free-streaming/",
-      "image": "/images/feed/feed-495541d180d8.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-4c50c59ae5f7",
-      "title": "Baldur's Gate 3 Prequel Officially Announced for June 2027 Release",
-      "excerpt": "New Baldur’s Gate 3 book will explore Shadowheart’s past in an official prequel novel coming in 2027.",
-      "body": "The world of Baldur’s Gate 3 is expanding beyond video games once again, with a new official prequel novel set to explore the darker corners of the Forgotten Realms . The upcoming book will take readers beneath the streets of Baldur’s Gate, where a murder threatens to expose the secrets of a secretive religious order.",
-      "author": "Sam Hill",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 35,
-      "url": "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/",
-      "image": "/images/feed/feed-4c50c59ae5f7.jpg",
-      "source": "Polygon",
-      "isLive": true
-    },
-    {
-      "id": "feed-57258d6f625d",
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Neural. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "maplet",
-      "date": "2026-12-28",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Neural"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://echo.ls/smb1-ace/",
-      "image": "/images/topics/topic-ai-ml.png",
-      "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-92170de74047",
-      "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
-      "excerpt": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected…",
-      "body": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as &quot;protected environments.&quot; The organization, which represents 38,000 members, published a public letter December 15, 2026, saying it was &quot;alarmed and dismayed by the depiction of violence against health care workers and patients&quot; in a GTA 6 hospital. In an attempt to &quot;urge Rockstar Games to stand with us,&quot; president and emergency physician Dr. Ryan A. Stanton directly addressed studio founder and president Sam Houser when asking to have the content in question pulled. The ACEP outlined three ways it has asked the GTA 6 developers to take action.",
-      "author": "Michael Cripe",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 36,
-      "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
-      "image": "/images/feed/feed-92170de74047.jpg",
-      "source": "IGN",
-      "isLive": true
-    },
-    {
-      "id": "feed-616287b1922a",
-      "title": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
-      "excerpt": "Currently exclusive to consoles, one hacker is opening his mind to alternative, urine-proof devices to run Rockstar's latest masterpiece on",
-      "body": "Currently exclusive to consoles, one hacker is opening his mind to alternative, urine-proof devices to run Rockstar's latest masterpiece on\n\nThis report, published by Kotaku, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Gaming. As the situation continues to evolve, professionals and enthusiasts in the gaming and interactive entertainment field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Kotaku using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Zack Kotzer",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "gaming",
-      "tags": [
-        "Gaming"
-      ],
-      "featured": false,
-      "xpReward": 50,
-      "url": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
-      "image": "/images/feed/feed-616287b1922a.jpg",
-      "source": "Kotaku",
-      "isLive": true
-    },
-    {
-      "id": "feed-1212ce3e1892",
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "excerpt": "",
-      "body": "This report, published by Hacker News, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Anthropic, Claude. As the situation continues to evolve, professionals and enthusiasts in the artificial intelligence and machine learning field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Hacker News using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "rot33",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "ai",
-      "tags": [
-        "Anthropic",
-        "Claude"
-      ],
-      "featured": false,
-      "xpReward": 45,
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "image": "/images/topics/topic-ai-ml.png",
-      "source": "Hacker News",
-      "isLive": true
-    },
-    {
-      "id": "feed-cfc292be0139",
-      "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
-      "excerpt": "As the all-electric BMW M3 inches its way towards production, the testing – and teasing! – schedules remain as intense as ever. In its latest video, BMW’s M division pits a preproduction prototype of…",
-      "body": "As the all-electric BMW M3 inches its way towards production, the testing – and teasing! – schedules remain as intense as ever. In its latest video, BMW’s M division pits a preproduction prototype of — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Jo Borrás",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 33,
-      "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
-      "image": "/images/feed/feed-cfc292be0139.png",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-88d9a7b74677",
-      "title": "Solaris to Deliver 20 Electric Buses to Gdynia",
-      "excerpt": "Gdyńska Komunikacja Miejska has selected Solaris as the supplier of 20 electric buses. The order includes buses in three lengths: 10.5, 12 and 18 metres. Deliveries will be completed within one year o…",
-      "body": "Gdyńska Komunikacja Miejska has selected Solaris as the supplier of 20 electric buses. The order includes buses in three lengths: 10.5, 12 and 18 metres. Deliveries will be completed within one year of signing the contracts. GKM also plans to expand its fleet by a further 20 electric buses. The purchase will depend on securing funding, with a decision expected in the coming weeks. Gdyńska Komunikacja Miejska (GKM) ... [continued] The post Solaris to Deliver 20 Electric Buses to Gdynia appeared first on CleanTechnica .",
-      "author": "Press Release",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 37,
-      "url": "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia/",
-      "image": "/images/feed/feed-88d9a7b74677.jpg",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-403063127883",
-      "title": "It’s Game On For Big Power Vs. Little Power",
-      "excerpt": "The new BAAJA reforms have propelled the distributed energy resources (DERs) movement into center stage, shutting down the window for a coal power revival in the US. The post It’s Game On For Big Powe…",
-      "body": "The new BAAJA reforms have propelled the distributed energy resources (DERs) movement into center stage, shutting down the window for a coal power revival in the US. The post It’s Game On For Big Powe — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by CleanTechnica, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to CleanTechnica using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Tina Casey",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 53,
-      "url": "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal/",
-      "image": "/images/feed/feed-403063127883.png",
-      "source": "CleanTechnica",
+      "xpReward": 41,
+      "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "image": "/images/feed/feed-c70901e3ef24.jpg",
+      "source": "Space.com",
       "isLive": true
     },
     {
@@ -719,105 +872,10 @@
         "Gemini"
       ],
       "featured": false,
-      "xpReward": 43,
+      "xpReward": 30,
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
       "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-c0fd13ebbb46",
-      "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
-      "excerpt": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his…",
-      "body": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what his — a development drawing significant attention in the electric vehicles, hybrids, and automotive technology space.\n\nThis report, published by Electrek, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cars. As the situation continues to evolve, professionals and enthusiasts in the electric vehicles, hybrids, and automotive technology field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to Electrek using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Jo Borrás",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "cars",
-      "tags": [
-        "Cars"
-      ],
-      "featured": false,
-      "xpReward": 38,
-      "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/",
-      "image": "/images/feed/feed-c0fd13ebbb46.jpg",
-      "source": "Electrek",
-      "isLive": true
-    },
-    {
-      "id": "feed-f25f5346bd83",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "body": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.\n\nThis report, published by TechCrunch, touches on a topic that has been gaining momentum across the industry. Key areas highlighted include Cybersecurity. As the situation continues to evolve, professionals and enthusiasts in the cybersecurity and digital privacy field are closely watching for downstream effects.\n\nFor the full breakdown, analysis, and expert commentary, head to TechCrunch using the link below. GiveMeTech will continue tracking this story as more details emerge.",
-      "author": "Kate Park",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "cybersecurity",
-      "tags": [
-        "Cybersecurity"
-      ],
-      "featured": false,
-      "xpReward": 34,
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
-      "source": "TechCrunch",
-      "isLive": true
-    },
-    {
-      "id": "feed-726b32927f19",
-      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-      "excerpt": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
-      "body": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. The meteorite, known as Allan Hills 84001 , was found in Allan Hills, which is a group of hills in Antarctica. It was found by an American team of meteorite hunters from a National Science Foundation program called ANSMET, which stands for the Antarctic Search for Meteorites . Weighing in at just over 4 lbs., this space rock is considered to be one of the oldest Martian meteorites ever found on Earth . Scientists estimate that it crystallized from molten rock more than 4 billion years ago, when Mars still had liquid water on its surface.",
-      "author": " Chelsea Gohd ",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 54,
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
-      "image": "/images/feed/feed-726b32927f19.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-f459c47eb85c",
-      "title": "Our 6 favorite astrophotos of 2026, captured by you",
-      "excerpt": "From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.",
-      "body": "From jaw-dropping eclipses to glowing nebulas and spectacular auroras, 2026 has had it all! Feast your eyes on 6 of the most incredible photos of 2026, which showcase the beauty of the cosmos and the incredible diversity of skywatching targets and natural phenomenon on display in Earth's sky. When you're done be sure to tell us which is your favorite and to share your photography goals for 2027 in the comments section below. We'd love to see your photo in our 2027 photo wrap next year! 6 incredible photos to celebrate 2026 1: Earthshine on the first quarter moon The first quarter moon shines over the city of Yorba Linda, California in March 2026.",
-      "author": " Anthony Wood ",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 40,
-      "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
-      "image": "/images/feed/feed-f459c47eb85c.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-edf3e4849da0",
-      "title": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
-      "excerpt": "Two astronauts continued their work restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.",
-      "body": "Two astronauts working outside of the International Space Station on Sunday (Dec. 27) successfully removed and replaced a failed coolant pump during the second in a series of three spacewalks. NASA astronaut Anil Menon and CSA ( Canadian Space Agency ) astronaut Joshua Kutryk continued their efforts to restore the station's cooling system to full functionality, beginning Sunday's spacewalk at 7:14 a.m. EST (1214 GMT). They initiated the work of disconnecting a failed pump on Christmas Eve (Dec. 24), but ran into problems disconnecting one of the fluid lines when a clamp would not come free.",
-      "author": " Robert Z. Pearlman ",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Astronaut"
-      ],
-      "featured": false,
-      "xpReward": 30,
-      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
-      "image": "/images/feed/feed-edf3e4849da0.jpg",
-      "source": "Space.com",
       "isLive": true
     },
     {
@@ -840,84 +898,6 @@
       "isLive": true
     },
     {
-      "id": "feed-42037c8dcb21",
-      "title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?",
-      "excerpt": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI’s Colossus in Memphis, and in less than three years the buildout has spread into Missi…",
-      "body": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI&#8217;s Colossus in Memphis, and in less than three years the buildout has spread into Mississippi, down to Starbase in Texas, and out to the Arizona desert, with solar-powered data ... [continued] The post SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate? appeared first on CleanTechnica .",
-      "author": "Paul Fosse",
-      "date": "2026-12-27",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Spacex"
-      ],
-      "featured": false,
-      "xpReward": 47,
-      "url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
-      "image": "/images/feed/feed-42037c8dcb21.jpg",
-      "source": "CleanTechnica",
-      "isLive": true
-    },
-    {
-      "id": "feed-db0b4f19a88c",
-      "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
-      "excerpt": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.",
-      "body": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Salyut 4 was a small space station about the size of a school bus. It was almost identical to its sibling space station DOS 3, which failed to make it to orbit in 1973. Salyut 4 launched from the Baikonur Cosmodrome in Kazakhstan atop a Proton rocket and entered an orbit 217 miles above the Earth. Three cosmonaut crews attempted to stay aboard Salyut 4, but they didn't all make it there successfully. The first mission, Soyuz 17, arrived about two weeks after Salyut 4 launched. Those first two cosmonauts to visit Salyut 4 spent 29 days on board. Salyut 4 crewmates Aleksei Gubarev and Georgy Grechko train for thier mission inside a mockup of the Salyut 4 space station.",
-      "author": " Chelsea Gohd ",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space Station",
-        "Orbit",
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
-      "image": "/images/feed/feed-db0b4f19a88c.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-8e87c02a0697",
-      "title": "January full moon 2027: When, where and how to see the Wolf Moon",
-      "excerpt": "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
-      "body": "The January full moon occurs at 7:17 a.m. EST (1217 GMT) on Jan. 22, as the lunar disk passes opposite the sun in the sky, making its Earth-facing side appear fully lit from our perspective. It's often known as the \"Wolf Moon\", because wolves traditionally howl more frequently during the winter months, according to the Old Farmer's Almanac . January's Wolf Moon is set to be the last in a series of three consecutive \" supermoons \", which turn full while within 90% of perigee — the closest point to Earth in its 27-day elliptical orbit. A supermoon can make for a spectacular sight to the naked eye, appearing up to 14% bigger and 30% brighter than a full moon occurring close to apogee, the farthest point from Earth.",
-      "author": " Anthony Wood ",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 44,
-      "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
-      "image": "/images/feed/feed-8e87c02a0697.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
-      "id": "feed-853743369785",
-      "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
-      "excerpt": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
-      "body": "Don't miss the moon shining close to Jupiter on the evening of Dec. 26 through Dec.27, as the bright star Regulus and Mars line up, creating a gorgeous naked-eye display. The 84%-lit moon will shine low in the eastern sky around 10 p.m. local time for viewers in the U.S. as Jupiter appears less than 10 degrees to its lower left. The pair will appear increasingly close together as dawn approaches on Dec. 27, with the blue-white twinkle of Regulus in the constellation Leo shining nearby. Mars will be visible low on the eastern horizon, but will steadily rise to follow the waning moon as it treads a lazy arc through the winter sky over the course of the night. You can discover the local rise times for planets along with the moon and sun using In-The-Sky's night sky tracker .",
-      "author": " Anthony Wood ",
-      "date": "2026-12-26",
-      "readTime": "2 min",
-      "section": "space",
-      "tags": [
-        "Space"
-      ],
-      "featured": false,
-      "xpReward": 49,
-      "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
-      "image": "/images/feed/feed-853743369785.jpg",
-      "source": "Space.com",
-      "isLive": true
-    },
-    {
       "id": "feed-b4ffcb9d1b3a",
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "excerpt": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
@@ -930,24 +910,45 @@
         "Gemini"
       ],
       "featured": false,
-      "xpReward": 36,
+      "xpReward": 53,
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "image": "/images/feed/feed-b4ffcb9d1b3a.jpg",
       "source": "Wired",
       "isLive": true
+    },
+    {
+      "id": "feed-1d14fbd69238",
+      "title": "Gemini and Claude are chipping away at ChatGPT’s lead",
+      "excerpt": "Claude’s annual web traffic surged by a staggering 508%.",
+      "body": "A new study reiterates that OpenAI’s ChatGPT attracts more web traffic than all of its direct competitors, even while its overall dominance over the AI chatbot market is slowly beginning to slip. The 2027 AI Tools Ranking Index study was shared by Onelittleweb , and it analyzed web traffic across 6,054 AI tools between November 2024 and October 2026. In the study, the November 2025 to October 2026 period is referred to as “now,” while the preceding November 2024 to October 2025 period is referred to as “before.”",
+      "author": "Karandeep Singh Oberoi",
+      "date": "2026-12-23",
+      "readTime": "2 min",
+      "section": "ai",
+      "tags": [
+        "Chatgpt",
+        "Gemini",
+        "Claude"
+      ],
+      "featured": false,
+      "xpReward": 50,
+      "url": "https://www.androidauthority.com/chatgpt-gemini-claude-web-traffic-share-3749805/",
+      "image": "/images/feed/feed-1d14fbd69238.jpg",
+      "source": "Android Authority",
+      "isLive": true
     }
   ],
   "breakingNews": [
-    "DEV.TO: Funda Scraper: Netherlands Property Listings as Structured JSON",
-    "DEV.TO: Your budget problem is probably not the streaming subscription",
-    "DEV.TO: Let AI Read Your RFC First: Find the Gaps Before Your Reviewers Do",
-    "DEV.TO: How to Query Live SEC EDGAR XBRL Financials & FRED Macro in Claude Code & Cursor Without Docker (Remote MCP)",
-    "DEV.TO: Your robots.txt is not why AI search ignores you: four checks that actually matter",
-    "DEV.TO: Spotting Synthetic Portraits with 2D FFT Radial Power Spectra in Python",
-    "DEV.TO: How to Find a Website When You Remember Everything Except Its Address",
-    "ANDROID AUTHORITY: Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out",
-    "INSIDEEVS: The 2027 BMW iX5 Gets Another Range Bump Ahead Of U.S. Deliveries",
-    "ANDROID AUTHORITY: Retroid Pocket Flip 3 brings Snapdragon 8 Gen 2 power, $289 price tag, and it goes on sale today"
+    "DEV.TO: An infinite redirect loop was hiding 15 pages from every crawler",
+    "DEV.TO: What software engineers should learn in 2027",
+    "TECHCRUNCH: Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+    "DEV.TO: How I turned git commits into music with the Web Audio API",
+    "DEV.TO: Your Year in Fraud — BackdoorCTF 2026 Walkthrough",
+    "DEV.TO: Improving tenant document authorization after Invoice Ninja CVE-2026-153757",
+    "DEV.TO: Viés e discriminação na IA",
+    "DEV.TO: How to Delegate Without Becoming a Micromanager",
+    "KOTAKU: Pokémon Winds And Waves Leak Sends The Turn-Based Combat Debate Into Overdrive",
+    "ELECTREK: The UK’s largest offshore wind turbines just came online"
   ],
   "sectionVideos": {}
 }
